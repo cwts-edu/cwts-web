@@ -12,7 +12,7 @@ thumbnail: "/images/covers/news-events/bay-area-bible-convention.thumbnail.jpg"
 
 ## 【2027】第十三屆灣區華人基督徒教育大會
 
-### 讓信仰在家開花結果：家庭門訓得實踐之路
+### 讓信仰在家開花結果：家庭門訓的實踐之路
 
 時間：2027 年 3 月 20 日（星期六）9AM - 4PM (PDT)<br>
 地點：迦南台灣基督教會 [4405 Fortran Court, San Jose, CA 95134](https://maps.app.goo.gl/mfWQQseNUqcaGh8g9) <br>
