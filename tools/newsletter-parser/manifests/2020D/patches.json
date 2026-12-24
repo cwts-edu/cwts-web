@@ -1,0 +1,289 @@
+{
+  "issue": "2020D",
+  "operations": [
+    {
+      "op": "join_hyphen",
+      "article": "seek-lord-new-path",
+      "boundary_id": "p2_b09_l02->p2_b09_l03",
+      "keep_hyphen": false
+    },
+    {
+      "op": "set_heading",
+      "article": "pastoral-care-pandemic",
+      "line_id": "p5_b12_l00",
+      "level": 3
+    },
+    {
+      "op": "set_heading",
+      "article": "pastoral-care-pandemic",
+      "line_id": "p5_b13_l00",
+      "level": 3
+    },
+    {
+      "op": "set_heading",
+      "article": "pastoral-care-pandemic",
+      "line_id": "p5_b15_l00",
+      "level": 3
+    },
+    {
+      "op": "set_heading",
+      "article": "pastoral-care-pandemic",
+      "line_id": "p6_b04_l00",
+      "level": 3
+    },
+    {
+      "op": "set_heading",
+      "article": "pastoral-care-pandemic",
+      "line_id": "p6_b13_l00",
+      "level": 3
+    },
+    {
+      "op": "set_heading",
+      "article": "pastoral-care-pandemic",
+      "line_id": "p6_b05_l00",
+      "level": 3
+    },
+    {
+      "op": "set_heading",
+      "article": "pastoral-care-pandemic",
+      "line_id": "p6_b15_l00",
+      "level": 4
+    },
+    {
+      "op": "set_heading",
+      "article": "pastoral-care-pandemic",
+      "line_id": "p6_b18_l01",
+      "level": 4
+    },
+    {
+      "op": "set_heading",
+      "article": "pastoral-care-pandemic",
+      "line_id": "p6_b20_l00",
+      "level": 4
+    },
+    {
+      "op": "join_hyphen",
+      "article": "covid-bible-reading-habits",
+      "boundary_id": "p8_b08_l01->p8_b08_l02",
+      "keep_hyphen": false
+    },
+    {
+      "op": "join_hyphen",
+      "article": "covid-bible-reading-habits",
+      "boundary_id": "p8_b09_l00->p8_b09_l01",
+      "keep_hyphen": false
+    },
+    {
+      "op": "join_hyphen",
+      "article": "seminary-news",
+      "boundary_id": "p9_b02_l22->p9_b03_l00",
+      "keep_hyphen": false
+    },
+    {
+      "op": "join_hyphen",
+      "article": "seminary-news",
+      "boundary_id": "p9_b03_l11->p9_b03_l12",
+      "keep_hyphen": false
+    },
+    {
+      "op": "join_hyphen",
+      "article": "seminary-news",
+      "boundary_id": "p9_b03_l17->p9_b03_l18",
+      "keep_hyphen": false
+    },
+    {
+      "op": "strip_marker",
+      "article": "seminary-news",
+      "line_id": "p9_b02_l00",
+      "marker": "■"
+    },
+    {
+      "op": "set_list_item",
+      "article": "seminary-news",
+      "line_id": "p9_b02_l00",
+      "list_type": "unordered"
+    },
+    {
+      "op": "merge_paragraph",
+      "article": "seminary-news",
+      "boundary_id": "p9_b02_l00->p9_b02_l01"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "seminary-news",
+      "boundary_id": "p9_b02_l06->p9_b02_l07"
+    },
+    {
+      "op": "strip_marker",
+      "article": "seminary-news",
+      "line_id": "p9_b02_l07",
+      "marker": "■"
+    },
+    {
+      "op": "set_list_item",
+      "article": "seminary-news",
+      "line_id": "p9_b02_l07",
+      "list_type": "unordered"
+    },
+    {
+      "op": "merge_paragraph",
+      "article": "seminary-news",
+      "boundary_id": "p9_b02_l07->p9_b02_l08"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "seminary-news",
+      "boundary_id": "p9_b02_l16->p9_b02_l17"
+    },
+    {
+      "op": "strip_marker",
+      "article": "seminary-news",
+      "line_id": "p9_b02_l17",
+      "marker": "■"
+    },
+    {
+      "op": "set_list_item",
+      "article": "seminary-news",
+      "line_id": "p9_b02_l17",
+      "list_type": "unordered"
+    },
+    {
+      "op": "merge_paragraph",
+      "article": "seminary-news",
+      "boundary_id": "p9_b02_l17->p9_b02_l18"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "seminary-news",
+      "boundary_id": "p9_b02_l18->p9_b02_l19"
+    },
+    {
+      "op": "strip_marker",
+      "article": "seminary-news",
+      "line_id": "p9_b02_l19",
+      "marker": "■"
+    },
+    {
+      "op": "set_list_item",
+      "article": "seminary-news",
+      "line_id": "p9_b02_l19",
+      "list_type": "unordered"
+    },
+    {
+      "op": "merge_paragraph",
+      "article": "seminary-news",
+      "boundary_id": "p9_b02_l19->p9_b02_l20"
+    },
+    {
+      "op": "strip_marker",
+      "article": "seminary-news",
+      "line_id": "p9_b03_l04",
+      "marker": "■"
+    },
+    {
+      "op": "set_list_item",
+      "article": "seminary-news",
+      "line_id": "p9_b03_l04",
+      "list_type": "unordered"
+    },
+    {
+      "op": "merge_paragraph",
+      "article": "seminary-news",
+      "boundary_id": "p9_b03_l04->p9_b03_l05"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "seminary-news",
+      "boundary_id": "p9_b03_l09->p9_b03_l10"
+    },
+    {
+      "op": "strip_marker",
+      "article": "seminary-news",
+      "line_id": "p9_b03_l10",
+      "marker": "■"
+    },
+    {
+      "op": "set_list_item",
+      "article": "seminary-news",
+      "line_id": "p9_b03_l10",
+      "list_type": "unordered"
+    },
+    {
+      "op": "merge_paragraph",
+      "article": "seminary-news",
+      "boundary_id": "p9_b03_l10->p9_b03_l11"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "seminary-news",
+      "boundary_id": "p9_b03_l13->p9_b03_l14"
+    },
+    {
+      "op": "strip_marker",
+      "article": "seminary-news",
+      "line_id": "p9_b03_l14",
+      "marker": "■"
+    },
+    {
+      "op": "set_list_item",
+      "article": "seminary-news",
+      "line_id": "p9_b03_l14",
+      "list_type": "unordered"
+    },
+    {
+      "op": "merge_paragraph",
+      "article": "seminary-news",
+      "boundary_id": "p9_b03_l14->p9_b03_l15"
+    },
+    {
+      "op": "set_list_item",
+      "article": "new-students-2020",
+      "line_id": "p12_b07_l00",
+      "list_type": "unordered"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "new-students-2020",
+      "boundary_id": "p12_b07_l00->p12_b07_l01"
+    },
+    {
+      "op": "set_list_item",
+      "article": "new-students-2020",
+      "line_id": "p12_b07_l01",
+      "list_type": "unordered"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "new-students-2020",
+      "boundary_id": "p12_b07_l01->p12_b07_l02"
+    },
+    {
+      "op": "set_list_item",
+      "article": "new-students-2020",
+      "line_id": "p12_b07_l02",
+      "list_type": "unordered"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "new-students-2020",
+      "boundary_id": "p12_b07_l02->p12_b07_l03"
+    },
+    {
+      "op": "set_list_item",
+      "article": "new-students-2020",
+      "line_id": "p12_b07_l03",
+      "list_type": "unordered"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "new-students-2020",
+      "boundary_id": "p12_b07_l03->p12_b07_l04"
+    },
+    {
+      "op": "set_list_item",
+      "article": "new-students-2020",
+      "line_id": "p12_b07_l04",
+      "list_type": "unordered"
+    }
+  ]
+}

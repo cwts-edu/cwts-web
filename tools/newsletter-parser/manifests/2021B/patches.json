@@ -1,0 +1,28 @@
+{
+  "issue": "2021B",
+  "operations": [
+    { "op": "split_paragraph", "article": "campus-updates", "boundary_id": "p6_b09_l06->p6_b09_l07" },
+    { "op": "split_paragraph", "article": "campus-updates", "boundary_id": "p6_b09_l11->p6_b09_l12" },
+    { "op": "split_paragraph", "article": "campus-updates", "boundary_id": "p6_b09_l15->p6_b09_l16" },
+    { "op": "split_paragraph", "article": "campus-updates", "boundary_id": "p6_b09_l18->p6_b11_l00" },
+    { "op": "split_paragraph", "article": "campus-updates", "boundary_id": "p6_b10_l04->p6_b10_l05" },
+    { "op": "split_paragraph", "article": "campus-updates", "boundary_id": "p6_b10_l07->p6_b10_l08" },
+    { "op": "strip_marker", "article": "campus-updates", "line_id": "p6_b09_l00", "marker": "■" },
+    { "op": "strip_marker", "article": "campus-updates", "line_id": "p6_b09_l07", "marker": "■" },
+    { "op": "strip_marker", "article": "campus-updates", "line_id": "p6_b09_l12", "marker": "■" },
+    { "op": "strip_marker", "article": "campus-updates", "line_id": "p6_b09_l16", "marker": "■" },
+    { "op": "strip_marker", "article": "campus-updates", "line_id": "p6_b11_l00", "marker": "■" },
+    { "op": "strip_marker", "article": "campus-updates", "line_id": "p6_b10_l05", "marker": "■" },
+    { "op": "strip_marker", "article": "campus-updates", "line_id": "p6_b10_l08", "marker": "■" },
+    { "op": "join_hyphen", "article": "word-of-god-and-guidance-of-the-spirit", "boundary_id": "p8_b12_l06->p8_b12_l07", "keep_hyphen": false },
+    { "op": "strip_marker", "article": "word-of-god-and-guidance-of-the-spirit", "line_id": "p7_b12_l00", "marker": "•" },
+    { "op": "strip_marker", "article": "word-of-god-and-guidance-of-the-spirit", "line_id": "p7_b16_l00", "marker": "•" },
+    { "op": "strip_marker", "article": "word-of-god-and-guidance-of-the-spirit", "line_id": "p8_b03_l00", "marker": "•" },
+    { "op": "strip_marker", "article": "word-of-god-and-guidance-of-the-spirit", "line_id": "p8_b05_l00", "marker": "•" },
+    { "op": "strip_marker", "article": "word-of-god-and-guidance-of-the-spirit", "line_id": "p8_b08_l00", "marker": "•" },
+    { "op": "strip_marker", "article": "word-of-god-and-guidance-of-the-spirit", "line_id": "p8_b10_l00", "marker": "•" },
+    { "op": "strip_marker", "article": "word-of-god-and-guidance-of-the-spirit", "line_id": "p9_b01_l00", "marker": "•" },
+    { "op": "strip_marker", "article": "word-of-god-and-guidance-of-the-spirit", "line_id": "p9_b04_l00", "marker": "•" },
+    { "op": "strip_marker", "article": "word-of-god-and-guidance-of-the-spirit", "line_id": "p9_b08_l00", "marker": "•" }
+  ]
+}

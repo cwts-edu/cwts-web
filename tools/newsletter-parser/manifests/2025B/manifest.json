@@ -1,0 +1,306 @@
+{
+  "issueId": "2025B",
+  "year": 2025,
+  "issueNumber": 2,
+  "publishDate": "2025-07",
+  "chineseDate": "二○二五年七月",
+  "title": "先求神的國和神的義",
+  "pdf": "/docs/newsletter/newsletter-2025B.pdf",
+  "coverImage": "/docs/newsletter/newsletter-2025B.pdf.cover.png",
+  "financialReport": {
+    "title": "財務報告",
+    "annualBudgetLabel": "2025年年度總預算",
+    "annualBudget": "$2,346,398",
+    "period": "2025年1至6月報告",
+    "items": [
+      { "label": "收入", "amount": "$692,843.00" },
+      { "label": "支出", "amount": "$876,536.00" },
+      { "label": "結餘", "amount": "-$183,693.00" }
+    ],
+    "sourceBlocks": ["p7_b22", "p7_b24", "p7_b27", "p7_b28", "p7_b29"]
+  },
+  "boardOfDirectors": {
+    "year": 2025,
+    "officers": [
+      { "role": "榮譽主席", "name": "陳道明牧師/博士" },
+      { "role": "主席", "name": "呂紹昌牧師/博士" },
+      { "role": "副主席", "name": "陳鎮和弟兄" },
+      { "role": "文書", "name": "李光陵牧師/博士" },
+      { "role": "財政", "name": "趙連春博士" }
+    ],
+    "members": [
+      "宋曹琍璇姐妹",
+      "陳海峰博士",
+      "歐陽貫宗牧師",
+      "單儉長老",
+      "蔡明謀牧師/博士"
+    ]
+  },
+  "articles": [
+    {
+      "order": 1,
+      "slug": "seek-first-the-kingdom-of-god",
+      "type": "article",
+      "category": "院長的話",
+      "title": "先求神的國和神的義",
+      "authors": [
+        { "name": "蔡明謀", "title": "院長/牧師/博士" }
+      ],
+      "translators": [
+        { "name": "金甌" }
+      ],
+      "pages": [1, 2],
+      "heroImage": {
+        "image": "p1_img01",
+        "alt": "先求神的國和神的義"
+      },
+      "metadataBlocks": ["p1_b05", "p1_b06", "p1_b09", "p2_b01"],
+      "flow": [
+        { "block": "p1_b07", "role": "dropcap" },
+        { "block": "p1_b08", "role": "lead" },
+        { "image": "p1_img02", "alt": "蔡明謀院長" },
+        { "block": "p1_b10", "role": "body" },
+        { "block": "p1_b13", "role": "body" },
+        { "block": "p1_b11", "role": "body" },
+        { "block": "p1_b14", "role": "heading", "level": 2 },
+        { "block": "p1_b15", "role": "body" },
+        { "block": "p1_b12", "role": "body" },
+        { "block": "p2_b05", "role": "heading", "level": 2 },
+        { "block": "p2_b06", "role": "body" },
+        { "block": "p2_b11", "role": "heading", "level": 2 },
+        { "block": "p2_b13", "role": "body" },
+        { "block": "p2_b02", "role": "heading", "level": 2 },
+        { "block": "p2_b04", "role": "body" },
+        { "block": "p2_b10", "role": "body" },
+        { "block": "p2_b14", "role": "body" },
+        { "block": "p2_b03", "role": "body" },
+        { "block": "p2_b07", "role": "heading", "level": 2 },
+        { "block": "p2_b08", "role": "body" },
+        { "block": "p2_b09", "role": "body" },
+        { "block": "p2_b12", "role": "body" },
+        { "block": "p2_b15", "role": "footnote" }
+      ]
+    },
+    {
+      "order": 2,
+      "slug": "daniel-tan-lectureship-2025",
+      "type": "article",
+      "category": "神學講堂",
+      "title": "陳道明牧師神學講堂",
+      "speakers": [
+        { "name": "Carmen Joy Imes", "title": "博士" }
+      ],
+      "editors": [
+        { "name": "金甌", "role": "整理" }
+      ],
+      "pages": [3],
+      "heroImage": {
+        "image": "p3_img01",
+        "alt": "陳道明牧師神學講堂"
+      },
+      "metadataBlocks": ["p3_b01", "p3_b02", "p3_b03"],
+      "flow": [
+        { "image": "p3_img03", "caption_block": "p3_b04", "alt": "講員Carmen Joy Imes博士" },
+        { "block": "p3_b05", "role": "dropcap" },
+        { "block": "p3_b06", "role": "body" },
+        { "block": "p3_b08", "role": "body" },
+        { "block": "p3_b10", "role": "body" },
+        { "block": "p3_b17", "role": "body" },
+        { "block": "p3_b20", "role": "heading", "level": 2 },
+        { "block": "p3_b21", "role": "body" },
+        { "block": "p3_b07", "role": "body" },
+        { "block": "p3_b09", "role": "body" },
+        { "block": "p3_b11", "role": "heading", "level": 3 },
+        { "block": "p3_b12", "role": "callout" },
+        { "block": "p3_b13", "role": "heading", "level": 3 },
+        { "block": "p3_b14", "role": "callout" },
+        { "block": "p3_b15", "role": "heading", "level": 3 },
+        { "block": "p3_b16", "role": "callout" },
+        { "block": "p3_b18", "role": "heading", "level": 3 },
+        { "block": "p3_b19", "role": "callout" },
+        { "image": "p8_img01", "alt": "2025陳道明牧師神學講堂海報" }
+      ]
+    },
+    {
+      "order": 3,
+      "slug": "graduation-testimonials-2025",
+      "type": "article",
+      "category": "畢業感言",
+      "title": "2025 畢業感言",
+      "pages": [4, 5],
+      "heroImage": {
+        "image": "p4_img01",
+        "alt": "2025 畢業感言"
+      },
+      "metadataBlocks": ["p4_b02", "p4_b03"],
+      "flow": [
+        { "image": "p4_img06", "caption_block": "p4_b01", "alt": "畢業生隊伍行進中" },
+        { "image": "p4_img07", "caption_block": "p4_b04", "alt": "快樂畢業日" },
+        { "image": "p4_img08", "caption_block": "p4_b05", "alt": "畢業生敬拜中" },
+        { "image": "p4_img09", "caption_block": "p4_b10", "alt": "按手差遣禮" },
+        { "image": "p4_img03", "alt": "雷浩" },
+        { "block": "p4_b06", "role": "heading", "level": 3 },
+        { "block": "p4_b08", "role": "body" },
+        { "block": "p4_b11", "role": "body" },
+        { "image": "p4_img04", "alt": "劉耀忠" },
+        { "block": "p4_b07", "role": "heading", "level": 3 },
+        { "block": "p4_b09", "role": "body" },
+        { "image": "p4_img05", "alt": "吳偉麗" },
+        { "block": "p4_b12", "role": "heading", "level": 3 },
+        { "block": "p4_b13", "role": "body" },
+        { "block": "p4_b15", "role": "body" },
+        { "image": "p4_img02", "alt": "韓晴璐" },
+        { "block": "p4_b14", "role": "heading", "level": 3 },
+        { "block": "p4_b16", "role": "body" },
+        { "image": "p5_img02", "alt": "杜益君" },
+        { "block": "p5_b01", "role": "heading", "level": 3 },
+        { "block": "p5_b04", "role": "body" },
+        { "image": "p5_img03", "alt": "黃宇飛" },
+        { "block": "p5_b02", "role": "heading", "level": 3 },
+        { "block": "p5_b05", "role": "body" },
+        { "block": "p5_b08", "role": "body" },
+        { "block": "p5_b10", "role": "body" },
+        { "image": "p5_img04", "alt": "楊春婷" },
+        { "block": "p5_b03", "role": "heading", "level": 3 },
+        { "block": "p5_b06", "role": "body" },
+        { "block": "p5_b09", "role": "body" },
+        { "image": "p5_img06", "caption_block": "p5_b11", "alt": "主理團畢業生合影" },
+        { "image": "p5_img07", "caption_block": "p5_b13", "alt": "院長訓導" },
+        { "image": "p5_img05", "alt": "陳林靜儀" },
+        { "block": "p5_b12", "role": "heading", "level": 3 },
+        { "block": "p5_b14", "role": "body" },
+        { "block": "p5_b16", "role": "body" },
+        { "block": "p5_b15", "role": "body" },
+        { "block": "p5_b17", "role": "body" }
+      ]
+    },
+    {
+      "order": 4,
+      "slug": "master-in-cross-cultural-leadership",
+      "type": "article",
+      "category": "新學位介紹",
+      "title": "基神推出2026新學位：跨文化領袖碩士",
+      "authors": [
+        { "name": "劉浩宇", "title": "博士/實踐神學副教授" }
+      ],
+      "translators": [
+        { "name": "金甌" }
+      ],
+      "pages": [6, 7],
+      "heroImage": {
+        "image": "p6_img02",
+        "alt": "跨文化領袖碩士學位"
+      },
+      "metadataBlocks": ["p6_b01", "p6_b07", "p6_b08"],
+      "flow": [
+        { "image": "p6_img01", "alt": "全球宣教新常態" },
+        { "block": "p6_b02", "role": "dropcap" },
+        { "block": "p6_b03", "role": "lead" },
+        { "block": "p6_b04", "role": "lead" },
+        { "block": "p6_b05", "role": "lead" },
+        { "block": "p6_b06", "role": "lead" },
+        { "block": "p6_b09", "role": "body" },
+        { "block": "p6_b12", "role": "body" },
+        { "block": "p6_b14", "role": "body" },
+        { "block": "p6_b10", "role": "body" },
+        { "block": "p6_b11", "role": "body" },
+        { "block": "p6_b13", "role": "body" },
+        { "block": "p7_b01", "role": "body" },
+        { "block": "p7_b03", "role": "body" },
+        { "block": "p7_b04", "role": "body" },
+        {
+          "page_crop": { "page": 7, "rect": [34, 370, 312, 608], "dpi": 200 },
+          "filename": "04-stackable-curriculum.jpg",
+          "alt": "六大可疊加課程單元設計"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "slug": "campus-news-2025b",
+      "type": "gallery",
+      "category": "學院動態",
+      "title": "學院動態",
+      "pages": [7],
+      "heroImage": {
+        "image": "p7_img02",
+        "alt": "學院動態"
+      },
+      "metadataBlocks": ["p7_b02"],
+      "flow": [
+        { "image": "p7_img02", "alt": "學院動態" },
+        { "image": "p7_img07", "alt": "學院動態" },
+        { "image": "p7_img03", "alt": "學院動態" },
+        { "image": "p7_img06", "alt": "學院動態" },
+        { "image": "p7_img05", "alt": "學院動態" },
+        { "image": "p7_img04", "alt": "學院動態" }
+      ]
+    },
+    {
+      "order": 6,
+      "slug": "upcoming-events-2025",
+      "type": "events",
+      "category": "基神大事記",
+      "title": "基神8～10月大事記",
+      "pages": [7],
+      "heroImage": {
+        "image": "p7_img01",
+        "alt": "基神8～10月大事記"
+      },
+      "metadataBlocks": ["p7_b23"],
+      "flow": [
+        { "block": "p7_b25", "role": "body", "lines": [0] },
+        { "block": "p7_b26", "role": "body", "lines": [0] },
+        { "block": "p7_b25", "role": "body", "lines": [1] },
+        { "block": "p7_b26", "role": "body", "lines": [1] },
+        { "block": "p7_b25", "role": "body", "lines": [2] },
+        { "block": "p7_b26", "role": "body", "lines": [2] },
+        { "block": "p7_b25", "role": "body", "lines": [3] },
+        { "block": "p7_b26", "role": "body", "lines": [3] },
+        { "block": "p7_b25", "role": "body", "lines": [4] },
+        { "block": "p7_b26", "role": "body", "lines": [4] }
+      ]
+    }
+  ],
+  "excluded_blocks": [
+    { "block": "p1_b01", "reason": "masthead" },
+    { "block": "p1_b02", "reason": "issue_date" },
+    { "block": "p1_b03", "reason": "masthead" },
+    { "block": "p1_b04", "reason": "masthead" },
+    { "block": "p1_b16", "reason": "board_of_directors" },
+    { "block": "p1_b17", "reason": "motto" },
+    { "block": "p1_b18", "reason": "ats_badge" },
+    { "block": "p1_b19", "reason": "board_of_directors" },
+    { "block": "p1_b20", "reason": "board_of_directors" },
+    { "block": "p2_b16", "reason": "page_number" },
+    { "block": "p2_b17", "reason": "page_number" },
+    { "block": "p3_b22", "reason": "page_number" },
+    { "block": "p4_b17", "reason": "page_number" },
+    { "block": "p5_b07", "reason": "off_page_artifact" },
+    { "block": "p5_b18", "reason": "page_number" },
+    { "block": "p6_b15", "reason": "page_number" },
+    { "block": "p7_b05", "reason": "rendered_as_table_image" },
+    { "block": "p7_b06", "reason": "rendered_as_table_image" },
+    { "block": "p7_b07", "reason": "rendered_as_table_image" },
+    { "block": "p7_b08", "reason": "rendered_as_table_image" },
+    { "block": "p7_b09", "reason": "rendered_as_table_image" },
+    { "block": "p7_b10", "reason": "rendered_as_table_image" },
+    { "block": "p7_b11", "reason": "rendered_as_table_image" },
+    { "block": "p7_b12", "reason": "rendered_as_table_image" },
+    { "block": "p7_b13", "reason": "rendered_as_table_image" },
+    { "block": "p7_b14", "reason": "rendered_as_table_image" },
+    { "block": "p7_b15", "reason": "rendered_as_table_image" },
+    { "block": "p7_b16", "reason": "rendered_as_table_image" },
+    { "block": "p7_b17", "reason": "rendered_as_table_image" },
+    { "block": "p7_b18", "reason": "rendered_as_table_image" },
+    { "block": "p7_b19", "reason": "rendered_as_table_image" },
+    { "block": "p7_b20", "reason": "rendered_as_table_image" },
+    { "block": "p7_b21", "reason": "rendered_as_table_image" },
+    { "block": "p7_b30", "reason": "page_number" },
+    { "block": "p8_b01", "reason": "back_cover_mailer" },
+    { "block": "p8_b02", "reason": "back_cover_mailer" },
+    { "block": "p8_b03", "reason": "back_cover_mailer" },
+    { "block": "p8_b04", "reason": "back_cover_mailer" },
+    { "block": "p8_b05", "reason": "page_number" }
+  ]
+}

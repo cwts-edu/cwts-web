@@ -22,3 +22,8 @@ pnpm-debug.log*
 
 # Do not checkin original assets because they are usually quite large
 assets-original/
+
+# Newsletter PDF parser local artifacts
+tools/newsletter-parser/.venv/
+tools/newsletter-parser/work/
+tools/newsletter-parser/__pycache__/

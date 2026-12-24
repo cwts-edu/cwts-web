@@ -1,0 +1,35 @@
+{
+  "issue": "2025C",
+  "operations": [
+    {
+      "op": "join_hyphen",
+      "article": "image-of-god-name-and-gender",
+      "boundary_id": "p4_b06_l06->p4_b06_l07",
+      "keep_hyphen": false
+    },
+    {
+      "op": "join_hyphen",
+      "article": "image-of-god-name-and-gender",
+      "boundary_id": "p5_b04_l09->p5_b04_l10",
+      "keep_hyphen": false
+    },
+    {
+      "op": "set_heading",
+      "article": "image-of-god-name-and-gender",
+      "line_id": "p4_b10_l00",
+      "level": 2
+    },
+    {
+      "op": "set_heading",
+      "article": "image-of-god-name-and-gender",
+      "line_id": "p4_b10_l01",
+      "level": 3
+    },
+    {
+      "op": "set_heading",
+      "article": "image-of-god-name-and-gender",
+      "line_id": "p5_b03_l09",
+      "level": 3
+    }
+  ]
+}

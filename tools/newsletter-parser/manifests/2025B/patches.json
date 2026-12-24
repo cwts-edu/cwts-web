@@ -1,0 +1,37 @@
+{
+  "issueId": "2025B",
+  "operations": [
+    {
+      "op": "join_hyphen",
+      "article": "daniel-tan-lectureship-2025",
+      "boundary_id": "p3_b10_l15->p3_b10_l16",
+      "keep_hyphen": false
+    },
+    {
+      "op": "set_heading",
+      "article": "daniel-tan-lectureship-2025",
+      "line_id": "p3_b07_l06",
+      "level": 2
+    },
+    {
+      "op": "split_paragraph",
+      "article": "upcoming-events-2025",
+      "boundary_id": "p7_b26_l00->p7_b25_l01"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "upcoming-events-2025",
+      "boundary_id": "p7_b26_l01->p7_b25_l02"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "upcoming-events-2025",
+      "boundary_id": "p7_b26_l02->p7_b25_l03"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "upcoming-events-2025",
+      "boundary_id": "p7_b26_l03->p7_b25_l04"
+    }
+  ]
+}

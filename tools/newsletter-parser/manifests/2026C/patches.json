@@ -1,0 +1,83 @@
+{
+  "issue": "2026C",
+  "operations": [
+    {
+      "op": "join_hyphen",
+      "article": "pure-and-undivided-heart",
+      "boundary_id": "p2_b11_l03->p2_b11_l04",
+      "keep_hyphen": true
+    },
+    {
+      "op": "join_hyphen",
+      "article": "cross-generational-family-systems",
+      "boundary_id": "p4_b14_l00->p4_b14_l01",
+      "keep_hyphen": false
+    },
+    {
+      "op": "join_hyphen",
+      "article": "cross-generational-family-systems",
+      "boundary_id": "p5_b07_l00->p5_b07_l01",
+      "keep_hyphen": false
+    },
+    {
+      "op": "join_hyphen",
+      "article": "cross-generational-family-systems",
+      "boundary_id": "p5_b07_l02->p5_b07_l03",
+      "keep_hyphen": false
+    },
+    {
+      "op": "strip_marker",
+      "article": "spring-certificate-courses",
+      "line_id": "p6_b10_l00",
+      "marker": "\uf084"
+    },
+    {
+      "op": "strip_marker",
+      "article": "spring-certificate-courses",
+      "line_id": "p6_b10_l04",
+      "marker": "\uf084"
+    },
+    {
+      "op": "strip_marker",
+      "article": "spring-certificate-courses",
+      "line_id": "p6_b10_l09",
+      "marker": "\uf084"
+    },
+    {
+      "op": "set_heading",
+      "article": "spring-certificate-courses",
+      "line_ids": ["p6_b10_l00", "p6_b10_l01"],
+      "level": 3
+    },
+    {
+      "op": "set_heading",
+      "article": "spring-certificate-courses",
+      "line_ids": ["p6_b10_l04", "p6_b10_l05"],
+      "level": 3
+    },
+    {
+      "op": "set_heading",
+      "article": "spring-certificate-courses",
+      "line_id": "p6_b10_l09",
+      "level": 3
+    },
+    {
+      "op": "set_heading",
+      "article": "2027-babc",
+      "line_id": "p7_b16_l00",
+      "level": 2
+    },
+    {
+      "op": "set_heading",
+      "article": "2027-babc",
+      "line_id": "p7_b14_l00",
+      "level": 2
+    },
+    {
+      "op": "set_heading",
+      "article": "2027-babc",
+      "line_id": "p7_b10_l00",
+      "level": 2
+    }
+  ]
+}

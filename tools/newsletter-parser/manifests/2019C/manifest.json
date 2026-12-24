@@ -1,0 +1,389 @@
+{
+  "issueId": "2019C",
+  "year": 2019,
+  "issueNumber": 3,
+  "publishDate": "2019-07",
+  "chineseDate": "二○一九年七月",
+  "title": "畢業典禮上的勸勉：傳道者的品格",
+  "pdf": "/docs/newsletter/newsletter-2019C.pdf",
+  "coverImage": "/docs/newsletter/newsletter-2019C.pdf.cover.png",
+  "financialReport": {
+    "title": "2019年財務報告",
+    "annualBudgetLabel": "2019年年度總預算",
+    "annualBudget": "$1,595,325",
+    "period": "2019年1至2月財務報告",
+    "items": [
+      { "label": "收入", "amount": "$593,633" },
+      { "label": "支出", "amount": "$683,058" },
+      { "label": "結餘", "amount": "-$89,425" }
+    ],
+    "sourceBlocks": ["p7_b15"]
+  },
+  "boardOfDirectors": {
+    "year": 2019,
+    "officers": [
+      { "role": "主席", "name": "孫雅各牧師" },
+      { "role": "榮譽主席", "name": "陳道明牧師" },
+      { "role": "副主席", "name": "鄭欽炎牧師" },
+      { "role": "文書", "name": "宋仲虎先生" },
+      { "role": "財政", "name": "方潤生先生" }
+    ],
+    "members": [
+      "黃呈松博士",
+      "饒孝柏博士",
+      "趙連春博士",
+      "呂紹昌牧師"
+    ]
+  },
+  "articles": [
+    {
+      "order": 1,
+      "slug": "character-of-a-preacher",
+      "type": "article",
+      "category": "畢業典禮",
+      "title": "畢業典禮上的勸勉：傳道者的品格",
+      "authors": [
+        { "name": "周功和", "title": "牧師" }
+      ],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [1, 2],
+      "heroImage": {
+        "image": "p1_img03",
+        "alt": "周功和牧師於2019年畢業典禮上證道勸勉"
+      },
+      "metadataBlocks": ["p1_b05", "p1_b06", "p1_b07"],
+      "flow": [
+        { "block": "p1_b09", "role": "dropcap" },
+        { "block": "p1_b10", "role": "lead" },
+        { "block": "p1_b11", "role": "lead" },
+        { "block": "p1_b12", "role": "lead" },
+        { "block": "p1_b13", "role": "lead" },
+        { "block": "p1_b15", "role": "lead" },
+        { "block": "p1_b17", "role": "lead" },
+        { "block": "p1_b18", "role": "lead" },
+        { "block": "p1_b20", "role": "body" },
+        { "block": "p1_b27", "role": "heading", "level": 2 },
+        { "block": "p1_b31", "role": "body" },
+        { "block": "p1_b21", "role": "heading", "level": 2 },
+        { "block": "p1_b24", "role": "body" },
+        { "block": "p1_b35", "role": "body" },
+        { "block": "p2_b16", "role": "heading", "level": 2 },
+        { "block": "p2_b18", "role": "body" },
+        { "block": "p2_b17", "role": "body" },
+        { "block": "p2_b19", "role": "body" },
+        {
+          "image": "p2_img04",
+          "caption_block": "p2_b20",
+          "alt": "願我一生求主管理"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "slug": "path-of-faith-after-stirring-the-nest",
+      "type": "article",
+      "category": "院長的話",
+      "title": "攪動鷹巢後的信心路",
+      "authors": [
+        { "name": "呂紹昌", "title": "院長/牧師/博士" }
+      ],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [2],
+      "heroImage": {
+        "image": "p2_img02",
+        "alt": "呂紹昌院長"
+      },
+      "metadataBlocks": ["p2_b01", "p2_b02"],
+      "flow": [
+        { "block": "p2_b03", "role": "body" },
+        { "block": "p2_b05", "role": "body" },
+        { "block": "p2_b06", "role": "body" },
+        { "block": "p2_b09", "role": "body" },
+        { "block": "p2_b13", "role": "body" },
+        { "block": "p2_b04", "role": "body" },
+        { "block": "p2_b10", "role": "body" },
+        { "block": "p2_b07", "role": "body" },
+        { "block": "p2_b08", "role": "body" },
+        { "block": "p2_b11", "role": "body" },
+        { "block": "p2_b12", "role": "body" },
+        { "block": "p2_b14", "role": "body" }
+      ]
+    },
+    {
+      "order": 3,
+      "slug": "abc-theology-professor-joins-cwts",
+      "type": "article",
+      "category": "新教授見證",
+      "title": "ABC神學教授委身基神",
+      "authors": [
+        { "name": "陳聲漢", "title": "舊約副教授/博士" }
+      ],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [3],
+      "heroImage": {
+        "image": "p3_img02",
+        "alt": "ABC神學教授委身基神"
+      },
+      "metadataBlocks": ["p3_b03", "p3_b06", "p3_b07"],
+      "flow": [
+        { "block": "p3_b01", "role": "dropcap" },
+        { "block": "p3_b02", "role": "lead" },
+        { "block": "p3_b04", "role": "lead" },
+        { "block": "p3_b05", "role": "lead" },
+        { "block": "p3_b08", "role": "body" },
+        { "block": "p3_b13", "role": "body" },
+        { "block": "p3_b18", "role": "body" },
+        {
+          "image": "p3_img03",
+          "caption_block": "p3_b11",
+          "alt": "陳聲漢教授全家福"
+        },
+        { "block": "p3_b12", "role": "body" },
+        { "block": "p3_b14", "role": "body" },
+        { "block": "p3_b16", "role": "body" },
+        { "block": "p3_b19", "role": "body" },
+        { "block": "p3_b09", "role": "body" },
+        { "block": "p3_b10", "role": "body" },
+        { "block": "p3_b15", "role": "body" },
+        { "block": "p3_b17", "role": "body" }
+      ]
+    },
+    {
+      "order": 4,
+      "slug": "graduation-testimonies-2019",
+      "type": "article",
+      "category": "畢業感言",
+      "title": "讓我們一同見證",
+      "authors": [],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [4, 5, 6],
+      "metadataBlocks": ["p4_b01", "p4_b02", "p6_b01"],
+      "flow": [
+        { "block": "p4_b03", "role": "dropcap" },
+        { "block": "p4_b04", "role": "lead" },
+        { "block": "p4_b05", "role": "lead" },
+        { "block": "p4_b06", "role": "lead" },
+        { "block": "p4_b07", "role": "lead" },
+        { "block": "p4_b08", "role": "lead" },
+        {
+          "image": "p4_img03",
+          "caption_block": "p4_b13",
+          "alt": "教牧博士畢業生卓爾君"
+        },
+        { "block": "p4_b14", "role": "heading", "level": 3 },
+        { "block": "p4_b15", "role": "body" },
+        { "block": "p4_b10", "role": "body" },
+        { "block": "p4_b12", "role": "body" },
+        { "block": "p4_b16", "role": "heading", "level": 3 },
+        { "block": "p4_b18", "role": "body" },
+        {
+          "image": "p4_img04",
+          "caption_block": "p4_b09",
+          "alt": "謹記學院的託付—忠心為主作工"
+        },
+        { "block": "p4_b11", "role": "body" },
+        { "block": "p4_b17", "role": "heading", "level": 3 },
+        { "block": "p4_b19", "role": "body" },
+        { "block": "p4_b20", "role": "body" },
+        { "block": "p4_b21", "role": "body" },
+        {
+          "image": "p4_img02",
+          "caption_block": "p4_b22",
+          "alt": "走出校園，奔向禾場。"
+        },
+        {
+          "image": "p5_img04",
+          "caption_block": "p5_b03",
+          "alt": "這是耶和華所定的日子"
+        },
+        { "block": "p5_b04", "role": "heading", "level": 3 },
+        { "block": "p5_b05", "role": "body" },
+        { "block": "p5_b10", "role": "body" },
+        { "block": "p5_b11", "role": "heading", "level": 3 },
+        { "block": "p5_b13", "role": "body" },
+        { "block": "p5_b17", "role": "body" },
+        { "block": "p5_b18", "role": "body" },
+        { "block": "p5_b20", "role": "body" },
+        { "block": "p5_b22", "role": "heading", "level": 3, "lines": [0] },
+        { "block": "p5_b22", "role": "body", "lines": [1, 2, 3, 4, 5] },
+        { "block": "p5_b01", "role": "body" },
+        {
+          "image": "p6_img04",
+          "caption_block": "p6_b03",
+          "alt": "唐小兵同學獲得服務獎"
+        },
+        { "block": "p5_b06", "role": "heading", "level": 3 },
+        { "block": "p5_b08", "role": "body" },
+        { "block": "p5_b12", "role": "heading", "level": 3 },
+        { "block": "p5_b14", "role": "body" },
+        { "block": "p5_b19", "role": "heading", "level": 3 },
+        { "block": "p5_b21", "role": "body" },
+        { "block": "p5_b23", "role": "body" },
+        { "block": "p5_b02", "role": "body" },
+        { "block": "p5_b07", "role": "heading", "level": 3 },
+        { "block": "p5_b09", "role": "body" },
+        { "block": "p5_b15", "role": "heading", "level": 3 },
+        { "block": "p5_b16", "role": "body" },
+        {
+          "image": "p6_img03",
+          "caption_block": "p6_b04",
+          "alt": "冉茂圻同學獲得畢業生成績優異獎及講道獎"
+        },
+        { "block": "p5_b24", "role": "heading", "level": 3 },
+        { "block": "p5_b25", "role": "body" },
+        { "block": "p6_b06", "role": "body" },
+        { "block": "p6_b09", "role": "heading", "level": 3 },
+        { "block": "p6_b10", "role": "body" },
+        { "block": "p6_b14", "role": "body" },
+        { "block": "p6_b17", "role": "heading", "level": 3 },
+        { "block": "p6_b18", "role": "body" },
+        { "block": "p6_b02", "role": "body" },
+        { "block": "p6_b07", "role": "heading", "level": 3 },
+        { "block": "p6_b08", "role": "body" },
+        { "block": "p6_b11", "role": "body" },
+        { "block": "p6_b15", "role": "heading", "level": 3 },
+        { "block": "p6_b16", "role": "body" },
+        { "block": "p6_b05", "role": "body" },
+        { "block": "p6_b12", "role": "heading", "level": 3 },
+        { "block": "p6_b13", "role": "body" },
+        {
+          "image": "p6_img05",
+          "caption_block": "p6_b19",
+          "alt": "我在敬拜中獻上自己"
+        },
+        {
+          "image": "p6_img02",
+          "caption_block": "p6_b20",
+          "alt": "主啊，主啊，我在這裡。"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "slug": "online-mam-degree-program",
+      "type": "article",
+      "category": "課程推介",
+      "title": "歡迎報讀基神教牧碩士網路學位課程",
+      "authors": [
+        { "name": "蔡明謀", "title": "教務主任/牧師" }
+      ],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [7],
+      "metadataBlocks": ["p7_b01", "p7_b02"],
+      "flow": [
+        { "block": "p7_b03", "role": "body" },
+        { "block": "p7_b07", "role": "body" },
+        { "block": "p7_b04", "role": "body" },
+        { "block": "p7_b06", "role": "body" },
+        { "block": "p7_b05", "role": "body" },
+        { "block": "p7_b08", "role": "body" }
+      ]
+    },
+    {
+      "order": 6,
+      "slug": "seminary-news-2019c",
+      "type": "article",
+      "category": "學院動態",
+      "title": "學院動態",
+      "authors": [],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [7],
+      "metadataBlocks": ["p7_b10"],
+      "flow": [
+        { "block": "p7_b09", "role": "body" },
+        { "block": "p7_b13", "role": "body" },
+        { "block": "p7_b11", "role": "body" },
+        {
+          "image": "p7_img01",
+          "caption_block": "p7_b12",
+          "alt": "《摩西五經的彌賽亞異象》封面"
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "slug": "support-offering",
+      "type": "article",
+      "category": "奉獻支持",
+      "title": "奉獻支持",
+      "authors": [],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [7],
+      "metadataBlocks": ["p7_b14"],
+      "flow": [
+        { "block": "p7_b16", "role": "body" }
+      ]
+    }
+  ],
+  "excluded_blocks": [
+    { "block": "p1_b01", "reason": "masthead" },
+    { "block": "p1_b02", "reason": "masthead" },
+    { "block": "p1_b03", "reason": "masthead" },
+    { "block": "p1_b04", "reason": "masthead" },
+    { "block": "p1_b08", "reason": "motto" },
+    { "block": "p1_b14", "reason": "ats_badge" },
+    { "block": "p1_b16", "reason": "ats_badge" },
+    { "block": "p1_b19", "reason": "printed_toc" },
+    { "block": "p1_b22", "reason": "printed_toc" },
+    { "block": "p1_b23", "reason": "printed_toc" },
+    { "block": "p1_b25", "reason": "printed_toc" },
+    { "block": "p1_b26", "reason": "printed_toc" },
+    { "block": "p1_b28", "reason": "printed_toc" },
+    { "block": "p1_b29", "reason": "printed_toc" },
+    { "block": "p1_b30", "reason": "printed_toc" },
+    { "block": "p1_b32", "reason": "printed_toc" },
+    { "block": "p1_b33", "reason": "printed_toc" },
+    { "block": "p1_b34", "reason": "board_of_directors" },
+    { "block": "p1_b36", "reason": "board_of_directors" },
+    { "block": "p1_b37", "reason": "board_of_directors" },
+    { "block": "p1_b38", "reason": "board_of_directors" },
+    { "block": "p1_b39", "reason": "board_of_directors" },
+    { "block": "p1_b40", "reason": "board_of_directors" },
+    { "block": "p1_b41", "reason": "board_of_directors" },
+    { "block": "p1_b42", "reason": "board_of_directors" },
+    { "block": "p1_b43", "reason": "board_of_directors" },
+    { "block": "p1_b44", "reason": "board_of_directors" },
+    { "block": "p1_b45", "reason": "board_of_directors" },
+    { "block": "p1_b46", "reason": "board_of_directors" },
+    { "block": "p1_b47", "reason": "board_of_directors" },
+    { "block": "p1_b48", "reason": "board_of_directors" },
+    { "block": "p1_b49", "reason": "continuation_marker" },
+    { "block": "p2_b15", "reason": "continuation_marker" },
+    { "block": "p2_b21", "reason": "page_number" },
+    { "block": "p3_b20", "reason": "page_number" },
+    { "block": "p4_b23", "reason": "page_number" },
+    { "block": "p5_b26", "reason": "page_number" },
+    { "block": "p6_b21", "reason": "page_number" },
+    { "block": "p7_b17", "reason": "page_number" },
+    { "block": "p8_b01", "reason": "back_cover_mailer" },
+    { "block": "p8_b02", "reason": "back_cover_mailer" },
+    { "block": "p8_b03", "reason": "back_cover_mailer" },
+    { "block": "p8_b04", "reason": "back_cover_mailer" },
+    { "block": "p8_b05", "reason": "back_cover_promo" },
+    { "block": "p8_b06", "reason": "back_cover_promo" },
+    { "block": "p8_b07", "reason": "back_cover_promo" },
+    { "block": "p8_b08", "reason": "back_cover_promo" },
+    { "block": "p8_b09", "reason": "back_cover_promo" },
+    { "block": "p8_b10", "reason": "back_cover_promo" },
+    { "block": "p8_b11", "reason": "back_cover_promo" },
+    { "block": "p8_b12", "reason": "back_cover_promo" },
+    { "block": "p8_b13", "reason": "back_cover_promo" },
+    { "block": "p8_b14", "reason": "back_cover_promo" },
+    { "block": "p8_b15", "reason": "back_cover_promo" },
+    { "block": "p8_b16", "reason": "back_cover_promo" }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "issueId": "2026C",
+  "year": 2026,
+  "issueNumber": 3,
+  "publishDate": "2026-12",
+  "chineseDate": "二○二六年十二月",
+  "title": "純一清潔的心",
+  "pdf": "/docs/newsletter/newsletter-2026C.pdf",
+  "coverImage": "/docs/newsletter/newsletter-2026C.pdf.cover.png",
+  "financialReport": {
+    "title": "2026年財務報告",
+    "annualBudgetLabel": "2026年年度總預算",
+    "annualBudget": "$2,600,042",
+    "period": "2026年1至11月報告",
+    "items": [
+      { "label": "收入", "amount": "$1,747,602.32" },
+      { "label": "支出", "amount": "$1,719,812.97" },
+      { "label": "結餘", "amount": "$27,789.35" }
+    ],
+    "sourceBlocks": ["p6_b12", "p6_b14", "p6_b15", "p6_b16"]
+  },
+  "boardOfDirectors": {
+    "year": 2026,
+    "officers": [
+      { "role": "榮譽主席", "name": "陳道明牧師/博士" },
+      { "role": "主席", "name": "呂紹昌牧師/博士" },
+      { "role": "副主席", "name": "孫雅各牧師/博士" },
+      { "role": "文書", "name": "黃呈松長老/博士" },
+      { "role": "財務", "name": "陳海峰博士" }
+    ],
+    "members": [
+      "宋曹琍璇姐妹",
+      "歐陽貫宗牧師",
+      "單儉長老",
+      "林恆志牧師/博士",
+      "趙連春博士",
+      "陳光牧師/博士",
+      "蔡明謀牧師/博士"
+    ]
+  },
+  "articles": [
+    {
+      "order": 1,
+      "slug": "pure-and-undivided-heart",
+      "type": "article",
+      "category": "院長的話",
+      "title": "純一清潔的心",
+      "authors": [
+        { "name": "蔡明謀", "title": "院長/牧師/博士" }
+      ],
+      "translators": [
+        { "name": "金甌", "role": "翻譯整理" }
+      ],
+      "pages": [1, 2],
+      "heroImage": {
+        "image": "p1_img01",
+        "alt": "純一清潔的心"
+      },
+      "metadataBlocks": ["p1_b05", "p1_b08", "p2_b01"],
+      "flow": [
+        { "block": "p1_b06", "role": "dropcap" },
+        { "block": "p1_b07", "role": "lead" },
+        { "block": "p1_b09", "role": "body" },
+        { "block": "p1_b14", "role": "body" },
+        { "block": "p1_b10", "role": "body" },
+        { "block": "p1_b13", "role": "body" },
+        { "block": "p1_b11", "role": "body" },
+        { "block": "p1_b12", "role": "body" },
+        { "block": "p1_b15", "role": "body" },
+        { "block": "p2_b04", "role": "body" },
+        { "block": "p2_b09", "role": "body" },
+        { "block": "p2_b10", "role": "body" },
+        { "block": "p2_b14", "role": "body" },
+        { "block": "p2_b18", "role": "body" },
+        { "block": "p2_b22", "role": "body" },
+        { "block": "p2_b02", "role": "body" },
+        { "block": "p2_b05", "role": "heading", "level": 2 },
+        { "block": "p2_b07", "role": "body" },
+        { "block": "p2_b08", "role": "body" },
+        { "block": "p2_b11", "role": "body" },
+        { "block": "p2_b17", "role": "body" },
+        { "block": "p2_b24", "role": "body" },
+        { "block": "p2_b03", "role": "body" },
+        { "block": "p2_b06", "role": "body" },
+        { "block": "p2_b12", "role": "heading", "level": 2 },
+        { "block": "p2_b13", "role": "body" },
+        { "block": "p2_b15", "role": "body" },
+        { "block": "p2_b16", "role": "body" },
+        { "block": "p2_b19", "role": "body" },
+        { "block": "p2_b20", "role": "body" },
+        { "block": "p2_b21", "role": "body" },
+        { "block": "p2_b23", "role": "body" }
+      ]
+    },
+    {
+      "order": 2,
+      "slug": "mstb-highlights",
+      "type": "gallery",
+      "category": "MSTB集錦",
+      "title": "感恩餐會集錦",
+      "pages": [3],
+      "heroImage": {
+        "image": "p3_img01",
+        "alt": "滿堂嘉賓"
+      },
+      "metadataBlocks": ["p3_b01"],
+      "flow": [
+        { "image": "p3_img02", "caption_block": "p3_b02", "alt": "同頌主恩" },
+        { "image": "p3_img01", "caption_block": "p3_b03", "alt": "滿堂嘉賓" },
+        { "image": "p3_img04", "caption_block": "p3_b04", "alt": "陳道明牧師信息分享" },
+        { "image": "p3_img06", "caption_block": "p3_b05", "alt": "劉浩宇博士報告" },
+        { "image": "p3_img03", "caption_block": "p3_b06", "alt": "陳道明牧師勉勵" },
+        { "image": "p3_img05", "caption_block": "p3_b07", "alt": "蔡明謀院長分享" },
+        { "image": "p3_img10", "caption_block": "p3_b08", "alt": "陳牧師與董事合影" },
+        { "image": "p3_img11", "caption_block": "p3_b11", "alt": "陳牧師與基神教職合影" },
+        { "image": "p3_img07", "caption_block": "p3_b10", "alt": "基神學生家庭" },
+        { "image": "p3_img09", "caption_block": "p3_b09", "alt": "同心感恩敬拜" },
+        { "image": "p3_img08", "caption_block": "p3_b12", "alt": "牧長嘉賓與校友" },
+        {
+          "page_crop": { "page": 3, "rect": [276, 553, 597, 751], "dpi": 200 },
+          "filename": "02-photo-12.jpg",
+          "caption_block": "p3_b13",
+          "alt": "嘉賓享受心靈的饗宴"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "slug": "cross-generational-family-systems",
+      "type": "article",
+      "category": "神學園地",
+      "title": "跨世代的家庭系統",
+      "subtitle": "從雅各與約瑟的故事中學習",
+      "authors": [
+        {
+          "name": "Joey Fung",
+          "title": "PhD",
+          "affiliation": "Fuller Theological Seminary, School of Psychology & Marriage and Family Therapy"
+        }
+      ],
+      "translators": [
+        { "name": "金甌" }
+      ],
+      "pages": [4, 5],
+      "heroImage": {
+        "image": "p4_img01",
+        "alt": "跨世代的家庭系統"
+      },
+      "metadataBlocks": ["p4_b01", "p4_b02", "p4_b03"],
+      "flow": [
+        { "block": "p4_b04", "role": "body" },
+        { "block": "p4_b07", "role": "body" },
+        { "block": "p4_b12", "role": "body" },
+        { "block": "p4_b14", "role": "body" },
+        { "block": "p4_b05", "role": "body" },
+        { "block": "p4_b06", "role": "body" },
+        { "block": "p4_b08", "role": "body" },
+        { "block": "p4_b09", "role": "body" },
+        { "block": "p4_b10", "role": "body" },
+        { "block": "p4_b11", "role": "body" },
+        { "block": "p4_b13", "role": "body" },
+        { "block": "p5_b01", "role": "body" },
+        { "block": "p5_b03", "role": "body" },
+        { "block": "p5_b07", "role": "body" },
+        { "block": "p5_b11", "role": "body" },
+        { "block": "p5_b14", "role": "body" },
+        { "block": "p5_b02", "role": "body" },
+        { "block": "p5_b05", "role": "body" },
+        { "block": "p5_b06", "role": "body" },
+        { "block": "p5_b08", "role": "body" },
+        { "block": "p5_b09", "role": "body" },
+        { "block": "p5_b10", "role": "body" },
+        { "block": "p5_b12", "role": "body" },
+        { "block": "p5_b13", "role": "body" }
+      ]
+    },
+    {
+      "order": 4,
+      "slug": "spring-certificate-courses",
+      "type": "article",
+      "category": "課程介紹",
+      "title": "春季證書課程",
+      "pages": [6],
+      "heroImage": {
+        "image": "p6_img01",
+        "alt": "春季證書課程"
+      },
+      "metadataBlocks": ["p6_b01", "p6_b02"],
+      "flow": [
+        { "block": "p6_b03", "role": "dropcap" },
+        { "block": "p6_b04", "role": "body" },
+        { "block": "p6_b07", "role": "body" },
+        { "block": "p6_b08", "role": "body" },
+        { "block": "p6_b09", "role": "heading", "level": 2 },
+        { "block": "p6_b10", "role": "body" },
+        { "block": "p6_b11", "role": "body" },
+        { "block": "p6_b13", "role": "callout" },
+        { "image": "p6_img03", "caption_block": "p6_b17", "alt": "掃碼了解近期課程" }
+      ]
+    },
+    {
+      "order": 5,
+      "slug": "2027-babc",
+      "type": "article",
+      "category": "基督徒教育大會",
+      "title": "讓信仰在家開花結果",
+      "subtitle": "2027灣區基督徒教育大會",
+      "authors": [
+        { "name": "羅一強", "title": "實踐神學副教授/牧師/博士" }
+      ],
+      "pages": [7],
+      "heroImage": {
+        "image": "p8_img02",
+        "alt": "2027 第13屆灣區華人基督徒教育大會"
+      },
+      "metadataBlocks": ["p7_b01", "p7_b02", "p7_b04"],
+      "flow": [
+        { "block": "p7_b05", "role": "dropcap" },
+        { "block": "p7_b06", "role": "body" },
+        { "block": "p7_b11", "role": "body" },
+        { "block": "p7_b16", "role": "body" },
+        { "block": "p7_b18", "role": "body" },
+        { "block": "p7_b21", "role": "body" },
+        { "block": "p7_b07", "role": "body" },
+        { "block": "p7_b09", "role": "body" },
+        { "block": "p7_b12", "role": "body" },
+        { "block": "p7_b14", "role": "body" },
+        { "block": "p7_b17", "role": "body" },
+        { "block": "p7_b20", "role": "body" },
+        { "block": "p7_b03", "role": "body" },
+        { "block": "p7_b08", "role": "body" },
+        { "block": "p7_b10", "role": "body" },
+        { "block": "p7_b13", "role": "body" },
+        { "block": "p7_b15", "role": "body" },
+        { "block": "p7_b19", "role": "body" }
+      ]
+    }
+  ],
+  "excluded_blocks": [
+    { "block": "p1_b01", "reason": "masthead" },
+    { "block": "p1_b02", "reason": "masthead_date" },
+    { "block": "p1_b03", "reason": "masthead" },
+    { "block": "p1_b04", "reason": "masthead" },
+    { "block": "p1_b16", "reason": "board_list" },
+    { "block": "p1_b17", "reason": "board_list" },
+    { "block": "p1_b18", "reason": "motto" },
+    { "block": "p1_b19", "reason": "ats_badge" },
+    { "block": "p1_b20", "reason": "board_list" },
+    { "block": "p1_b21", "reason": "ats_badge" },
+    { "block": "p2_b25", "reason": "page_number" },
+    { "block": "p2_b26", "reason": "page_number" },
+    { "block": "p3_b14", "reason": "page_number" },
+    { "block": "p4_b15", "reason": "page_number" },
+    { "block": "p5_b04", "reason": "off_page_artifact" },
+    { "block": "p5_b15", "reason": "page_number" },
+    { "block": "p6_b05", "reason": "flyer_overlay" },
+    { "block": "p6_b06", "reason": "flyer_overlay" },
+    { "block": "p6_b18", "reason": "page_number" },
+    { "block": "p7_b22", "reason": "subscription_qr" },
+    { "block": "p7_b23", "reason": "page_number" },
+    { "block": "p8_b01", "reason": "back_cover_mailer" },
+    { "block": "p8_b02", "reason": "back_cover_mailer" },
+    { "block": "p8_b03", "reason": "back_cover_mailer" },
+    { "block": "p8_b04", "reason": "back_cover_mailer" }
+  ]
+}

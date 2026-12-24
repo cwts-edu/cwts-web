@@ -1,0 +1,275 @@
+{
+  "issueId": "2023B",
+  "year": 2023,
+  "issueNumber": 2,
+  "publishDate": "2023-04",
+  "chineseDate": "二○二三年四月",
+  "title": "在考鑒中成長",
+  "pdf": "/docs/newsletter/newsletter-2023B.pdf",
+  "coverImage": "/docs/newsletter/newsletter-2023B.pdf.cover.png",
+  "financialReport": {
+    "title": "2023年財務報告",
+    "annualBudgetLabel": "2023年年度總預算",
+    "annualBudget": "$2,285,298",
+    "period": "2023年1至3月財務報告",
+    "items": [
+      { "label": "收入", "amount": "$298,025" },
+      { "label": "支出", "amount": "$405,586" },
+      { "label": "結餘", "amount": "-$107,561" }
+    ],
+    "sourceBlocks": ["p7_b16", "p7_b17"]
+  },
+  "boardOfDirectors": {
+    "year": 2023,
+    "officers": [
+      { "role": "主席", "name": "孫雅各牧師" },
+      { "role": "榮譽主席", "name": "陳道明牧師" },
+      { "role": "文書", "name": "黃呈松博士" },
+      { "role": "財政", "name": "趙連春博士" }
+    ],
+    "members": [
+      "呂紹昌牧師",
+      "陳鎮和弟兄",
+      "李光陵牧師",
+      "宋曹琍璇姐妹",
+      "陳海峰博士",
+      "蔡明謀牧師"
+    ]
+  },
+  "articles": [
+    {
+      "order": 1,
+      "slug": "growing-through-evaluation",
+      "type": "article",
+      "category": "院長的話",
+      "title": "在考鑒中成長",
+      "authors": [
+        { "name": "蔡明謀", "title": "院長/牧師" }
+      ],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [1, 2],
+      "heroImage": {
+        "image": "p1_img01",
+        "alt": "在考鑒中成長"
+      },
+      "metadataBlocks": ["p1_b05", "p1_b06", "p1_b11"],
+      "flow": [
+        { "block": "p1_b07", "role": "lead" },
+        { "block": "p1_b12", "role": "body" },
+        { "block": "p1_b08", "role": "body" },
+        { "block": "p1_b09", "role": "heading", "level": 2 },
+        { "block": "p1_b10", "role": "body" },
+        { "block": "p2_b01", "role": "body" },
+        { "block": "p2_b04", "role": "body" },
+        { "block": "p2_b08", "role": "heading", "level": 2 },
+        { "block": "p2_b10", "role": "body" },
+        { "block": "p2_b14", "role": "body" },
+        { "block": "p2_b15", "role": "body" },
+        { "block": "p2_b02", "role": "body" },
+        { "block": "p2_b05", "role": "body" },
+        { "block": "p2_b07", "role": "heading", "level": 2 },
+        { "block": "p2_b09", "role": "body" },
+        { "block": "p2_b11", "role": "body" },
+        { "block": "p2_b16", "role": "body" },
+        { "block": "p2_b03", "role": "body" },
+        { "block": "p2_b06", "role": "body" },
+        { "block": "p2_b12", "role": "body" },
+        {
+          "page_crop": { "page": 2, "rect": [436, 367, 620, 473], "dpi": 200 },
+          "filename": "01-five-year-plan.jpg",
+          "alt": "五年規劃和評估表"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "slug": "being-a-christian-worker-used-by-god",
+      "type": "article",
+      "category": "牧者園地",
+      "title": "作一個上帝使用的基督工人",
+      "authors": [
+        { "name": "葉裕波", "title": "牧師" }
+      ],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [3],
+      "heroImage": {
+        "image": "p3_img02",
+        "alt": "作一個上帝使用的基督工人"
+      },
+      "metadataBlocks": ["p3_b03", "p3_b07", "p3_b08"],
+      "flow": [
+        { "block": "p3_b01", "role": "dropcap" },
+        { "block": "p3_b02", "role": "lead" },
+        { "block": "p3_b04", "role": "lead" },
+        { "block": "p3_b05", "role": "lead" },
+        { "block": "p3_b06", "role": "lead" },
+        { "image": "p3_img01", "alt": "葉裕波牧師與同工合影" },
+        { "block": "p3_b09", "role": "body" },
+        { "block": "p3_b11", "role": "body" },
+        { "block": "p3_b14", "role": "body" },
+        { "block": "p3_b10", "role": "body" },
+        { "block": "p3_b12", "role": "body" },
+        { "block": "p3_b13", "role": "body" }
+      ]
+    },
+    {
+      "order": 3,
+      "slug": "review-and-expectation",
+      "type": "article",
+      "category": "學術之路",
+      "title": "回顧與冀盼",
+      "authors": [
+        { "name": "吳羅瑜", "title": "博士" }
+      ],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [4, 5],
+      "heroImage": {
+        "image": "p4_img02",
+        "alt": "回顧與冀盼"
+      },
+      "metadataBlocks": ["p4_b01", "p4_b02", "p4_b03"],
+      "flow": [
+        { "block": "p4_b04", "role": "dropcap" },
+        { "block": "p4_b05", "role": "body" },
+        { "block": "p4_b09", "role": "heading", "level": 2 },
+        { "block": "p4_b12", "role": "body" },
+        { "block": "p4_b06", "role": "body" },
+        { "block": "p4_b08", "role": "body" },
+        { "block": "p4_b11", "role": "heading", "level": 2 },
+        { "block": "p4_b13", "role": "body" },
+        { "block": "p4_b07", "role": "body" },
+        { "block": "p4_b10", "role": "body" },
+        { "block": "p5_b01", "role": "body" },
+        { "block": "p5_b04", "role": "body" },
+        { "block": "p5_b06", "role": "body" },
+        { "block": "p5_b10", "role": "body" },
+        { "block": "p5_b02", "role": "body" },
+        { "block": "p5_b05", "role": "body" },
+        { "block": "p5_b07", "role": "body" },
+        { "block": "p5_b11", "role": "body" },
+        { "block": "p5_b03", "role": "body" },
+        { "block": "p5_b08", "role": "heading", "level": 2 },
+        { "block": "p5_b09", "role": "body" },
+        { "image": "p4_img03", "alt": "歷屆師長合影" },
+        { "image": "p4_img04", "alt": "歷屆師長合影" },
+        { "image": "p4_img05", "alt": "歷屆師長合影" },
+        { "image": "p4_img06", "alt": "歷屆師長合影" },
+        { "image": "p5_img02", "alt": "歷屆師長合影" },
+        { "image": "p5_img03", "alt": "康科德校區時期師生合影" },
+        { "image": "p5_img04", "alt": "歷屆師長合影" },
+        { "image": "p5_img06", "alt": "歷屆師長合影" }
+      ]
+    },
+    {
+      "order": 4,
+      "slug": "theological-education-principles-aspects-directions",
+      "type": "article",
+      "category": "教學探討",
+      "title": "神學教育：方針、方面、方向",
+      "authors": [
+        { "name": "池峈鋒", "title": "博士" }
+      ],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [6],
+      "heroImage": {
+        "image": "p6_img01",
+        "alt": "神學教育：方針、方面、方向"
+      },
+      "metadataBlocks": ["p6_b01", "p6_b02", "p6_b03"],
+      "flow": [
+        { "block": "p6_b04", "role": "dropcap" },
+        { "block": "p6_b05", "role": "body" },
+        { "block": "p6_b09", "role": "body" },
+        { "block": "p6_b06", "role": "body" },
+        { "block": "p6_b07", "role": "body" },
+        { "block": "p6_b10", "role": "body" },
+        { "block": "p6_b08", "role": "body" },
+        { "block": "p6_b11", "role": "bio" }
+      ]
+    },
+    {
+      "order": 5,
+      "slug": "2023-babc-bay-area-bible-convention",
+      "type": "article",
+      "category": "基督徒教育大會",
+      "title": "2023 BABC 灣區基督徒教育大會 Bay Area Bible Convention",
+      "authors": [],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [7],
+      "heroImage": {
+        "image": "p8_img02",
+        "alt": "2023 BABC 灣區華人基督徒教育大會"
+      },
+      "metadataBlocks": ["p7_b01", "p7_b02"],
+      "flow": [
+        { "block": "p7_b03", "role": "dropcap" },
+        { "block": "p7_b04", "role": "body" },
+        { "block": "p7_b07", "role": "body" },
+        { "block": "p7_b13", "role": "body" },
+        { "block": "p7_b14", "role": "body" },
+        { "block": "p7_b05", "role": "body" },
+        { "block": "p7_b06", "role": "body" },
+        {
+          "image": "p7_img03",
+          "caption_block": "p7_b08",
+          "alt": "2023 BABC主題講員羅秉祥博士"
+        },
+        {
+          "page_crop": { "page": 7, "rect": [254, 318, 594, 596], "dpi": 200 },
+          "filename": "05-babc-schedule.jpg",
+          "alt": "2023 BABC主題信息與工作坊"
+        },
+        {
+          "image": "p7_img01",
+          "caption_block": "p7_b18",
+          "alt": "歷屆BABC照片"
+        },
+        {
+          "image": "p7_img02",
+          "caption_block": "p7_b15",
+          "alt": "歷屆BABC照片"
+        }
+      ]
+    }
+  ],
+  "excluded_blocks": [
+    { "block": "p1_b01", "reason": "masthead" },
+    { "block": "p1_b02", "reason": "date" },
+    { "block": "p1_b03", "reason": "masthead" },
+    { "block": "p1_b04", "reason": "masthead" },
+    { "block": "p1_b13", "reason": "board_of_directors" },
+    { "block": "p1_b14", "reason": "board_of_directors" },
+    { "block": "p1_b15", "reason": "motto" },
+    { "block": "p1_b16", "reason": "ats_badge" },
+    { "block": "p1_b17", "reason": "board_of_directors" },
+    { "block": "p2_b13", "reason": "rendered_as_table_image" },
+    { "block": "p2_b17", "reason": "mission_statement" },
+    { "block": "p2_b18", "reason": "mission_statement" },
+    { "block": "p2_b19", "reason": "page_number" },
+    { "block": "p3_b15", "reason": "page_number" },
+    { "block": "p4_b14", "reason": "page_number" },
+    { "block": "p5_b12", "reason": "page_number" },
+    { "block": "p6_b12", "reason": "page_number" },
+    { "block": "p7_b09", "reason": "decorative_watermark" },
+    { "block": "p7_b10", "reason": "rendered_as_table_image" },
+    { "block": "p7_b11", "reason": "rendered_as_table_image" },
+    { "block": "p7_b12", "reason": "rendered_as_table_image" },
+    { "block": "p7_b16", "reason": "financial_report" },
+    { "block": "p7_b17", "reason": "financial_report" },
+    { "block": "p7_b19", "reason": "page_number" },
+    { "block": "p8_b01", "reason": "back_cover_mailer" },
+    { "block": "p8_b02", "reason": "back_cover_mailer" },
+    { "block": "p8_b03", "reason": "back_cover_mailer" },
+    { "block": "p8_b04", "reason": "back_cover_mailer" }
+  ]
+}

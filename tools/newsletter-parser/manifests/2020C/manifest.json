@@ -1,0 +1,2028 @@
+{
+  "issueId": "2020C",
+  "year": 2020,
+  "issueNumber": 3,
+  "publishDate": "2020-07",
+  "chineseDate": "二○二○年七月",
+  "title": "畢業：非常的典禮 非凡的委身",
+  "pdf": "/docs/newsletter/newsletter-2020C.pdf",
+  "coverImage": "/docs/newsletter/newsletter-2020C.pdf.cover.png",
+  "financialReport": {
+    "title": "財務報告",
+    "annualBudgetLabel": "2020年年度總預算",
+    "annualBudget": "$1,759,192",
+    "period": "2020年1至6月財務報告",
+    "items": [
+      {
+        "label": "收入",
+        "amount": "$642,960.66"
+      },
+      {
+        "label": "支出",
+        "amount": "$660,238.97"
+      },
+      {
+        "label": "結餘",
+        "amount": "-$17,278.31"
+      }
+    ],
+    "sourceBlocks": [
+      "p10_b17",
+      "p10_b18"
+    ]
+  },
+  "boardOfDirectors": {
+    "year": 2020,
+    "officers": [
+      {
+        "role": "主席",
+        "name": "孫雅各牧師"
+      },
+      {
+        "role": "榮譽主席",
+        "name": "陳道明牧師"
+      },
+      {
+        "role": "文書",
+        "name": "黃呈松博士"
+      },
+      {
+        "role": "財政",
+        "name": "趙連春博士"
+      }
+    ],
+    "members": [
+      "饒孝柏博士",
+      "陳鎮和先生",
+      "宋仲虎弟兄",
+      "李光陵牧師",
+      "呂紹昌牧師"
+    ]
+  },
+  "articles": [
+    {
+      "order": 1,
+      "slug": "graduation-extraordinary-ceremony-and-commitment",
+      "type": "article",
+      "category": "院長的話",
+      "title": "畢業：非常的典禮 非凡的委身",
+      "authors": [
+        {
+          "name": "呂紹昌",
+          "title": "院長"
+        }
+      ],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [
+        1,
+        2
+      ],
+      "heroImage": {
+        "image": "p1_img03",
+        "alt": "呂紹昌院長"
+      },
+      "metadataBlocks": [
+        "p1_b05",
+        "p1_b06",
+        "p1_b07"
+      ],
+      "flow": [
+        {
+          "block": "p1_b09",
+          "role": "dropcap"
+        },
+        {
+          "block": "p1_b10",
+          "role": "body"
+        },
+        {
+          "block": "p1_b11",
+          "role": "body"
+        },
+        {
+          "block": "p1_b12",
+          "role": "body"
+        },
+        {
+          "block": "p1_b13",
+          "role": "body"
+        },
+        {
+          "block": "p1_b14",
+          "role": "body"
+        },
+        {
+          "block": "p1_b16",
+          "role": "body"
+        },
+        {
+          "block": "p1_b17",
+          "role": "body"
+        },
+        {
+          "block": "p1_b18",
+          "role": "body"
+        },
+        {
+          "block": "p1_b19",
+          "role": "body"
+        },
+        {
+          "block": "p1_b21",
+          "role": "body"
+        },
+        {
+          "block": "p1_b24",
+          "role": "body"
+        },
+        {
+          "block": "p1_b28",
+          "role": "body"
+        },
+        {
+          "block": "p2_b01",
+          "role": "body"
+        },
+        {
+          "block": "p2_b03",
+          "role": "body"
+        },
+        {
+          "block": "p2_b05",
+          "role": "body"
+        },
+        {
+          "block": "p2_b06",
+          "role": "body"
+        },
+        {
+          "block": "p2_b07",
+          "role": "body"
+        },
+        {
+          "block": "p2_b09",
+          "role": "body"
+        },
+        {
+          "block": "p2_b02",
+          "role": "body"
+        },
+        {
+          "block": "p2_b04",
+          "role": "body"
+        },
+        {
+          "block": "p2_b08",
+          "role": "body"
+        },
+        {
+          "block": "p2_b10",
+          "role": "body"
+        },
+        {
+          "block": "p2_b11",
+          "role": "bio"
+        },
+        {
+          "image": "p2_img01",
+          "caption_block": "p2_b12",
+          "alt": "2020年5月非同尋常的雲上畢業典禮"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "slug": "reflections-on-online-communion",
+      "type": "article",
+      "category": "疫情思考",
+      "title": "世界靜止，聖道依舊",
+      "subtitle": "關於網絡聖餐的反思",
+      "authors": [
+        {
+          "name": "池峈鋒",
+          "title": "博士/系統神學教授"
+        }
+      ],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [
+        3,
+        4
+      ],
+      "heroImage": {
+        "image": "p3_img01",
+        "alt": "世界靜止，聖道依舊——關於網絡聖餐的反思"
+      },
+      "metadataBlocks": [
+        "p3_b01",
+        "p3_b02",
+        "p3_b03"
+      ],
+      "flow": [
+        {
+          "block": "p3_b04",
+          "role": "dropcap"
+        },
+        {
+          "block": "p3_b05",
+          "role": "lead"
+        },
+        {
+          "block": "p3_b06",
+          "role": "body"
+        },
+        {
+          "block": "p3_b10",
+          "role": "body"
+        },
+        {
+          "block": "p3_b11",
+          "role": "body"
+        },
+        {
+          "block": "p3_b07",
+          "role": "body"
+        },
+        {
+          "block": "p3_b08",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p3_b09",
+          "role": "body"
+        },
+        {
+          "block": "p4_b01",
+          "role": "body"
+        },
+        {
+          "block": "p4_b04",
+          "role": "body"
+        },
+        {
+          "block": "p4_b05",
+          "role": "body"
+        },
+        {
+          "block": "p4_b08",
+          "role": "body",
+          "lines": [
+            1
+          ]
+        },
+        {
+          "block": "p4_b08",
+          "role": "body",
+          "lines": [
+            0
+          ]
+        },
+        {
+          "block": "p4_b08",
+          "role": "body",
+          "lines": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "block": "p4_b11",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p4_b12",
+          "role": "body"
+        },
+        {
+          "block": "p4_b14",
+          "role": "body"
+        },
+        {
+          "block": "p4_b16",
+          "role": "body"
+        },
+        {
+          "block": "p4_b02",
+          "role": "body"
+        },
+        {
+          "block": "p4_b03",
+          "role": "body"
+        },
+        {
+          "block": "p4_b06",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p4_b07",
+          "role": "body"
+        },
+        {
+          "block": "p4_b09",
+          "role": "body"
+        },
+        {
+          "block": "p4_b10",
+          "role": "body"
+        },
+        {
+          "block": "p4_b13",
+          "role": "body"
+        },
+        {
+          "block": "p4_b15",
+          "role": "body"
+        },
+        {
+          "block": "p4_b17",
+          "role": "bio"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "slug": "cwts-class-of-2020",
+      "type": "article",
+      "category": "畢業感言",
+      "title": "2020屆基神畢業生",
+      "subtitle": "CWTS CLASS OF 2020",
+      "authors": [],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [
+        5,
+        6,
+        7
+      ],
+      "metadataBlocks": [
+        "p5_b01",
+        "p5_b02",
+        "p5_b03"
+      ],
+      "flow": [
+        {
+          "image": "p5_img01",
+          "caption_block": "p5_b04",
+          "alt": "我們一起畢業了"
+        },
+        {
+          "image": "p5_img02",
+          "caption_block": "p5_b05",
+          "alt": "張凱"
+        },
+        {
+          "image": "p5_img03",
+          "caption_block": "p5_b06",
+          "alt": "紀明新"
+        },
+        {
+          "image": "p5_img04",
+          "caption_block": "p5_b07",
+          "alt": "連文靜"
+        },
+        {
+          "image": "p5_img05",
+          "caption_block": "p5_b08",
+          "alt": "鄭嚴"
+        },
+        {
+          "block": "p5_b09",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "image": "p5_img06",
+          "alt": "張丹娃"
+        },
+        {
+          "block": "p5_b10",
+          "role": "body"
+        },
+        {
+          "block": "p5_b11",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "image": "p5_img07",
+          "alt": "李可盈"
+        },
+        {
+          "block": "p5_b12",
+          "role": "body"
+        },
+        {
+          "block": "p6_b01",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "image": "p6_img01",
+          "alt": "戴世順"
+        },
+        {
+          "block": "p6_b02",
+          "role": "body"
+        },
+        {
+          "block": "p6_b03",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "image": "p6_img02",
+          "alt": "居禮亮"
+        },
+        {
+          "block": "p6_b04",
+          "role": "body"
+        },
+        {
+          "block": "p6_b05",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "image": "p6_img03",
+          "alt": "熊驄"
+        },
+        {
+          "block": "p6_b06",
+          "role": "body"
+        },
+        {
+          "block": "p6_b07",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "image": "p6_img04",
+          "alt": "許智美"
+        },
+        {
+          "block": "p6_b08",
+          "role": "body"
+        },
+        {
+          "block": "p6_b09",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "image": "p6_img05",
+          "alt": "成萬德"
+        },
+        {
+          "block": "p6_b10",
+          "role": "body"
+        },
+        {
+          "block": "p7_b01",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "image": "p7_img02",
+          "alt": "管其謙"
+        },
+        {
+          "block": "p7_b02",
+          "role": "body"
+        },
+        {
+          "block": "p7_b03",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "image": "p7_img03",
+          "alt": "馮曉薇"
+        },
+        {
+          "block": "p7_b04",
+          "role": "body"
+        },
+        {
+          "image": "p7_img01",
+          "caption_block": "p7_b05",
+          "alt": "非常時期非同尋常的畢業照"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "slug": "two-are-better-than-one",
+      "type": "article",
+      "category": "畢業見證",
+      "title": "二人勞碌同得美好的果效",
+      "authors": [
+        {
+          "name": "萬德"
+        },
+        {
+          "name": "智美"
+        }
+      ],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [
+        8,
+        9
+      ],
+      "metadataBlocks": [
+        "p8_b01",
+        "p8_b02",
+        "p8_b03"
+      ],
+      "flow": [
+        {
+          "image": "p8_img01",
+          "caption_block": "p8_b04",
+          "alt": "2020年畢業照"
+        },
+        {
+          "block": "p8_b05",
+          "role": "body"
+        },
+        {
+          "block": "p8_b08",
+          "role": "body"
+        },
+        {
+          "block": "p8_b09",
+          "role": "body"
+        },
+        {
+          "block": "p8_b06",
+          "role": "body"
+        },
+        {
+          "block": "p8_b07",
+          "role": "body"
+        },
+        {
+          "block": "p9_b01",
+          "role": "body"
+        },
+        {
+          "block": "p9_b03",
+          "role": "body"
+        },
+        {
+          "block": "p9_b06",
+          "role": "body"
+        },
+        {
+          "block": "p9_b02",
+          "role": "body"
+        },
+        {
+          "block": "p9_b04",
+          "role": "body"
+        },
+        {
+          "block": "p9_b05",
+          "role": "body"
+        },
+        {
+          "block": "p9_b07",
+          "role": "bio"
+        },
+        {
+          "image": "p9_img01",
+          "caption_block": "p9_b08",
+          "alt": "2016年10月萬德退休紀念的家庭照(左至右: 女兒、萬德、智美與孫女兒、兒媳婦、兒子)"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "slug": "gratitude-from-cwts-students",
+      "type": "article",
+      "category": "感謝奉獻",
+      "title": "來自基神學生的感謝",
+      "authors": [],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [
+        10
+      ],
+      "metadataBlocks": [
+        "p10_b01",
+        "p10_b02"
+      ],
+      "flow": [
+        {
+          "block": "p10_b03",
+          "role": "body"
+        },
+        {
+          "block": "p10_b06",
+          "role": "body"
+        },
+        {
+          "block": "p10_b08",
+          "role": "body"
+        },
+        {
+          "block": "p10_b04",
+          "role": "body"
+        },
+        {
+          "block": "p10_b05",
+          "role": "body"
+        },
+        {
+          "block": "p10_b07",
+          "role": "body"
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "slug": "zelle-offering-channel-launched",
+      "type": "article",
+      "category": "感謝奉獻",
+      "title": "奉獻通道開通",
+      "authors": [
+        {
+          "name": "基神拓展部"
+        }
+      ],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [
+        10
+      ],
+      "heroImage": {
+        "image": "p10_img01",
+        "alt": "Zelle 奉獻通道開通"
+      },
+      "metadataBlocks": [
+        "p10_b09",
+        "p10_b10"
+      ],
+      "flow": [
+        {
+          "block": "p10_b11",
+          "role": "body"
+        },
+        {
+          "block": "p10_b14",
+          "role": "body"
+        },
+        {
+          "block": "p10_b15",
+          "role": "body"
+        },
+        {
+          "block": "p10_b16",
+          "role": "body"
+        },
+        {
+          "block": "p10_b19",
+          "role": "body"
+        },
+        {
+          "block": "p10_b12",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p10_b13",
+          "role": "body"
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "slug": "campus-updates",
+      "type": "article",
+      "category": "學院動態",
+      "title": "學院動態",
+      "authors": [],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [
+        11
+      ],
+      "heroImage": {
+        "image": "p11_img01",
+        "alt": "基督工人神學院"
+      },
+      "metadataBlocks": [
+        "p11_b01"
+      ],
+      "flow": [
+        {
+          "block": "p11_b02",
+          "role": "body"
+        },
+        {
+          "block": "p11_b03",
+          "role": "body"
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "slug": "score-go-forward",
+      "type": "article",
+      "category": "歌譜",
+      "title": "前行",
+      "authors": [
+        {
+          "name": "戴世順",
+          "title": "2020屆畢業生"
+        }
+      ],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [
+        12
+      ],
+      "metadataBlocks": [
+        "p12_b01",
+        "p12_b292"
+      ],
+      "flow": [
+        {
+          "page_crop": {
+            "page": 12,
+            "rect": [
+              20,
+              70,
+              745,
+              975
+            ],
+            "dpi": 200
+          },
+          "filename": "score-go-forward.png",
+          "alt": "歌譜：前行（戴世順同學為2020年畢業典禮特別譜寫）"
+        }
+      ]
+    }
+  ],
+  "excluded_blocks": [
+    {
+      "block": "p1_b01",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b02",
+      "reason": "masthead_date"
+    },
+    {
+      "block": "p1_b03",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b04",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b08",
+      "reason": "motto"
+    },
+    {
+      "block": "p1_b15",
+      "reason": "ats_badge"
+    },
+    {
+      "block": "p1_b20",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b22",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b23",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b25",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b26",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b27",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b29",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b30",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b31",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b32",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b33",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b34",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b35",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p12_b02",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b03",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b04",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b05",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b06",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b07",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b08",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b09",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b10",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b11",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b12",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b13",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b14",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b15",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b16",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b17",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b18",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b19",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b20",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b21",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b22",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b23",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b24",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b25",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b26",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b27",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b28",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b29",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b30",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b31",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b32",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b33",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b34",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b35",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b36",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b37",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b38",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b39",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b40",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b41",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b42",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b43",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b44",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b45",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b46",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b47",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b48",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b49",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b50",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b51",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b52",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b53",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b54",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b55",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b56",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b57",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b58",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b59",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b60",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b61",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b62",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b63",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b64",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b65",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b66",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b67",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b68",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b69",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b70",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b71",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b72",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b73",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b74",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b75",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b76",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b77",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b78",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b79",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b80",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b81",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b82",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b83",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b84",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b85",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b86",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b87",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b88",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b89",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b90",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b91",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b92",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b93",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b94",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b95",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b96",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b97",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b98",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b99",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b100",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b101",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b102",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b103",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b104",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b105",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b106",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b107",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b108",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b109",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b110",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b111",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b112",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b113",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b114",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b115",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b116",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b117",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b118",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b119",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b120",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b121",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b122",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b123",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b124",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b125",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b126",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b127",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b128",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b129",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b130",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b131",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b132",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b133",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b134",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b135",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b136",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b137",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b138",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b139",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b140",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b141",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b142",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b143",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b144",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b145",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b146",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b147",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b148",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b149",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b150",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b151",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b152",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b153",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b154",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b155",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b156",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b157",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b158",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b159",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b160",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b161",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b162",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b163",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b164",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b165",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b166",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b167",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b168",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b169",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b170",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b171",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b172",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b173",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b174",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b175",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b176",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b177",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b178",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b179",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b180",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b181",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b182",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b183",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b184",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b185",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b186",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b187",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b188",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b189",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b190",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b191",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b192",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b193",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b194",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b195",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b196",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b197",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b198",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b199",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b200",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b201",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b202",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b203",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b204",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b205",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b206",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b207",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b208",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b209",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b210",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b211",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b212",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b213",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b214",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b215",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b216",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b217",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b218",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b219",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b220",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b221",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b222",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b223",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b224",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b225",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b226",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b227",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b228",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b229",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b230",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b231",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b232",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b233",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b234",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b235",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b236",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b237",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b238",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b239",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b240",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b241",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b242",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b243",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b244",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b245",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b246",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b247",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b248",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b249",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b250",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b251",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b252",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b253",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b254",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b255",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b256",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b257",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b258",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b259",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b260",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b261",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b262",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b263",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b264",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b265",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b266",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b267",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b268",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b269",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b270",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b271",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b272",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b273",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b274",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b275",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b276",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b277",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b278",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b279",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b280",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b281",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b282",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b283",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b284",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b285",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b286",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b287",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b288",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b289",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b290",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b291",
+      "reason": "rendered_as_score_image"
+    },
+    {
+      "block": "p12_b293",
+      "reason": "rendered_as_score_image"
+    }
+  ]
+}
