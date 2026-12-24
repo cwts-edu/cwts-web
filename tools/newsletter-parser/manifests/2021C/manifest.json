@@ -13,19 +13,43 @@
     "annualBudget": "$1,890,362",
     "period": "2021年4至6月財務報告",
     "items": [
-      { "label": "收入", "amount": "$695,387" },
-      { "label": "支出", "amount": "$743,869" },
-      { "label": "結餘", "amount": "-$48,482" }
+      {
+        "label": "收入",
+        "amount": "$695,387"
+      },
+      {
+        "label": "支出",
+        "amount": "$743,869"
+      },
+      {
+        "label": "結餘",
+        "amount": "-$48,482"
+      }
     ],
-    "sourceBlocks": ["p11_b34", "p11_b37"]
+    "sourceBlocks": [
+      "p11_b34",
+      "p11_b37"
+    ]
   },
   "boardOfDirectors": {
     "year": 2021,
     "officers": [
-      { "role": "主席", "name": "孫雅各牧師" },
-      { "role": "榮譽主席", "name": "陳道明牧師" },
-      { "role": "文書", "name": "黃呈松博士" },
-      { "role": "財政", "name": "趙連春博士" }
+      {
+        "role": "主席",
+        "name": "孫雅各牧師"
+      },
+      {
+        "role": "榮譽主席",
+        "name": "陳道明牧師"
+      },
+      {
+        "role": "文書",
+        "name": "黃呈松博士"
+      },
+      {
+        "role": "財政",
+        "name": "趙連春博士"
+      }
     ],
     "members": [
       "陳鎮和先生",
@@ -42,36 +66,116 @@
       "category": "院長的話",
       "title": "繼續新遠征",
       "authors": [
-        { "name": "蔡明謀", "title": "牧師" }
+        {
+          "name": "蔡明謀",
+          "title": "牧師",
+          "displayName": "蔡明謀牧師"
+        }
       ],
       "speakers": [],
       "translators": [],
       "editors": [],
-      "pages": [1, 2],
-      "heroImage": { "image": "p1_img02", "alt": "繼續新遠征" },
-      "metadataBlocks": ["p1_b05", "p1_b06", "p2_b01"],
+      "pages": [
+        1,
+        2
+      ],
+      "heroImage": {
+        "image": "p1_img02",
+        "alt": "繼續新遠征"
+      },
+      "metadataBlocks": [
+        "p1_b05",
+        "p1_b06",
+        "p2_b01"
+      ],
       "flow": [
-        { "block": "p1_b08", "role": "dropcap" },
-        { "block": "p1_b09", "role": "lead" },
-        { "block": "p1_b10", "role": "lead" },
-        { "block": "p1_b11", "role": "lead" },
-        { "block": "p1_b13", "role": "lead" },
-        { "block": "p1_b14", "role": "lead" },
-        { "block": "p1_b16", "role": "body" },
-        { "block": "p2_b02", "role": "heading", "level": 2 },
-        { "block": "p2_b04", "role": "body" },
-        { "block": "p2_b05", "role": "body" },
-        { "block": "p2_b08", "role": "body" },
-        { "block": "p2_b11", "role": "heading", "level": 2 },
-        { "block": "p2_b12", "role": "body" },
-        { "block": "p2_b14", "role": "body" },
-        { "block": "p2_b03", "role": "body" },
-        { "block": "p2_b06", "role": "heading", "level": 2 },
-        { "block": "p2_b07", "role": "body" },
-        { "block": "p2_b09", "role": "body" },
-        { "block": "p2_b10", "role": "body" },
-        { "block": "p2_b13", "role": "body" },
-        { "image": "p2_img01", "alt": "基督工人神學院校舍" }
+        {
+          "block": "p1_b08",
+          "role": "dropcap"
+        },
+        {
+          "block": "p1_b09",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b10",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b11",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b13",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b14",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b16",
+          "role": "body"
+        },
+        {
+          "block": "p2_b02",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p2_b04",
+          "role": "body"
+        },
+        {
+          "block": "p2_b05",
+          "role": "body"
+        },
+        {
+          "block": "p2_b08",
+          "role": "body"
+        },
+        {
+          "block": "p2_b11",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p2_b12",
+          "role": "body"
+        },
+        {
+          "block": "p2_b14",
+          "role": "body"
+        },
+        {
+          "block": "p2_b03",
+          "role": "body"
+        },
+        {
+          "block": "p2_b06",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p2_b07",
+          "role": "body"
+        },
+        {
+          "block": "p2_b09",
+          "role": "body"
+        },
+        {
+          "block": "p2_b10",
+          "role": "body"
+        },
+        {
+          "block": "p2_b13",
+          "role": "body"
+        },
+        {
+          "image": "p2_img01",
+          "alt": "基督工人神學院校舍"
+        }
       ]
     },
     {
@@ -81,44 +185,147 @@
       "category": "教牧園地",
       "title": "展望疫情之後 重建與復興",
       "authors": [
-        { "name": "林祥源", "title": "牧師" }
+        {
+          "name": "林祥源",
+          "title": "牧師",
+          "displayName": "林祥源牧師"
+        }
       ],
       "speakers": [],
       "translators": [],
       "editors": [],
-      "pages": [3, 4],
-      "heroImage": { "image": "p3_img01", "alt": "林祥源牧師" },
-      "metadataBlocks": ["p3_b01", "p3_b02", "p3_b03", "p3_b04"],
+      "pages": [
+        3,
+        4
+      ],
+      "heroImage": {
+        "image": "p3_img01",
+        "alt": "林祥源牧師"
+      },
+      "metadataBlocks": [
+        "p3_b01",
+        "p3_b02",
+        "p3_b03",
+        "p3_b04"
+      ],
       "flow": [
-        { "block": "p3_b05", "role": "dropcap" },
-        { "block": "p3_b06", "role": "lead" },
-        { "block": "p3_b07", "role": "lead" },
-        { "block": "p3_b08", "role": "lead" },
-        { "block": "p3_b09", "role": "body" },
-        { "block": "p3_b12", "role": "body" },
-        { "block": "p3_b14", "role": "body" },
-        { "block": "p3_b16", "role": "body" },
-        { "block": "p3_b10", "role": "body" },
-        { "block": "p3_b11", "role": "body" },
-        { "block": "p3_b13", "role": "body" },
-        { "block": "p3_b15", "role": "body" },
-        { "block": "p3_b17", "role": "body" },
-        { "block": "p4_b01", "role": "body" },
-        { "block": "p4_b03", "role": "body" },
-        { "block": "p4_b05", "role": "body" },
-        { "block": "p4_b07", "role": "body" },
-        { "block": "p4_b11", "role": "body" },
-        { "block": "p4_b16", "role": "body" },
-        { "block": "p4_b02", "role": "unordered_list_item" },
-        { "block": "p4_b04", "role": "unordered_list_item" },
-        { "block": "p4_b06", "role": "unordered_list_item" },
-        { "block": "p4_b08", "role": "unordered_list_item" },
-        { "block": "p4_b09", "role": "heading", "level": 3 },
-        { "block": "p4_b10", "role": "unordered_list_item" },
-        { "block": "p4_b12", "role": "unordered_list_item" },
-        { "block": "p4_b13", "role": "unordered_list_item" },
-        { "block": "p4_b14", "role": "unordered_list_item" },
-        { "block": "p4_b15", "role": "body" }
+        {
+          "block": "p3_b05",
+          "role": "dropcap"
+        },
+        {
+          "block": "p3_b06",
+          "role": "lead"
+        },
+        {
+          "block": "p3_b07",
+          "role": "lead"
+        },
+        {
+          "block": "p3_b08",
+          "role": "lead"
+        },
+        {
+          "block": "p3_b09",
+          "role": "body"
+        },
+        {
+          "block": "p3_b12",
+          "role": "body"
+        },
+        {
+          "block": "p3_b14",
+          "role": "body"
+        },
+        {
+          "block": "p3_b16",
+          "role": "body"
+        },
+        {
+          "block": "p3_b10",
+          "role": "body"
+        },
+        {
+          "block": "p3_b11",
+          "role": "body"
+        },
+        {
+          "block": "p3_b13",
+          "role": "body"
+        },
+        {
+          "block": "p3_b15",
+          "role": "body"
+        },
+        {
+          "block": "p3_b17",
+          "role": "body"
+        },
+        {
+          "block": "p4_b01",
+          "role": "body"
+        },
+        {
+          "block": "p4_b03",
+          "role": "body"
+        },
+        {
+          "block": "p4_b05",
+          "role": "body"
+        },
+        {
+          "block": "p4_b07",
+          "role": "body"
+        },
+        {
+          "block": "p4_b11",
+          "role": "body"
+        },
+        {
+          "block": "p4_b16",
+          "role": "body"
+        },
+        {
+          "block": "p4_b02",
+          "role": "unordered_list_item"
+        },
+        {
+          "block": "p4_b04",
+          "role": "unordered_list_item"
+        },
+        {
+          "block": "p4_b06",
+          "role": "unordered_list_item"
+        },
+        {
+          "block": "p4_b08",
+          "role": "unordered_list_item"
+        },
+        {
+          "block": "p4_b09",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p4_b10",
+          "role": "unordered_list_item"
+        },
+        {
+          "block": "p4_b12",
+          "role": "unordered_list_item"
+        },
+        {
+          "block": "p4_b13",
+          "role": "unordered_list_item"
+        },
+        {
+          "block": "p4_b14",
+          "role": "unordered_list_item"
+        },
+        {
+          "block": "p4_b15",
+          "role": "body"
+        }
       ]
     },
     {
@@ -129,39 +336,126 @@
       "title": "從新常態NN到 虛實融合OMO",
       "subtitle": "From New Normal to Online-Merge-Offline",
       "authors": [
-        { "name": "程陽傑", "title": "長老", "affiliation": "基督之家第六家" }
+        {
+          "name": "程陽傑",
+          "title": "長老",
+          "affiliation": "基督之家第六家"
+        }
       ],
       "speakers": [],
       "translators": [],
       "editors": [],
-      "pages": [5, 6],
-      "heroImage": { "image": "p5_img02", "alt": "程陽傑長老" },
-      "metadataBlocks": ["p5_b01", "p5_b02", "p5_b03", "p5_b04"],
+      "pages": [
+        5,
+        6
+      ],
+      "heroImage": {
+        "image": "p5_img02",
+        "alt": "程陽傑長老"
+      },
+      "metadataBlocks": [
+        "p5_b01",
+        "p5_b02",
+        "p5_b03",
+        "p5_b04"
+      ],
       "flow": [
-        { "block": "p5_b05", "role": "dropcap" },
-        { "block": "p5_b06", "role": "lead" },
-        { "block": "p5_b07", "role": "lead" },
-        { "block": "p5_b08", "role": "lead" },
-        { "block": "p5_b09", "role": "lead" },
-        { "block": "p5_b10", "role": "body" },
-        { "block": "p5_b14", "role": "body" },
-        { "block": "p5_b11", "role": "body" },
-        { "block": "p5_b12", "role": "body" },
-        { "block": "p5_b13", "role": "body" },
-        { "block": "p6_b01", "role": "callout" },
-        { "image": "p6_img01", "alt": "HOC6培訓系統 CROSS 升級改造思路探討" },
-        { "block": "p6_b03", "role": "body" },
-        { "block": "p6_b04", "role": "body" },
-        { "block": "p6_b06", "role": "body" },
-        { "block": "p6_b08", "role": "body" },
-        { "block": "p6_b09", "role": "body" },
-        { "block": "p6_b10", "role": "body" },
-        { "block": "p6_b12", "role": "body" },
-        { "block": "p6_b02", "role": "body" },
-        { "image": "p6_img02", "alt": "網絡宣教 福音5分鐘《在基督耶穌里 ALL SET》" },
-        { "block": "p6_b05", "role": "body" },
-        { "block": "p6_b07", "role": "body" },
-        { "block": "p6_b11", "role": "body" }
+        {
+          "block": "p5_b05",
+          "role": "dropcap"
+        },
+        {
+          "block": "p5_b06",
+          "role": "lead"
+        },
+        {
+          "block": "p5_b07",
+          "role": "lead"
+        },
+        {
+          "block": "p5_b08",
+          "role": "lead"
+        },
+        {
+          "block": "p5_b09",
+          "role": "lead"
+        },
+        {
+          "block": "p5_b10",
+          "role": "body"
+        },
+        {
+          "block": "p5_b14",
+          "role": "body"
+        },
+        {
+          "block": "p5_b11",
+          "role": "body"
+        },
+        {
+          "block": "p5_b12",
+          "role": "body"
+        },
+        {
+          "block": "p5_b13",
+          "role": "body"
+        },
+        {
+          "block": "p6_b01",
+          "role": "callout"
+        },
+        {
+          "image": "p6_img01",
+          "alt": "HOC6培訓系統 CROSS 升級改造思路探討"
+        },
+        {
+          "block": "p6_b03",
+          "role": "body"
+        },
+        {
+          "block": "p6_b04",
+          "role": "body"
+        },
+        {
+          "block": "p6_b06",
+          "role": "body"
+        },
+        {
+          "block": "p6_b08",
+          "role": "body"
+        },
+        {
+          "block": "p6_b09",
+          "role": "body"
+        },
+        {
+          "block": "p6_b10",
+          "role": "body"
+        },
+        {
+          "block": "p6_b12",
+          "role": "body"
+        },
+        {
+          "block": "p6_b02",
+          "role": "body"
+        },
+        {
+          "image": "p6_img02",
+          "alt": "網絡宣教 福音5分鐘《在基督耶穌里 ALL SET》"
+        },
+        {
+          "block": "p6_b05",
+          "role": "body"
+        },
+        {
+          "block": "p6_b07",
+          "role": "body"
+        },
+        {
+          "block": "p6_b11",
+          "role": "body"
+        }
       ]
     },
     {
@@ -174,66 +468,264 @@
       "speakers": [],
       "translators": [],
       "editors": [],
-      "pages": [7, 8, 9, 10],
-      "metadataBlocks": ["p7_b01"],
+      "pages": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "metadataBlocks": [
+        "p7_b01"
+      ],
       "flow": [
-        { "block": "p7_b02", "role": "heading", "level": 2 },
-        { "block": "p7_b05", "role": "heading", "level": 3 },
-        { "image": "p7_img04", "alt": "張震" },
-        { "block": "p7_b03", "role": "body" },
-        { "block": "p7_b04", "role": "body" },
-        { "block": "p7_b06", "role": "body" },
-        { "block": "p7_b08", "role": "heading", "level": 3 },
-        { "image": "p7_img02", "alt": "楊開雲" },
-        { "block": "p7_b07", "role": "body" },
-        { "block": "p7_b10", "role": "heading", "level": 3 },
-        { "image": "p7_img03", "alt": "葉錫光" },
-        { "block": "p7_b09", "role": "body" },
-        { "block": "p7_b11", "role": "body" },
-        { "block": "p7_b13", "role": "heading", "level": 3 },
-        { "image": "p7_img01", "alt": "李春鴻" },
-        { "block": "p7_b12", "role": "body" },
-        { "block": "p8_b02", "role": "heading", "level": 3 },
-        { "image": "p8_img01", "alt": "趙永成" },
-        { "block": "p8_b01", "role": "body" },
-        { "block": "p8_b03", "role": "heading", "level": 2 },
-        { "block": "p8_b06", "role": "heading", "level": 3 },
-        { "image": "p8_img04", "alt": "張宏宇" },
-        { "block": "p8_b04", "role": "body" },
-        { "block": "p8_b05", "role": "body" },
-        { "block": "p8_b08", "role": "heading", "level": 3 },
-        { "image": "p8_img03", "alt": "陳睿瑜" },
-        { "block": "p8_b07", "role": "body" },
-        { "block": "p8_b09", "role": "body" },
-        { "block": "p8_b12", "role": "heading", "level": 3 },
-        { "image": "p8_img02", "alt": "曹子龍" },
-        { "block": "p8_b10", "role": "body" },
-        { "block": "p8_b11", "role": "body" },
-        { "block": "p8_b13", "role": "body" },
-        { "block": "p9_b01", "role": "heading", "level": 2 },
-        { "block": "p9_b03", "role": "heading", "level": 3 },
-        { "image": "p9_img01", "alt": "莊尚義" },
-        { "block": "p9_b02", "role": "body" },
-        { "block": "p9_b07", "role": "heading", "level": 3 },
-        { "image": "p9_img04", "alt": "李敏燁" },
-        { "block": "p9_b04", "role": "body" },
-        { "block": "p9_b05", "role": "body" },
-        { "block": "p9_b06", "role": "body" },
-        { "block": "p9_b09", "role": "heading", "level": 3 },
-        { "image": "p9_img03", "alt": "王榮蕙" },
-        { "block": "p9_b08", "role": "body" },
-        { "block": "p9_b11", "role": "heading", "level": 3 },
-        { "image": "p9_img02", "alt": "李玲" },
-        { "block": "p9_b10", "role": "body" },
-        { "block": "p9_b13", "role": "heading", "level": 3 },
-        { "image": "p9_img05", "alt": "鄭嚴" },
-        { "block": "p9_b12", "role": "body" },
-        { "block": "p10_b01", "role": "heading", "level": 2 },
-        { "block": "p10_b03", "role": "heading", "level": 3 },
-        { "image": "p10_img02", "alt": "蕭金城" },
-        { "block": "p10_b02", "role": "heading", "level": 2 },
-        { "block": "p10_b04", "role": "heading", "level": 3 },
-        { "image": "p10_img03", "alt": "于秋會" }
+        {
+          "block": "p7_b02",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p7_b05",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "image": "p7_img04",
+          "alt": "張震"
+        },
+        {
+          "block": "p7_b03",
+          "role": "body"
+        },
+        {
+          "block": "p7_b04",
+          "role": "body"
+        },
+        {
+          "block": "p7_b06",
+          "role": "body"
+        },
+        {
+          "block": "p7_b08",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "image": "p7_img02",
+          "alt": "楊開雲"
+        },
+        {
+          "block": "p7_b07",
+          "role": "body"
+        },
+        {
+          "block": "p7_b10",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "image": "p7_img03",
+          "alt": "葉錫光"
+        },
+        {
+          "block": "p7_b09",
+          "role": "body"
+        },
+        {
+          "block": "p7_b11",
+          "role": "body"
+        },
+        {
+          "block": "p7_b13",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "image": "p7_img01",
+          "alt": "李春鴻"
+        },
+        {
+          "block": "p7_b12",
+          "role": "body"
+        },
+        {
+          "block": "p8_b02",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "image": "p8_img01",
+          "alt": "趙永成"
+        },
+        {
+          "block": "p8_b01",
+          "role": "body"
+        },
+        {
+          "block": "p8_b03",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p8_b06",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "image": "p8_img04",
+          "alt": "張宏宇"
+        },
+        {
+          "block": "p8_b04",
+          "role": "body"
+        },
+        {
+          "block": "p8_b05",
+          "role": "body"
+        },
+        {
+          "block": "p8_b08",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "image": "p8_img03",
+          "alt": "陳睿瑜"
+        },
+        {
+          "block": "p8_b07",
+          "role": "body"
+        },
+        {
+          "block": "p8_b09",
+          "role": "body"
+        },
+        {
+          "block": "p8_b12",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "image": "p8_img02",
+          "alt": "曹子龍"
+        },
+        {
+          "block": "p8_b10",
+          "role": "body"
+        },
+        {
+          "block": "p8_b11",
+          "role": "body"
+        },
+        {
+          "block": "p8_b13",
+          "role": "body"
+        },
+        {
+          "block": "p9_b01",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p9_b03",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "image": "p9_img01",
+          "alt": "莊尚義"
+        },
+        {
+          "block": "p9_b02",
+          "role": "body"
+        },
+        {
+          "block": "p9_b07",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "image": "p9_img04",
+          "alt": "李敏燁"
+        },
+        {
+          "block": "p9_b04",
+          "role": "body"
+        },
+        {
+          "block": "p9_b05",
+          "role": "body"
+        },
+        {
+          "block": "p9_b06",
+          "role": "body"
+        },
+        {
+          "block": "p9_b09",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "image": "p9_img03",
+          "alt": "王榮蕙"
+        },
+        {
+          "block": "p9_b08",
+          "role": "body"
+        },
+        {
+          "block": "p9_b11",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "image": "p9_img02",
+          "alt": "李玲"
+        },
+        {
+          "block": "p9_b10",
+          "role": "body"
+        },
+        {
+          "block": "p9_b13",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "image": "p9_img05",
+          "alt": "鄭嚴"
+        },
+        {
+          "block": "p9_b12",
+          "role": "body"
+        },
+        {
+          "block": "p10_b01",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p10_b03",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "image": "p10_img02",
+          "alt": "蕭金城"
+        },
+        {
+          "block": "p10_b02",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p10_b04",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "image": "p10_img03",
+          "alt": "于秋會"
+        }
       ]
     },
     {
@@ -246,88 +738,275 @@
       "speakers": [],
       "translators": [],
       "editors": [],
-      "pages": [10],
-      "heroImage": { "image": "p10_img01", "alt": "基督工人神學院 2021年畢業典禮" },
-      "metadataBlocks": ["p10_b05"],
+      "pages": [
+        10
+      ],
+      "heroImage": {
+        "image": "p10_img01",
+        "alt": "基督工人神學院 2021年畢業典禮"
+      },
+      "metadataBlocks": [
+        "p10_b05"
+      ],
       "flow": [
-        { "block": "p10_b06", "role": "body" },
-        { "block": "p10_b07", "role": "body" }
+        {
+          "block": "p10_b06",
+          "role": "body"
+        },
+        {
+          "block": "p10_b07",
+          "role": "body"
+        }
       ]
     },
     {
       "order": 6,
       "slug": "fall-2021-course-schedule",
-      "type": "article",
+      "type": "courses",
       "category": "課程預告",
       "title": "2021秋季課程安排",
       "authors": [],
       "speakers": [],
       "translators": [],
       "editors": [],
-      "pages": [11],
-      "metadataBlocks": ["p11_b01"],
+      "pages": [
+        11
+      ],
+      "metadataBlocks": [
+        "p11_b01"
+      ],
       "flow": [
         {
-          "page_crop": { "page": 11, "rect": [20, 100, 748, 625], "dpi": 200 },
+          "page_crop": {
+            "page": 11,
+            "rect": [
+              20,
+              100,
+              748,
+              625
+            ],
+            "dpi": 200
+          },
           "filename": "06-fall-2021-courses.jpg",
           "alt": "2021秋季課程安排"
         },
-        { "block": "p11_b32", "role": "heading", "level": 2 },
-        { "block": "p11_b35", "role": "body" },
-        { "block": "p11_b33", "role": "heading", "level": 2 },
-        { "block": "p11_b36", "role": "body" }
+        {
+          "block": "p11_b32",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p11_b35",
+          "role": "body"
+        },
+        {
+          "block": "p11_b33",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p11_b36",
+          "role": "body"
+        }
       ]
     }
   ],
   "excluded_blocks": [
-    { "block": "p1_b01", "reason": "masthead" },
-    { "block": "p1_b02", "reason": "issue_date" },
-    { "block": "p1_b03", "reason": "masthead" },
-    { "block": "p1_b04", "reason": "masthead" },
-    { "block": "p1_b07", "reason": "motto" },
-    { "block": "p1_b12", "reason": "ats_badge" },
-    { "block": "p1_b15", "reason": "ats_badge" },
-    { "block": "p1_b17", "reason": "board_of_directors" },
-    { "block": "p1_b18", "reason": "board_of_directors" },
-    { "block": "p1_b19", "reason": "board_of_directors" },
-    { "block": "p1_b20", "reason": "board_of_directors" },
-    { "block": "p1_b21", "reason": "board_of_directors" },
-    { "block": "p1_b22", "reason": "board_of_directors" },
-    { "block": "p1_b23", "reason": "board_of_directors" },
-    { "block": "p1_b24", "reason": "board_of_directors" },
-    { "block": "p1_b25", "reason": "board_of_directors" },
-    { "block": "p1_b26", "reason": "board_of_directors" },
-    { "block": "p1_b27", "reason": "board_of_directors" },
-    { "block": "p1_b28", "reason": "board_of_directors" },
-    { "block": "p11_b02", "reason": "rendered_as_table_image" },
-    { "block": "p11_b03", "reason": "rendered_as_table_image" },
-    { "block": "p11_b04", "reason": "rendered_as_table_image" },
-    { "block": "p11_b05", "reason": "rendered_as_table_image" },
-    { "block": "p11_b06", "reason": "rendered_as_table_image" },
-    { "block": "p11_b07", "reason": "rendered_as_table_image" },
-    { "block": "p11_b08", "reason": "rendered_as_table_image" },
-    { "block": "p11_b09", "reason": "rendered_as_table_image" },
-    { "block": "p11_b10", "reason": "rendered_as_table_image" },
-    { "block": "p11_b11", "reason": "rendered_as_table_image" },
-    { "block": "p11_b12", "reason": "rendered_as_table_image" },
-    { "block": "p11_b13", "reason": "rendered_as_table_image" },
-    { "block": "p11_b14", "reason": "rendered_as_table_image" },
-    { "block": "p11_b15", "reason": "rendered_as_table_image" },
-    { "block": "p11_b16", "reason": "rendered_as_table_image" },
-    { "block": "p11_b17", "reason": "rendered_as_table_image" },
-    { "block": "p11_b18", "reason": "rendered_as_table_image" },
-    { "block": "p11_b19", "reason": "rendered_as_table_image" },
-    { "block": "p11_b20", "reason": "rendered_as_table_image" },
-    { "block": "p11_b21", "reason": "rendered_as_table_image" },
-    { "block": "p11_b22", "reason": "rendered_as_table_image" },
-    { "block": "p11_b23", "reason": "rendered_as_table_image" },
-    { "block": "p11_b24", "reason": "rendered_as_table_image" },
-    { "block": "p11_b25", "reason": "rendered_as_table_image" },
-    { "block": "p11_b26", "reason": "rendered_as_table_image" },
-    { "block": "p11_b27", "reason": "rendered_as_table_image" },
-    { "block": "p11_b28", "reason": "rendered_as_table_image" },
-    { "block": "p11_b29", "reason": "rendered_as_table_image" },
-    { "block": "p11_b30", "reason": "rendered_as_table_image" },
-    { "block": "p11_b31", "reason": "rendered_as_table_image" }
+    {
+      "block": "p1_b01",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b02",
+      "reason": "issue_date"
+    },
+    {
+      "block": "p1_b03",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b04",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b07",
+      "reason": "motto"
+    },
+    {
+      "block": "p1_b12",
+      "reason": "ats_badge"
+    },
+    {
+      "block": "p1_b15",
+      "reason": "ats_badge"
+    },
+    {
+      "block": "p1_b17",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b18",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b19",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b20",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b21",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b22",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b23",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b24",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b25",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b26",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b27",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b28",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p11_b02",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p11_b03",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p11_b04",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p11_b05",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p11_b06",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p11_b07",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p11_b08",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p11_b09",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p11_b10",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p11_b11",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p11_b12",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p11_b13",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p11_b14",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p11_b15",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p11_b16",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p11_b17",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p11_b18",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p11_b19",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p11_b20",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p11_b21",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p11_b22",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p11_b23",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p11_b24",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p11_b25",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p11_b26",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p11_b27",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p11_b28",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p11_b29",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p11_b30",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p11_b31",
+      "reason": "rendered_as_table_image"
+    }
   ]
 }

@@ -8,6 +8,7 @@ type: article
 authors:
 - name: 曹馨竹
   title: 道學碩士在讀生
+  displayName: 曹馨竹 道學碩士在讀生
 pages:
 - 4
 heroImage: /images/newsletters/2024C/03-hero.jpg

@@ -7,6 +7,7 @@ type: article
 authors:
 - name: 馮以勒
   title: 2023年秋季入學道學碩士學生
+  displayName: 馮以勒 2023年秋季入學道學碩士學生
 pages:
 - 8
 heroImage: /images/newsletters/2024A/05-hero.jpg

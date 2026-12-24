@@ -3,7 +3,7 @@ title: 從新得力的學習—教牧博士課程
 issue: 2021D
 order: 6
 category: 課程介紹
-type: article
+type: courses
 pages:
 - 10
 heroImage: /images/newsletters/2021D/06-hero.jpg

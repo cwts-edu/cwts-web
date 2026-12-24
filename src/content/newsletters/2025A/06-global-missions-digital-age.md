@@ -7,9 +7,11 @@ type: article
 authors:
 - name: Nick Wu
   title: 弟兄
+  displayName: Nick Wu弟兄
 translators:
 - name: 曹馨竹
   role: 翻譯
+  displayName: 曹馨竹姐妹
 pages:
 - 7
 heroImage: /images/newsletters/2025A/06-hero.jpg

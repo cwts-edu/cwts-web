@@ -7,6 +7,7 @@ type: article
 authors:
 - name: 池峈鋒
   title: 博士
+  displayName: 池峈鋒博士
 authorBio: 池峈鋒博士為基督工人神學院教務長、系統神學副教授。
 pages:
 - 6

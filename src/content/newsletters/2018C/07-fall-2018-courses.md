@@ -3,7 +3,7 @@ title: 課程招生：2018秋季課程一覽
 issue: 2018C
 order: 7
 category: 課程招生
-type: article
+type: courses
 pages:
 - 7
 heroImage: /images/newsletters/2018C/07-hero.jpg

@@ -7,6 +7,7 @@ type: article
 authors:
 - name: 李雪誼
   title: 牧師
+  displayName: 李雪誼牧師
 authorBio: 作者為基神校友，2016年畢業生，現於曙光華人基督教會服事。
 pages:
 - 5

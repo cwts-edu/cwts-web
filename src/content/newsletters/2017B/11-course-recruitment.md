@@ -3,7 +3,7 @@ title: 2017春季課程招生
 issue: 2017B
 order: 11
 category: 課程招生
-type: article
+type: courses
 pages:
 - 7
 ---

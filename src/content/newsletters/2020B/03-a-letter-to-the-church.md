@@ -7,6 +7,7 @@ type: article
 authors:
 - name: 陳慶偉
   title: 傳道
+  displayName: 陳慶偉傳道
 pages:
 - 3
 heroImage: /images/newsletters/2020B/03-hero.jpg

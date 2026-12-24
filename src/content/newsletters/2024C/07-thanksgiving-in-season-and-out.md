@@ -7,6 +7,7 @@ type: article
 authors:
 - name: Jessica Deng
   title: 行政部副主任
+  displayName: Jessica Deng 行政部副主任
 pages:
 - 8
 heroImage: /images/newsletters/2024C/07-hero.jpg

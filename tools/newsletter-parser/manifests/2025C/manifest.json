@@ -13,20 +13,50 @@
     "annualBudget": "$2,346,398",
     "period": "2025年1至10月報告",
     "items": [
-      { "label": "收入", "amount": "$1,610,676.53" },
-      { "label": "支出", "amount": "$1,465,947.34" },
-      { "label": "結餘", "amount": "$144,729.19" }
+      {
+        "label": "收入",
+        "amount": "$1,610,676.53"
+      },
+      {
+        "label": "支出",
+        "amount": "$1,465,947.34"
+      },
+      {
+        "label": "結餘",
+        "amount": "$144,729.19"
+      }
     ],
-    "sourceBlocks": ["p7_b08", "p7_b09", "p7_b10", "p7_b11", "p7_b12"]
+    "sourceBlocks": [
+      "p7_b08",
+      "p7_b09",
+      "p7_b10",
+      "p7_b11",
+      "p7_b12"
+    ]
   },
   "boardOfDirectors": {
     "year": 2025,
     "officers": [
-      { "role": "榮譽主席", "name": "陳道明牧師/博士" },
-      { "role": "主席", "name": "呂紹昌牧師/博士" },
-      { "role": "副主席", "name": "孫雅各牧師/博士" },
-      { "role": "文書", "name": "李光陵牧師/博士" },
-      { "role": "財務", "name": "陳海峰博士" }
+      {
+        "role": "榮譽主席",
+        "name": "陳道明牧師/博士"
+      },
+      {
+        "role": "主席",
+        "name": "呂紹昌牧師/博士"
+      },
+      {
+        "role": "副主席",
+        "name": "孫雅各牧師/博士"
+      },
+      {
+        "role": "文書",
+        "name": "李光陵牧師/博士"
+      },
+      {
+        "role": "財務",
+        "name": "陳海峰博士"
+      }
     ],
     "members": [
       "宋曹琍璇姐妹",
@@ -45,40 +75,132 @@
       "category": "院長的話",
       "title": "屬靈的遠見卓識",
       "authors": [
-        { "name": "蔡明謀", "title": "院長/牧師/博士" }
+        {
+          "name": "蔡明謀",
+          "title": "院長/牧師/博士",
+          "displayName": "院長蔡明謀牧師/博士"
+        }
       ],
-      "pages": [1, 2],
+      "pages": [
+        1,
+        2
+      ],
       "heroImage": {
         "image": "p1_img01",
         "alt": "屬靈的遠見卓識"
       },
-      "metadataBlocks": ["p1_b05", "p1_b08", "p2_b01"],
+      "metadataBlocks": [
+        "p1_b05",
+        "p1_b08",
+        "p2_b01"
+      ],
       "flow": [
-        { "block": "p1_b06", "role": "dropcap" },
-        { "block": "p1_b07", "role": "lead" },
-        { "block": "p1_b09", "role": "body" },
-        { "block": "p1_b10", "role": "body" },
-        { "block": "p1_b11", "role": "body" },
-        { "block": "p1_b12", "role": "body" },
-        { "block": "p1_b13", "role": "body" },
-        { "block": "p2_b05", "role": "body" },
-        { "block": "p2_b06", "role": "body" },
-        { "block": "p2_b15", "role": "body" },
-        { "block": "p2_b02", "role": "heading", "level": 2 },
-        { "block": "p2_b04", "role": "body" },
-        { "block": "p2_b07", "role": "subheading", "level": 3 },
-        { "block": "p2_b08", "role": "body" },
-        { "block": "p2_b11", "role": "subheading", "level": 3 },
-        { "block": "p2_b12", "role": "body" },
-        { "block": "p2_b17", "role": "subheading", "level": 3 },
-        { "block": "p2_b18", "role": "body" },
-        { "block": "p2_b03", "role": "body" },
-        { "block": "p2_b09", "role": "subheading", "level": 3 },
-        { "block": "p2_b10", "role": "body" },
-        { "block": "p2_b13", "role": "subheading", "level": 3 },
-        { "block": "p2_b14", "role": "body" },
-        { "block": "p2_b16", "role": "body" },
-        { "image": "p2_img03", "alt": "2025 Double Matching Fund" }
+        {
+          "block": "p1_b06",
+          "role": "dropcap"
+        },
+        {
+          "block": "p1_b07",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b09",
+          "role": "body"
+        },
+        {
+          "block": "p1_b10",
+          "role": "body"
+        },
+        {
+          "block": "p1_b11",
+          "role": "body"
+        },
+        {
+          "block": "p1_b12",
+          "role": "body"
+        },
+        {
+          "block": "p1_b13",
+          "role": "body"
+        },
+        {
+          "block": "p2_b05",
+          "role": "body"
+        },
+        {
+          "block": "p2_b06",
+          "role": "body"
+        },
+        {
+          "block": "p2_b15",
+          "role": "body"
+        },
+        {
+          "block": "p2_b02",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p2_b04",
+          "role": "body"
+        },
+        {
+          "block": "p2_b07",
+          "role": "subheading",
+          "level": 3
+        },
+        {
+          "block": "p2_b08",
+          "role": "body"
+        },
+        {
+          "block": "p2_b11",
+          "role": "subheading",
+          "level": 3
+        },
+        {
+          "block": "p2_b12",
+          "role": "body"
+        },
+        {
+          "block": "p2_b17",
+          "role": "subheading",
+          "level": 3
+        },
+        {
+          "block": "p2_b18",
+          "role": "body"
+        },
+        {
+          "block": "p2_b03",
+          "role": "body"
+        },
+        {
+          "block": "p2_b09",
+          "role": "subheading",
+          "level": 3
+        },
+        {
+          "block": "p2_b10",
+          "role": "body"
+        },
+        {
+          "block": "p2_b13",
+          "role": "subheading",
+          "level": 3
+        },
+        {
+          "block": "p2_b14",
+          "role": "body"
+        },
+        {
+          "block": "p2_b16",
+          "role": "body"
+        },
+        {
+          "image": "p2_img03",
+          "alt": "2025 Double Matching Fund"
+        }
       ]
     },
     {
@@ -88,34 +210,97 @@
       "category": "感恩餐會",
       "title": "登高望遠",
       "speakers": [
-        { "name": "呂紹昌", "title": "牧師/博士/基神榮譽院長" }
+        {
+          "name": "呂紹昌",
+          "title": "牧師/博士/基神榮譽院長"
+        }
       ],
       "editors": [
-        { "name": "倪國旭", "role": "整理" }
+        {
+          "name": "倪國旭",
+          "role": "整理"
+        }
       ],
-      "pages": [3],
+      "pages": [
+        3
+      ],
       "heroImage": {
         "image": "p3_img04",
         "alt": "呂紹昌牧師"
       },
-      "metadataBlocks": ["p3_b01", "p3_b02", "p3_b03"],
+      "metadataBlocks": [
+        "p3_b01",
+        "p3_b02",
+        "p3_b03"
+      ],
       "flow": [
-        { "block": "p3_b04", "role": "dropcap" },
-        { "block": "p3_b05", "role": "body" },
-        { "block": "p3_b10", "role": "body" },
-        { "block": "p3_b14", "role": "body" },
-        { "block": "p3_b17", "role": "heading", "level": 2 },
-        { "block": "p3_b18", "role": "body" },
-        { "block": "p3_b06", "role": "body" },
-        { "block": "p3_b08", "role": "body" },
-        { "block": "p3_b12", "role": "heading", "level": 2 },
-        { "block": "p3_b15", "role": "body" },
-        { "block": "p3_b16", "role": "body" },
-        { "block": "p3_b07", "role": "body" },
-        { "block": "p3_b09", "role": "heading", "level": 2 },
-        { "block": "p3_b11", "role": "body" },
-        { "block": "p3_b13", "role": "body" },
-        { "block": "p3_b19", "role": "body" }
+        {
+          "block": "p3_b04",
+          "role": "dropcap"
+        },
+        {
+          "block": "p3_b05",
+          "role": "body"
+        },
+        {
+          "block": "p3_b10",
+          "role": "body"
+        },
+        {
+          "block": "p3_b14",
+          "role": "body"
+        },
+        {
+          "block": "p3_b17",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p3_b18",
+          "role": "body"
+        },
+        {
+          "block": "p3_b06",
+          "role": "body"
+        },
+        {
+          "block": "p3_b08",
+          "role": "body"
+        },
+        {
+          "block": "p3_b12",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p3_b15",
+          "role": "body"
+        },
+        {
+          "block": "p3_b16",
+          "role": "body"
+        },
+        {
+          "block": "p3_b07",
+          "role": "body"
+        },
+        {
+          "block": "p3_b09",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p3_b11",
+          "role": "body"
+        },
+        {
+          "block": "p3_b13",
+          "role": "body"
+        },
+        {
+          "block": "p3_b19",
+          "role": "body"
+        }
       ]
     },
     {
@@ -126,34 +311,106 @@
       "title": "神形象、神名字、男女次序",
       "subtitle": "聽艾卡門博士信息有感",
       "authors": [
-        { "name": "吳羅瑜", "title": "博士/基神資深客座教授" }
+        {
+          "name": "吳羅瑜",
+          "title": "博士/基神資深客座教授"
+        }
       ],
-      "pages": [4, 5],
+      "pages": [
+        4,
+        5
+      ],
       "heroImage": {
         "image": "p4_img02",
         "alt": "艾卡門博士神學講堂"
       },
-      "metadataBlocks": ["p4_b01", "p4_b02", "p4_b03", "p4_b04"],
+      "metadataBlocks": [
+        "p4_b01",
+        "p4_b02",
+        "p4_b03",
+        "p4_b04"
+      ],
       "flow": [
-        { "block": "p4_b05", "role": "dropcap" },
-        { "block": "p4_b06", "role": "body" },
-        { "block": "p4_b10", "role": "heading", "level": 2 },
-        { "block": "p4_b11", "role": "body" },
-        { "block": "p4_b07", "role": "body" },
-        { "block": "p4_b08", "role": "body" },
-        { "block": "p4_b09", "role": "body" },
-        { "block": "p5_b01", "role": "body" },
-        { "block": "p5_b02", "role": "body" },
-        { "block": "p5_b03", "role": "body" },
-        { "block": "p5_b05", "role": "body" },
-        { "block": "p5_b06", "role": "heading", "level": 2 },
-        { "block": "p5_b07", "role": "body" },
-        { "block": "p5_b10", "role": "heading", "level": 2 },
-        { "block": "p5_b11", "role": "body" },
-        { "block": "p5_b04", "role": "body" },
-        { "block": "p5_b08", "role": "heading", "level": 2 },
-        { "block": "p5_b09", "role": "body" },
-        { "image": "p5_img03", "alt": "陳道明牧師神學講堂講員與師長合影" }
+        {
+          "block": "p4_b05",
+          "role": "dropcap"
+        },
+        {
+          "block": "p4_b06",
+          "role": "body"
+        },
+        {
+          "block": "p4_b10",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p4_b11",
+          "role": "body"
+        },
+        {
+          "block": "p4_b07",
+          "role": "body"
+        },
+        {
+          "block": "p4_b08",
+          "role": "body"
+        },
+        {
+          "block": "p4_b09",
+          "role": "body"
+        },
+        {
+          "block": "p5_b01",
+          "role": "body"
+        },
+        {
+          "block": "p5_b02",
+          "role": "body"
+        },
+        {
+          "block": "p5_b03",
+          "role": "body"
+        },
+        {
+          "block": "p5_b05",
+          "role": "body"
+        },
+        {
+          "block": "p5_b06",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p5_b07",
+          "role": "body"
+        },
+        {
+          "block": "p5_b10",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p5_b11",
+          "role": "body"
+        },
+        {
+          "block": "p5_b04",
+          "role": "body"
+        },
+        {
+          "block": "p5_b08",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p5_b09",
+          "role": "body"
+        },
+        {
+          "image": "p5_img03",
+          "alt": "陳道明牧師神學講堂講員與師長合影"
+        }
       ]
     },
     {
@@ -163,33 +420,99 @@
       "category": "新生見證",
       "title": "恩召和託付：遲延與盼望的見證之旅",
       "authors": [
-        { "name": "馮偉", "title": "基督教聖工碩士新生" }
+        {
+          "name": "馮偉",
+          "title": "基督教聖工碩士新生"
+        }
       ],
-      "pages": [6],
+      "pages": [
+        6
+      ],
       "heroImage": {
         "image": "p6_img01",
         "alt": "馮偉"
       },
-      "metadataBlocks": ["p6_b01", "p6_b02", "p6_b07"],
+      "metadataBlocks": [
+        "p6_b01",
+        "p6_b02",
+        "p6_b07"
+      ],
       "flow": [
-        { "block": "p6_b03", "role": "dropcap" },
-        { "block": "p6_b04", "role": "lead" },
-        { "block": "p6_b05", "role": "lead" },
-        { "block": "p6_b06", "role": "lead" },
-        { "block": "p6_b08", "role": "heading", "level": 2 },
-        { "block": "p6_b11", "role": "body" },
-        { "block": "p6_b18", "role": "body" },
-        { "block": "p6_b20", "role": "body" },
-        { "block": "p6_b09", "role": "body" },
-        { "block": "p6_b13", "role": "heading", "level": 2 },
-        { "block": "p6_b15", "role": "body" },
-        { "block": "p6_b17", "role": "body" },
-        { "block": "p6_b21", "role": "body" },
-        { "block": "p6_b10", "role": "body" },
-        { "block": "p6_b12", "role": "heading", "level": 2 },
-        { "block": "p6_b14", "role": "body" },
-        { "block": "p6_b16", "role": "body" },
-        { "block": "p6_b19", "role": "body" }
+        {
+          "block": "p6_b03",
+          "role": "dropcap"
+        },
+        {
+          "block": "p6_b04",
+          "role": "lead"
+        },
+        {
+          "block": "p6_b05",
+          "role": "lead"
+        },
+        {
+          "block": "p6_b06",
+          "role": "lead"
+        },
+        {
+          "block": "p6_b08",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p6_b11",
+          "role": "body"
+        },
+        {
+          "block": "p6_b18",
+          "role": "body"
+        },
+        {
+          "block": "p6_b20",
+          "role": "body"
+        },
+        {
+          "block": "p6_b09",
+          "role": "body"
+        },
+        {
+          "block": "p6_b13",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p6_b15",
+          "role": "body"
+        },
+        {
+          "block": "p6_b17",
+          "role": "body"
+        },
+        {
+          "block": "p6_b21",
+          "role": "body"
+        },
+        {
+          "block": "p6_b10",
+          "role": "body"
+        },
+        {
+          "block": "p6_b12",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p6_b14",
+          "role": "body"
+        },
+        {
+          "block": "p6_b16",
+          "role": "body"
+        },
+        {
+          "block": "p6_b19",
+          "role": "body"
+        }
       ]
     },
     {
@@ -199,42 +522,125 @@
       "category": "BABC",
       "title": "2026 BABC 灣區基督徒教育大會",
       "subtitle": "BABC - Bay Area Bible Convention",
-      "pages": [7],
+      "pages": [
+        7
+      ],
       "heroImage": {
         "image": "p8_img02",
         "alt": "2026 第12屆灣區華人基督徒教育大會"
       },
-      "metadataBlocks": ["p7_b01", "p7_b02"],
+      "metadataBlocks": [
+        "p7_b01",
+        "p7_b02"
+      ],
       "flow": [
-        { "block": "p7_b03", "role": "body" },
-        { "block": "p7_b04", "role": "body" },
-        { "block": "p7_b06", "role": "body" },
-        { "block": "p7_b05", "role": "body" },
-        { "block": "p7_b07", "role": "body" }
+        {
+          "block": "p7_b03",
+          "role": "body"
+        },
+        {
+          "block": "p7_b04",
+          "role": "body"
+        },
+        {
+          "block": "p7_b06",
+          "role": "body"
+        },
+        {
+          "block": "p7_b05",
+          "role": "body"
+        },
+        {
+          "block": "p7_b07",
+          "role": "body"
+        }
       ]
     }
   ],
   "excluded_blocks": [
-    { "block": "p1_b01", "reason": "masthead" },
-    { "block": "p1_b02", "reason": "masthead_date" },
-    { "block": "p1_b03", "reason": "masthead" },
-    { "block": "p1_b04", "reason": "masthead" },
-    { "block": "p1_b14", "reason": "board_list" },
-    { "block": "p1_b15", "reason": "motto" },
-    { "block": "p1_b16", "reason": "board_list" },
-    { "block": "p1_b17", "reason": "ats_badge" },
-    { "block": "p1_b18", "reason": "board_list" },
-    { "block": "p2_b19", "reason": "page_number" },
-    { "block": "p2_b20", "reason": "page_number" },
-    { "block": "p3_b20", "reason": "page_number" },
-    { "block": "p4_b12", "reason": "page_number" },
-    { "block": "p5_b12", "reason": "page_number" },
-    { "block": "p6_b22", "reason": "page_number" },
-    { "block": "p7_b13", "reason": "page_number" },
-    { "block": "p8_b01", "reason": "back_cover_mailer" },
-    { "block": "p8_b02", "reason": "back_cover_mailer" },
-    { "block": "p8_b03", "reason": "back_cover_mailer" },
-    { "block": "p8_b04", "reason": "back_cover_mailer" },
-    { "block": "p8_b05", "reason": "page_number" }
+    {
+      "block": "p1_b01",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b02",
+      "reason": "masthead_date"
+    },
+    {
+      "block": "p1_b03",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b04",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b14",
+      "reason": "board_list"
+    },
+    {
+      "block": "p1_b15",
+      "reason": "motto"
+    },
+    {
+      "block": "p1_b16",
+      "reason": "board_list"
+    },
+    {
+      "block": "p1_b17",
+      "reason": "ats_badge"
+    },
+    {
+      "block": "p1_b18",
+      "reason": "board_list"
+    },
+    {
+      "block": "p2_b19",
+      "reason": "page_number"
+    },
+    {
+      "block": "p2_b20",
+      "reason": "page_number"
+    },
+    {
+      "block": "p3_b20",
+      "reason": "page_number"
+    },
+    {
+      "block": "p4_b12",
+      "reason": "page_number"
+    },
+    {
+      "block": "p5_b12",
+      "reason": "page_number"
+    },
+    {
+      "block": "p6_b22",
+      "reason": "page_number"
+    },
+    {
+      "block": "p7_b13",
+      "reason": "page_number"
+    },
+    {
+      "block": "p8_b01",
+      "reason": "back_cover_mailer"
+    },
+    {
+      "block": "p8_b02",
+      "reason": "back_cover_mailer"
+    },
+    {
+      "block": "p8_b03",
+      "reason": "back_cover_mailer"
+    },
+    {
+      "block": "p8_b04",
+      "reason": "back_cover_mailer"
+    },
+    {
+      "block": "p8_b05",
+      "reason": "page_number"
+    }
   ]
 }

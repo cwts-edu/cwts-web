@@ -69,7 +69,8 @@
       "authors": [
         {
           "name": "呂紹昌",
-          "title": "院長"
+          "title": "院長",
+          "displayName": "呂紹昌院長"
         }
       ],
       "speakers": [],
@@ -202,7 +203,8 @@
       "authors": [
         {
           "name": "池峈鋒",
-          "title": "博士/系統神學教授"
+          "title": "博士/系統神學教授",
+          "displayName": "池峈鋒博士"
         }
       ],
       "speakers": [],

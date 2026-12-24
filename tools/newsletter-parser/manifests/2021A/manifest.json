@@ -69,7 +69,8 @@
       "authors": [
         {
           "name": "呂紹昌",
-          "title": "院長/牧師/博士"
+          "title": "院長/牧師/博士",
+          "displayName": "呂紹昌院長"
         }
       ],
       "speakers": [],
@@ -205,7 +206,8 @@
       "authors": [
         {
           "name": "池峈鋒",
-          "title": "博士"
+          "title": "博士",
+          "displayName": "池峈鋒博士"
         }
       ],
       "speakers": [],
@@ -370,7 +372,7 @@
     {
       "order": 4,
       "slug": "2021-spring-courses",
-      "type": "article",
+      "type": "courses",
       "category": "課程安排",
       "title": "2021年春季學期課程安排",
       "authors": [],

@@ -74,7 +74,8 @@
       "authors": [
         {
           "name": "蔡明謀",
-          "title": "院長"
+          "title": "院長",
+          "displayName": "蔡明謀院長"
         }
       ],
       "pages": [
@@ -309,7 +310,8 @@
       "authors": [
         {
           "name": "池峈鋒",
-          "title": "本院教務長"
+          "title": "本院教務長",
+          "displayName": "本院教務長池峈鋒"
         }
       ],
       "pages": [
@@ -423,7 +425,7 @@
     {
       "order": 4,
       "slug": "2022-spring-course-schedule",
-      "type": "article",
+      "type": "courses",
       "category": "神學進修",
       "title": "2022春季學期課程安排",
       "pages": [
@@ -492,7 +494,8 @@
       "authors": [
         {
           "name": "吳羅瑜",
-          "title": "本院資深客座教授"
+          "title": "本院資深客座教授",
+          "displayName": "本院資深客座教授吳羅瑜"
         }
       ],
       "pages": [

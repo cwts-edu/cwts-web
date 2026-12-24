@@ -66,13 +66,17 @@
       "authors": [
         {
           "name": "呂紹昌",
-          "title": "院長"
+          "title": "院長",
+          "displayName": "呂紹昌院長"
         }
       ],
       "speakers": [],
       "translators": [],
       "editors": [],
-      "pages": [1, 2],
+      "pages": [
+        1,
+        2
+      ],
       "heroImage": {
         "image": "p1_img02",
         "alt": "來吧，提摩太！"
@@ -85,28 +89,94 @@
         "p2_b02"
       ],
       "flow": [
-        { "block": "p1_b08", "role": "dropcap" },
-        { "block": "p1_b09", "role": "lead" },
-        { "block": "p1_b10", "role": "lead" },
-        { "block": "p1_b11", "role": "lead" },
-        { "image": "p1_img03", "alt": "呂紹昌院長" },
-        { "block": "p1_b14", "role": "body" },
-        { "block": "p1_b17", "role": "body" },
-        { "block": "p1_b26", "role": "body" },
-        { "block": "p1_b30", "role": "body" },
-        { "block": "p1_b40", "role": "body" },
-        { "block": "p1_b13", "role": "body" },
-        { "block": "p1_b20", "role": "body" },
-        { "block": "p1_b27", "role": "body" },
-        { "block": "p1_b33", "role": "body" },
-        { "block": "p1_b41", "role": "body" },
-        { "block": "p2_b04", "role": "body" },
-        { "block": "p2_b05", "role": "body" },
-        { "block": "p2_b07", "role": "body" },
-        { "block": "p2_b03", "role": "body" },
-        { "block": "p2_b06", "role": "body" },
-        { "block": "p2_b08", "role": "body" },
-        { "block": "p2_b09", "role": "body" }
+        {
+          "block": "p1_b08",
+          "role": "dropcap"
+        },
+        {
+          "block": "p1_b09",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b10",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b11",
+          "role": "lead"
+        },
+        {
+          "image": "p1_img03",
+          "alt": "呂紹昌院長"
+        },
+        {
+          "block": "p1_b14",
+          "role": "body"
+        },
+        {
+          "block": "p1_b17",
+          "role": "body"
+        },
+        {
+          "block": "p1_b26",
+          "role": "body"
+        },
+        {
+          "block": "p1_b30",
+          "role": "body"
+        },
+        {
+          "block": "p1_b40",
+          "role": "body"
+        },
+        {
+          "block": "p1_b13",
+          "role": "body"
+        },
+        {
+          "block": "p1_b20",
+          "role": "body"
+        },
+        {
+          "block": "p1_b27",
+          "role": "body"
+        },
+        {
+          "block": "p1_b33",
+          "role": "body"
+        },
+        {
+          "block": "p1_b41",
+          "role": "body"
+        },
+        {
+          "block": "p2_b04",
+          "role": "body"
+        },
+        {
+          "block": "p2_b05",
+          "role": "body"
+        },
+        {
+          "block": "p2_b07",
+          "role": "body"
+        },
+        {
+          "block": "p2_b03",
+          "role": "body"
+        },
+        {
+          "block": "p2_b06",
+          "role": "body"
+        },
+        {
+          "block": "p2_b08",
+          "role": "body"
+        },
+        {
+          "block": "p2_b09",
+          "role": "body"
+        }
       ]
     },
     {
@@ -124,7 +194,9 @@
       ],
       "translators": [],
       "editors": [],
-      "pages": [2],
+      "pages": [
+        2
+      ],
       "metadataBlocks": [
         "p2_b10"
       ],
@@ -134,15 +206,42 @@
           "caption_block": "p2_b14",
           "alt": "唐崇榮牧師勸勉基神師生"
         },
-        { "block": "p2_b11", "role": "body" },
-        { "block": "p2_b12", "role": "body" },
-        { "block": "p2_b13", "role": "body" },
-        { "block": "p2_b18", "role": "body" },
-        { "block": "p2_b15", "role": "body" },
-        { "block": "p2_b17", "role": "body" },
-        { "block": "p2_b20", "role": "body" },
-        { "block": "p2_b16", "role": "body" },
-        { "block": "p2_b19", "role": "body" }
+        {
+          "block": "p2_b11",
+          "role": "body"
+        },
+        {
+          "block": "p2_b12",
+          "role": "body"
+        },
+        {
+          "block": "p2_b13",
+          "role": "body"
+        },
+        {
+          "block": "p2_b18",
+          "role": "body"
+        },
+        {
+          "block": "p2_b15",
+          "role": "body"
+        },
+        {
+          "block": "p2_b17",
+          "role": "body"
+        },
+        {
+          "block": "p2_b20",
+          "role": "body"
+        },
+        {
+          "block": "p2_b16",
+          "role": "body"
+        },
+        {
+          "block": "p2_b19",
+          "role": "body"
+        }
       ]
     },
     {
@@ -155,7 +254,9 @@
       "speakers": [],
       "translators": [],
       "editors": [],
-      "pages": [3],
+      "pages": [
+        3
+      ],
       "heroImage": {
         "image": "p3_img02",
         "alt": "神學院無可取代的重要性"
@@ -166,30 +267,103 @@
         "p3_b03"
       ],
       "flow": [
-        { "block": "p3_b04", "role": "dropcap" },
-        { "block": "p3_b05", "role": "lead" },
-        { "block": "p3_b07", "role": "lead" },
-        { "block": "p3_b08", "role": "lead" },
-        { "block": "p3_b09", "role": "body" },
-        { "block": "p3_b12", "role": "body" },
-        { "block": "p3_b14", "role": "body" },
-        { "block": "p3_b16", "role": "body" },
-        { "block": "p3_b23", "role": "body" },
-        { "block": "p3_b25", "role": "body" },
-        { "block": "p3_b27", "role": "body" },
-        { "block": "p3_b10", "role": "body" },
-        { "block": "p3_b17", "role": "body" },
-        { "block": "p3_b19", "role": "body" },
-        { "block": "p3_b20", "role": "body" },
-        { "block": "p3_b22", "role": "heading", "level": 2 },
-        { "block": "p3_b24", "role": "body" },
-        { "block": "p3_b06", "role": "body" },
-        { "block": "p3_b11", "role": "body" },
-        { "block": "p3_b13", "role": "body" },
-        { "block": "p3_b15", "role": "body" },
-        { "block": "p3_b18", "role": "body" },
-        { "block": "p3_b21", "role": "body" },
-        { "block": "p3_b26", "role": "body" }
+        {
+          "block": "p3_b04",
+          "role": "dropcap"
+        },
+        {
+          "block": "p3_b05",
+          "role": "lead"
+        },
+        {
+          "block": "p3_b07",
+          "role": "lead"
+        },
+        {
+          "block": "p3_b08",
+          "role": "lead"
+        },
+        {
+          "block": "p3_b09",
+          "role": "body"
+        },
+        {
+          "block": "p3_b12",
+          "role": "body"
+        },
+        {
+          "block": "p3_b14",
+          "role": "body"
+        },
+        {
+          "block": "p3_b16",
+          "role": "body"
+        },
+        {
+          "block": "p3_b23",
+          "role": "body"
+        },
+        {
+          "block": "p3_b25",
+          "role": "body"
+        },
+        {
+          "block": "p3_b27",
+          "role": "body"
+        },
+        {
+          "block": "p3_b10",
+          "role": "body"
+        },
+        {
+          "block": "p3_b17",
+          "role": "body"
+        },
+        {
+          "block": "p3_b19",
+          "role": "body"
+        },
+        {
+          "block": "p3_b20",
+          "role": "body"
+        },
+        {
+          "block": "p3_b22",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p3_b24",
+          "role": "body"
+        },
+        {
+          "block": "p3_b06",
+          "role": "body"
+        },
+        {
+          "block": "p3_b11",
+          "role": "body"
+        },
+        {
+          "block": "p3_b13",
+          "role": "body"
+        },
+        {
+          "block": "p3_b15",
+          "role": "body"
+        },
+        {
+          "block": "p3_b18",
+          "role": "body"
+        },
+        {
+          "block": "p3_b21",
+          "role": "body"
+        },
+        {
+          "block": "p3_b26",
+          "role": "body"
+        }
       ]
     },
     {
@@ -202,7 +376,10 @@
       "speakers": [],
       "translators": [],
       "editors": [],
-      "pages": [4, 5],
+      "pages": [
+        4,
+        5
+      ],
       "heroImage": {
         "image": "p4_img01",
         "alt": "歡迎新同學"
@@ -213,54 +390,203 @@
         "p4_b03"
       ],
       "flow": [
-        { "block": "p4_b04", "role": "heading", "level": 2 },
-        { "block": "p4_b06", "role": "body" },
-        { "image": "p4_img06", "alt": "焦惠東" },
-        { "block": "p4_b07", "role": "body" },
-        { "image": "p4_img04", "alt": "周宏富" },
-        { "block": "p4_b10", "role": "body" },
-        { "block": "p4_b12", "role": "heading", "level": 2 },
-        { "image": "p4_img05", "alt": "冉茂圻" },
-        { "block": "p4_b13", "role": "body" },
-        { "image": "p4_img10", "alt": "汪科" },
-        { "block": "p4_b15", "role": "body" },
-        { "image": "p4_img07", "alt": "陳慶偉" },
-        { "block": "p4_b05", "role": "body" },
-        { "block": "p4_b08", "role": "heading", "level": 2 },
-        { "image": "p4_img02", "alt": "陳晶" },
-        { "block": "p4_b09", "role": "body" },
-        { "image": "p4_img08", "alt": "朱漢銓" },
-        { "block": "p4_b11", "role": "body" },
-        { "image": "p4_img03", "alt": "楊開雲" },
-        { "block": "p4_b14", "role": "body" },
-        { "image": "p4_img09", "alt": "王慕亮" },
-        { "block": "p4_b16", "role": "body" },
-        { "image": "p5_img07", "alt": "唐小兵" },
-        { "block": "p5_b01", "role": "body" },
-        { "image": "p5_img08", "alt": "冼嘉琪" },
-        { "block": "p5_b04", "role": "body" },
-        { "image": "p5_img01", "alt": "夏宇文" },
-        { "block": "p5_b06", "role": "body" },
-        { "block": "p5_b08", "role": "heading", "level": 2 },
-        { "image": "p5_img05", "alt": "陳宗勉" },
-        { "block": "p5_b09", "role": "body" },
-        { "image": "p5_img12", "alt": "姜子金" },
-        { "block": "p5_b12", "role": "body" },
-        { "image": "p5_img06", "alt": "王榮蕙" },
-        { "block": "p5_b14", "role": "body" },
-        { "image": "p5_img02", "alt": "曾傑昇" },
-        { "block": "p5_b02", "role": "body" },
-        { "image": "p5_img09", "alt": "王曄" },
-        { "block": "p5_b03", "role": "body" },
-        { "image": "p5_img03", "alt": "毛小苓" },
-        { "block": "p5_b05", "role": "body" },
-        { "image": "p5_img10", "alt": "李正強" },
-        { "block": "p5_b07", "role": "body" },
-        { "block": "p5_b10", "role": "heading", "level": 2 },
-        { "image": "p5_img04", "alt": "黃家信" },
-        { "block": "p5_b11", "role": "body" },
-        { "image": "p5_img11", "alt": "劉帥仁" },
-        { "block": "p5_b13", "role": "body" },
+        {
+          "block": "p4_b04",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p4_b06",
+          "role": "body"
+        },
+        {
+          "image": "p4_img06",
+          "alt": "焦惠東"
+        },
+        {
+          "block": "p4_b07",
+          "role": "body"
+        },
+        {
+          "image": "p4_img04",
+          "alt": "周宏富"
+        },
+        {
+          "block": "p4_b10",
+          "role": "body"
+        },
+        {
+          "block": "p4_b12",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "image": "p4_img05",
+          "alt": "冉茂圻"
+        },
+        {
+          "block": "p4_b13",
+          "role": "body"
+        },
+        {
+          "image": "p4_img10",
+          "alt": "汪科"
+        },
+        {
+          "block": "p4_b15",
+          "role": "body"
+        },
+        {
+          "image": "p4_img07",
+          "alt": "陳慶偉"
+        },
+        {
+          "block": "p4_b05",
+          "role": "body"
+        },
+        {
+          "block": "p4_b08",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "image": "p4_img02",
+          "alt": "陳晶"
+        },
+        {
+          "block": "p4_b09",
+          "role": "body"
+        },
+        {
+          "image": "p4_img08",
+          "alt": "朱漢銓"
+        },
+        {
+          "block": "p4_b11",
+          "role": "body"
+        },
+        {
+          "image": "p4_img03",
+          "alt": "楊開雲"
+        },
+        {
+          "block": "p4_b14",
+          "role": "body"
+        },
+        {
+          "image": "p4_img09",
+          "alt": "王慕亮"
+        },
+        {
+          "block": "p4_b16",
+          "role": "body"
+        },
+        {
+          "image": "p5_img07",
+          "alt": "唐小兵"
+        },
+        {
+          "block": "p5_b01",
+          "role": "body"
+        },
+        {
+          "image": "p5_img08",
+          "alt": "冼嘉琪"
+        },
+        {
+          "block": "p5_b04",
+          "role": "body"
+        },
+        {
+          "image": "p5_img01",
+          "alt": "夏宇文"
+        },
+        {
+          "block": "p5_b06",
+          "role": "body"
+        },
+        {
+          "block": "p5_b08",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "image": "p5_img05",
+          "alt": "陳宗勉"
+        },
+        {
+          "block": "p5_b09",
+          "role": "body"
+        },
+        {
+          "image": "p5_img12",
+          "alt": "姜子金"
+        },
+        {
+          "block": "p5_b12",
+          "role": "body"
+        },
+        {
+          "image": "p5_img06",
+          "alt": "王榮蕙"
+        },
+        {
+          "block": "p5_b14",
+          "role": "body"
+        },
+        {
+          "image": "p5_img02",
+          "alt": "曾傑昇"
+        },
+        {
+          "block": "p5_b02",
+          "role": "body"
+        },
+        {
+          "image": "p5_img09",
+          "alt": "王曄"
+        },
+        {
+          "block": "p5_b03",
+          "role": "body"
+        },
+        {
+          "image": "p5_img03",
+          "alt": "毛小苓"
+        },
+        {
+          "block": "p5_b05",
+          "role": "body"
+        },
+        {
+          "image": "p5_img10",
+          "alt": "李正強"
+        },
+        {
+          "block": "p5_b07",
+          "role": "body"
+        },
+        {
+          "block": "p5_b10",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "image": "p5_img04",
+          "alt": "黃家信"
+        },
+        {
+          "block": "p5_b11",
+          "role": "body"
+        },
+        {
+          "image": "p5_img11",
+          "alt": "劉帥仁"
+        },
+        {
+          "block": "p5_b13",
+          "role": "body"
+        },
         {
           "image": "p5_img13",
           "caption_block": "p5_b15",
@@ -282,7 +608,9 @@
       "speakers": [],
       "translators": [],
       "editors": [],
-      "pages": [6],
+      "pages": [
+        6
+      ],
       "metadataBlocks": [
         "p6_b01",
         "p6_b02",
@@ -294,33 +622,101 @@
           "caption_block": "p6_b10",
           "alt": "一家三代共同服事"
         },
-        { "block": "p6_b04", "role": "dropcap" },
-        { "block": "p6_b05", "role": "lead" },
-        { "block": "p6_b06", "role": "lead" },
-        { "block": "p6_b07", "role": "lead" },
-        { "block": "p6_b11", "role": "body" },
-        { "block": "p6_b15", "role": "body" },
-        { "block": "p6_b19", "role": "body" },
-        { "block": "p6_b22", "role": "body" },
-        { "block": "p6_b24", "role": "body" },
-        { "block": "p6_b26", "role": "body" },
-        { "block": "p6_b27", "role": "body" },
-        { "block": "p6_b08", "role": "body" },
-        { "block": "p6_b12", "role": "body" },
-        { "block": "p6_b17", "role": "body" },
-        { "block": "p6_b21", "role": "body" },
-        { "block": "p6_b09", "role": "body" },
-        { "block": "p6_b13", "role": "body" },
-        { "block": "p6_b14", "role": "body" },
+        {
+          "block": "p6_b04",
+          "role": "dropcap"
+        },
+        {
+          "block": "p6_b05",
+          "role": "lead"
+        },
+        {
+          "block": "p6_b06",
+          "role": "lead"
+        },
+        {
+          "block": "p6_b07",
+          "role": "lead"
+        },
+        {
+          "block": "p6_b11",
+          "role": "body"
+        },
+        {
+          "block": "p6_b15",
+          "role": "body"
+        },
+        {
+          "block": "p6_b19",
+          "role": "body"
+        },
+        {
+          "block": "p6_b22",
+          "role": "body"
+        },
+        {
+          "block": "p6_b24",
+          "role": "body"
+        },
+        {
+          "block": "p6_b26",
+          "role": "body"
+        },
+        {
+          "block": "p6_b27",
+          "role": "body"
+        },
+        {
+          "block": "p6_b08",
+          "role": "body"
+        },
+        {
+          "block": "p6_b12",
+          "role": "body"
+        },
+        {
+          "block": "p6_b17",
+          "role": "body"
+        },
+        {
+          "block": "p6_b21",
+          "role": "body"
+        },
+        {
+          "block": "p6_b09",
+          "role": "body"
+        },
+        {
+          "block": "p6_b13",
+          "role": "body"
+        },
+        {
+          "block": "p6_b14",
+          "role": "body"
+        },
         {
           "image": "p6_img03",
           "caption_block": "p6_b16",
           "alt": "攝於1947年7月16日信主之日"
         },
-        { "block": "p6_b18", "role": "heading", "level": 2 },
-        { "block": "p6_b20", "role": "subheading", "level": 3 },
-        { "block": "p6_b23", "role": "callout" },
-        { "block": "p6_b25", "role": "callout" }
+        {
+          "block": "p6_b18",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p6_b20",
+          "role": "subheading",
+          "level": 3
+        },
+        {
+          "block": "p6_b23",
+          "role": "callout"
+        },
+        {
+          "block": "p6_b25",
+          "role": "callout"
+        }
       ]
     },
     {
@@ -333,7 +729,9 @@
       "speakers": [],
       "translators": [],
       "editors": [],
-      "pages": [7],
+      "pages": [
+        7
+      ],
       "metadataBlocks": [
         "p7_b01"
       ],
@@ -343,70 +741,239 @@
           "caption_block": "p7_b03",
           "alt": "基神家庭營快樂水球戰"
         },
-        { "block": "p7_b04", "role": "body" },
-        { "block": "p7_b05", "role": "body" },
-        { "block": "p7_b02", "role": "body" },
+        {
+          "block": "p7_b04",
+          "role": "body"
+        },
+        {
+          "block": "p7_b05",
+          "role": "body"
+        },
+        {
+          "block": "p7_b02",
+          "role": "body"
+        },
         {
           "image": "p7_img02",
           "caption_block": "p7_b06",
           "alt": "老校友張正氣牧師勸勉新同學"
         },
-        { "block": "p7_b07", "role": "heading", "level": 2 },
-        { "block": "p7_b09", "role": "body" }
+        {
+          "block": "p7_b07",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p7_b09",
+          "role": "body"
+        }
       ]
     }
   ],
   "excluded_blocks": [
-    { "block": "p1_b01", "reason": "masthead" },
-    { "block": "p1_b02", "reason": "masthead" },
-    { "block": "p1_b03", "reason": "masthead" },
-    { "block": "p1_b04", "reason": "masthead" },
-    { "block": "p1_b07", "reason": "motto" },
-    { "block": "p1_b12", "reason": "ats_badge" },
-    { "block": "p1_b15", "reason": "ats_badge" },
-    { "block": "p1_b16", "reason": "printed_toc" },
-    { "block": "p1_b18", "reason": "printed_toc" },
-    { "block": "p1_b19", "reason": "printed_toc" },
-    { "block": "p1_b21", "reason": "printed_toc" },
-    { "block": "p1_b22", "reason": "printed_toc" },
-    { "block": "p1_b23", "reason": "printed_toc" },
-    { "block": "p1_b24", "reason": "printed_toc" },
-    { "block": "p1_b25", "reason": "printed_toc" },
-    { "block": "p1_b28", "reason": "printed_toc" },
-    { "block": "p1_b29", "reason": "board_of_directors" },
-    { "block": "p1_b31", "reason": "board_of_directors" },
-    { "block": "p1_b32", "reason": "board_of_directors" },
-    { "block": "p1_b34", "reason": "board_of_directors" },
-    { "block": "p1_b35", "reason": "board_of_directors" },
-    { "block": "p1_b36", "reason": "board_of_directors" },
-    { "block": "p1_b37", "reason": "board_of_directors" },
-    { "block": "p1_b38", "reason": "board_of_directors" },
-    { "block": "p1_b39", "reason": "board_of_directors" },
-    { "block": "p1_b42", "reason": "board_of_directors" },
-    { "block": "p1_b43", "reason": "board_of_directors" },
-    { "block": "p2_b21", "reason": "page_number" },
-    { "block": "p3_b28", "reason": "page_number" },
-    { "block": "p4_b17", "reason": "page_number" },
-    { "block": "p5_b16", "reason": "page_number" },
-    { "block": "p6_b28", "reason": "page_number" },
-    { "block": "p7_b10", "reason": "page_number" },
-    { "block": "p8_b01", "reason": "back_cover_mailer" },
-    { "block": "p8_b02", "reason": "back_cover_mailer" },
-    { "block": "p8_b03", "reason": "back_cover_mailer" },
-    { "block": "p8_b04", "reason": "back_cover_mailer" },
-    { "block": "p8_b05", "reason": "back_cover_promo" },
-    { "block": "p8_b06", "reason": "back_cover_promo" },
-    { "block": "p8_b07", "reason": "back_cover_promo" },
-    { "block": "p8_b08", "reason": "back_cover_promo" },
-    { "block": "p8_b09", "reason": "back_cover_promo" },
-    { "block": "p8_b10", "reason": "back_cover_promo" },
-    { "block": "p8_b11", "reason": "back_cover_promo" },
-    { "block": "p8_b12", "reason": "back_cover_promo" },
-    { "block": "p8_b13", "reason": "back_cover_promo" },
-    { "block": "p8_b14", "reason": "back_cover_promo" },
-    { "block": "p8_b15", "reason": "back_cover_promo" },
-    { "block": "p8_b16", "reason": "back_cover_promo" },
-    { "block": "p8_b17", "reason": "back_cover_promo" },
-    { "block": "p8_b18", "reason": "back_cover_promo" }
+    {
+      "block": "p1_b01",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b02",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b03",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b04",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b07",
+      "reason": "motto"
+    },
+    {
+      "block": "p1_b12",
+      "reason": "ats_badge"
+    },
+    {
+      "block": "p1_b15",
+      "reason": "ats_badge"
+    },
+    {
+      "block": "p1_b16",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b18",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b19",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b21",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b22",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b23",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b24",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b25",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b28",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b29",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b31",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b32",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b34",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b35",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b36",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b37",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b38",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b39",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b42",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b43",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p2_b21",
+      "reason": "page_number"
+    },
+    {
+      "block": "p3_b28",
+      "reason": "page_number"
+    },
+    {
+      "block": "p4_b17",
+      "reason": "page_number"
+    },
+    {
+      "block": "p5_b16",
+      "reason": "page_number"
+    },
+    {
+      "block": "p6_b28",
+      "reason": "page_number"
+    },
+    {
+      "block": "p7_b10",
+      "reason": "page_number"
+    },
+    {
+      "block": "p8_b01",
+      "reason": "back_cover_mailer"
+    },
+    {
+      "block": "p8_b02",
+      "reason": "back_cover_mailer"
+    },
+    {
+      "block": "p8_b03",
+      "reason": "back_cover_mailer"
+    },
+    {
+      "block": "p8_b04",
+      "reason": "back_cover_mailer"
+    },
+    {
+      "block": "p8_b05",
+      "reason": "back_cover_promo"
+    },
+    {
+      "block": "p8_b06",
+      "reason": "back_cover_promo"
+    },
+    {
+      "block": "p8_b07",
+      "reason": "back_cover_promo"
+    },
+    {
+      "block": "p8_b08",
+      "reason": "back_cover_promo"
+    },
+    {
+      "block": "p8_b09",
+      "reason": "back_cover_promo"
+    },
+    {
+      "block": "p8_b10",
+      "reason": "back_cover_promo"
+    },
+    {
+      "block": "p8_b11",
+      "reason": "back_cover_promo"
+    },
+    {
+      "block": "p8_b12",
+      "reason": "back_cover_promo"
+    },
+    {
+      "block": "p8_b13",
+      "reason": "back_cover_promo"
+    },
+    {
+      "block": "p8_b14",
+      "reason": "back_cover_promo"
+    },
+    {
+      "block": "p8_b15",
+      "reason": "back_cover_promo"
+    },
+    {
+      "block": "p8_b16",
+      "reason": "back_cover_promo"
+    },
+    {
+      "block": "p8_b17",
+      "reason": "back_cover_promo"
+    },
+    {
+      "block": "p8_b18",
+      "reason": "back_cover_promo"
+    }
   ]
 }

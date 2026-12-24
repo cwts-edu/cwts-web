@@ -7,6 +7,7 @@ type: article
 authors:
 - name: 孫慈俠
   title: 工作坊講員/牧師
+  displayName: 工作坊講員孫慈俠牧師
 pages:
 - 6
 heroImage: /images/newsletters/2022B/04-hero.jpg

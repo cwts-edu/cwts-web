@@ -7,6 +7,7 @@ type: article
 authors:
 - name: 倪國旭
   title: 神學碩士學位新生
+  displayName: 倪國旭 神學碩士學位新生
 pages:
 - 7
 heroImage: /images/newsletters/2024C/06-hero.jpg

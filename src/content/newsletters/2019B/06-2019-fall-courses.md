@@ -3,7 +3,7 @@ title: 2019年秋季學期課程安排
 issue: 2019B
 order: 6
 category: 課程信息
-type: article
+type: courses
 pages:
 - 6
 ---

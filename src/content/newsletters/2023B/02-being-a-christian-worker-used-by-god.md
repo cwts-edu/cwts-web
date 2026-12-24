@@ -7,6 +7,7 @@ type: article
 authors:
 - name: 葉裕波
   title: 牧師
+  displayName: 葉裕波牧師
 pages:
 - 3
 heroImage: /images/newsletters/2023B/02-hero.jpg

@@ -7,6 +7,7 @@ type: article
 authors:
 - name: 蔡明謀
   title: 基神教務主任/牧師
+  displayName: 基神教務主任蔡明謀牧師
 pages:
 - 4
 heroImage: /images/newsletters/2020A/03-hero.jpg

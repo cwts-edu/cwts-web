@@ -13,19 +13,43 @@
     "annualBudget": "$1,487,836",
     "period": "2018年1至2月財務報告",
     "items": [
-      { "label": "收入", "amount": "$199,328" },
-      { "label": "支出", "amount": "$241,076" },
-      { "label": "結餘", "amount": "-$41,748" }
+      {
+        "label": "收入",
+        "amount": "$199,328"
+      },
+      {
+        "label": "支出",
+        "amount": "$241,076"
+      },
+      {
+        "label": "結餘",
+        "amount": "-$41,748"
+      }
     ],
-    "sourceBlocks": ["p8_b13", "p8_b15"]
+    "sourceBlocks": [
+      "p8_b13",
+      "p8_b15"
+    ]
   },
   "boardOfDirectors": {
     "year": 2018,
     "officers": [
-      { "role": "主席", "name": "陳道明牧師" },
-      { "role": "副主席", "name": "鄭欽炎牧師" },
-      { "role": "文書", "name": "宋仲虎先生" },
-      { "role": "財政", "name": "方潤生先生" }
+      {
+        "role": "主席",
+        "name": "陳道明牧師"
+      },
+      {
+        "role": "副主席",
+        "name": "鄭欽炎牧師"
+      },
+      {
+        "role": "文書",
+        "name": "宋仲虎先生"
+      },
+      {
+        "role": "財政",
+        "name": "方潤生先生"
+      }
     ],
     "members": [
       "陳鎮和先生",
@@ -40,39 +64,122 @@
       "category": "院長的話",
       "title": "教會需要肯捨下漁網的人",
       "authors": [
-        { "name": "呂紹昌", "title": "院長/牧師" }
+        {
+          "name": "呂紹昌",
+          "title": "院長/牧師"
+        }
       ],
-      "pages": [1, 2],
+      "pages": [
+        1,
+        2
+      ],
       "heroImage": {
         "image": "p1_img03",
         "alt": "呂紹昌牧師"
       },
-      "metadataBlocks": ["p1_b05", "p1_b06", "p1_b25", "p2_b01"],
+      "metadataBlocks": [
+        "p1_b05",
+        "p1_b06",
+        "p1_b25",
+        "p2_b01"
+      ],
       "flow": [
-        { "block": "p1_b10", "role": "dropcap" },
-        { "block": "p1_b11", "role": "lead" },
-        { "block": "p1_b12", "role": "lead" },
-        { "block": "p1_b13", "role": "lead" },
-        { "block": "p1_b14", "role": "lead" },
-        { "block": "p1_b15", "role": "lead" },
-        { "block": "p1_b17", "role": "lead" },
-        { "block": "p1_b19", "role": "lead" },
-        { "block": "p1_b21", "role": "lead" },
-        { "block": "p1_b23", "role": "lead" },
-        { "block": "p1_b28", "role": "body" },
-        { "block": "p1_b32", "role": "body" },
-        { "block": "p1_b35", "role": "body" },
-        { "block": "p1_b29", "role": "body" },
-        { "block": "p1_b33", "role": "body" },
-        { "block": "p1_b36", "role": "body" },
-        { "block": "p2_b02", "role": "body" },
-        { "block": "p2_b08", "role": "body" },
-        { "block": "p2_b03", "role": "body" },
-        { "block": "p2_b09", "role": "body" },
-        { "block": "p2_b04", "role": "body" },
-        { "block": "p2_b05", "role": "body" },
-        { "block": "p2_b06", "role": "body" },
-        { "block": "p2_b07", "role": "footnote" }
+        {
+          "block": "p1_b10",
+          "role": "dropcap"
+        },
+        {
+          "block": "p1_b11",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b12",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b13",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b14",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b15",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b17",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b19",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b21",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b23",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b28",
+          "role": "body"
+        },
+        {
+          "block": "p1_b32",
+          "role": "body"
+        },
+        {
+          "block": "p1_b35",
+          "role": "body"
+        },
+        {
+          "block": "p1_b29",
+          "role": "body"
+        },
+        {
+          "block": "p1_b33",
+          "role": "body"
+        },
+        {
+          "block": "p1_b36",
+          "role": "body"
+        },
+        {
+          "block": "p2_b02",
+          "role": "body"
+        },
+        {
+          "block": "p2_b08",
+          "role": "body"
+        },
+        {
+          "block": "p2_b03",
+          "role": "body"
+        },
+        {
+          "block": "p2_b09",
+          "role": "body"
+        },
+        {
+          "block": "p2_b04",
+          "role": "body"
+        },
+        {
+          "block": "p2_b05",
+          "role": "body"
+        },
+        {
+          "block": "p2_b06",
+          "role": "body"
+        },
+        {
+          "block": "p2_b07",
+          "role": "footnote"
+        }
       ]
     },
     {
@@ -81,12 +188,25 @@
       "type": "announcement",
       "category": "學院消息",
       "title": "學院消息",
-      "pages": [2],
-      "metadataBlocks": ["p2_b10"],
+      "pages": [
+        2
+      ],
+      "metadataBlocks": [
+        "p2_b10"
+      ],
       "flow": [
-        { "block": "p2_b11", "role": "body" },
-        { "block": "p2_b12", "role": "body" },
-        { "block": "p2_b13", "role": "body" }
+        {
+          "block": "p2_b11",
+          "role": "body"
+        },
+        {
+          "block": "p2_b12",
+          "role": "body"
+        },
+        {
+          "block": "p2_b13",
+          "role": "body"
+        }
       ]
     },
     {
@@ -95,11 +215,21 @@
       "type": "announcement",
       "category": "教授動態",
       "title": "教授動態",
-      "pages": [2],
-      "metadataBlocks": ["p2_b14"],
+      "pages": [
+        2
+      ],
+      "metadataBlocks": [
+        "p2_b14"
+      ],
       "flow": [
-        { "block": "p2_b15", "role": "body" },
-        { "block": "p2_b16", "role": "body" }
+        {
+          "block": "p2_b15",
+          "role": "body"
+        },
+        {
+          "block": "p2_b16",
+          "role": "body"
+        }
       ]
     },
     {
@@ -109,48 +239,161 @@
       "category": "專題文章",
       "title": "信仰傳承與家庭",
       "authors": [
-        { "name": "曾祥新", "title": "牧師/資深客座教授" }
+        {
+          "name": "曾祥新",
+          "title": "牧師/資深客座教授"
+        }
       ],
-      "pages": [3, 4],
+      "pages": [
+        3,
+        4
+      ],
       "heroImage": {
         "image": "p3_img02",
         "alt": "曾祥新牧師"
       },
-      "metadataBlocks": ["p3_b01", "p3_b02", "p3_b03", "p4_b01"],
+      "metadataBlocks": [
+        "p3_b01",
+        "p3_b02",
+        "p3_b03",
+        "p4_b01"
+      ],
       "flow": [
-        { "block": "p3_b04", "role": "dropcap" },
-        { "block": "p3_b05", "role": "lead" },
-        { "block": "p3_b06", "role": "lead" },
-        { "block": "p3_b07", "role": "lead" },
-        { "block": "p3_b08", "role": "lead" },
-        { "block": "p3_b09", "role": "lead" },
-        { "block": "p3_b10", "role": "lead" },
-        { "block": "p3_b11", "role": "lead" },
-        { "block": "p3_b12", "role": "lead" },
-        { "block": "p3_b13", "role": "lead" },
-        { "block": "p3_b14", "role": "lead" },
-        { "block": "p3_b15", "role": "lead" },
-        { "block": "p3_b16", "role": "lead" },
-        { "block": "p3_b17", "role": "heading", "level": 2 },
-        { "block": "p3_b20", "role": "body" },
-        { "block": "p3_b22", "role": "body" },
-        { "block": "p3_b25", "role": "body" },
-        { "block": "p3_b18", "role": "body" },
-        { "block": "p3_b23", "role": "heading", "level": 2 },
-        { "block": "p3_b24", "role": "body" },
-        { "block": "p3_b19", "role": "body" },
-        { "block": "p3_b21", "role": "body" },
-        { "block": "p4_b04", "role": "body" },
-        { "block": "p4_b06", "role": "heading", "level": 2 },
-        { "block": "p4_b07", "role": "body" },
-        { "block": "p4_b08", "role": "body" },
-        { "block": "p4_b11", "role": "body" },
-        { "block": "p4_b02", "role": "body" },
-        { "block": "p4_b05", "role": "body" },
-        { "block": "p4_b09", "role": "body" },
-        { "block": "p4_b03", "role": "body" },
-        { "block": "p4_b10", "role": "body" },
-        { "block": "p4_b12", "role": "bio" }
+        {
+          "block": "p3_b04",
+          "role": "dropcap"
+        },
+        {
+          "block": "p3_b05",
+          "role": "lead"
+        },
+        {
+          "block": "p3_b06",
+          "role": "lead"
+        },
+        {
+          "block": "p3_b07",
+          "role": "lead"
+        },
+        {
+          "block": "p3_b08",
+          "role": "lead"
+        },
+        {
+          "block": "p3_b09",
+          "role": "lead"
+        },
+        {
+          "block": "p3_b10",
+          "role": "lead"
+        },
+        {
+          "block": "p3_b11",
+          "role": "lead"
+        },
+        {
+          "block": "p3_b12",
+          "role": "lead"
+        },
+        {
+          "block": "p3_b13",
+          "role": "lead"
+        },
+        {
+          "block": "p3_b14",
+          "role": "lead"
+        },
+        {
+          "block": "p3_b15",
+          "role": "lead"
+        },
+        {
+          "block": "p3_b16",
+          "role": "lead"
+        },
+        {
+          "block": "p3_b17",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p3_b20",
+          "role": "body"
+        },
+        {
+          "block": "p3_b22",
+          "role": "body"
+        },
+        {
+          "block": "p3_b25",
+          "role": "body"
+        },
+        {
+          "block": "p3_b18",
+          "role": "body"
+        },
+        {
+          "block": "p3_b23",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p3_b24",
+          "role": "body"
+        },
+        {
+          "block": "p3_b19",
+          "role": "body"
+        },
+        {
+          "block": "p3_b21",
+          "role": "body"
+        },
+        {
+          "block": "p4_b04",
+          "role": "body"
+        },
+        {
+          "block": "p4_b06",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p4_b07",
+          "role": "body"
+        },
+        {
+          "block": "p4_b08",
+          "role": "body"
+        },
+        {
+          "block": "p4_b11",
+          "role": "body"
+        },
+        {
+          "block": "p4_b02",
+          "role": "body"
+        },
+        {
+          "block": "p4_b05",
+          "role": "body"
+        },
+        {
+          "block": "p4_b09",
+          "role": "body"
+        },
+        {
+          "block": "p4_b03",
+          "role": "body"
+        },
+        {
+          "block": "p4_b10",
+          "role": "body"
+        },
+        {
+          "block": "p4_b12",
+          "role": "bio"
+        }
       ]
     },
     {
@@ -160,17 +403,44 @@
       "category": "校友分享",
       "title": "事奉的昨日與今日",
       "authors": [
-        { "name": "曾逸川", "title": "校友/資訊技術經理" }
+        {
+          "name": "曾逸川",
+          "title": "校友/資訊技術經理"
+        }
       ],
-      "pages": [4],
-      "metadataBlocks": ["p4_b13", "p4_b14", "p4_b15"],
+      "pages": [
+        4
+      ],
+      "metadataBlocks": [
+        "p4_b13",
+        "p4_b14",
+        "p4_b15"
+      ],
       "flow": [
-        { "block": "p4_b16", "role": "body" },
-        { "block": "p4_b20", "role": "body" },
-        { "block": "p4_b17", "role": "body" },
-        { "block": "p4_b19", "role": "body" },
-        { "block": "p4_b18", "role": "body" },
-        { "block": "p4_b21", "role": "bio" }
+        {
+          "block": "p4_b16",
+          "role": "body"
+        },
+        {
+          "block": "p4_b20",
+          "role": "body"
+        },
+        {
+          "block": "p4_b17",
+          "role": "body"
+        },
+        {
+          "block": "p4_b19",
+          "role": "body"
+        },
+        {
+          "block": "p4_b18",
+          "role": "body"
+        },
+        {
+          "block": "p4_b21",
+          "role": "bio"
+        }
       ]
     },
     {
@@ -180,34 +450,97 @@
       "category": "培育中心消息",
       "title": "基督徒的終身學習",
       "authors": [
-        { "name": "沈有方", "title": "牧師/培育中心主任" }
+        {
+          "name": "沈有方",
+          "title": "牧師/培育中心主任"
+        }
       ],
-      "pages": [5],
+      "pages": [
+        5
+      ],
       "heroImage": {
         "image": "p5_img02",
         "alt": "沈有方牧師"
       },
-      "metadataBlocks": ["p5_b01", "p5_b02", "p5_b09"],
+      "metadataBlocks": [
+        "p5_b01",
+        "p5_b02",
+        "p5_b09"
+      ],
       "flow": [
-        { "block": "p5_b02", "lines": [1], "role": "dropcap" },
-        { "block": "p5_b03", "role": "lead" },
-        { "block": "p5_b04", "role": "lead" },
-        { "block": "p5_b05", "role": "lead" },
-        { "block": "p5_b06", "role": "lead" },
-        { "block": "p5_b07", "role": "lead" },
-        { "block": "p5_b08", "role": "lead" },
-        { "block": "p5_b10", "role": "body" },
-        { "block": "p5_b17", "role": "body" },
-        { "block": "p5_b11", "role": "body" },
-        { "block": "p5_b13", "role": "body" },
-        { "block": "p5_b19", "role": "body" },
-        { "block": "p5_b12", "role": "body" },
         {
-          "page_crop": { "page": 5, "rect": [425, 428, 588, 536], "dpi": 200 },
+          "block": "p5_b02",
+          "lines": [
+            1
+          ],
+          "role": "dropcap"
+        },
+        {
+          "block": "p5_b03",
+          "role": "lead"
+        },
+        {
+          "block": "p5_b04",
+          "role": "lead"
+        },
+        {
+          "block": "p5_b05",
+          "role": "lead"
+        },
+        {
+          "block": "p5_b06",
+          "role": "lead"
+        },
+        {
+          "block": "p5_b07",
+          "role": "lead"
+        },
+        {
+          "block": "p5_b08",
+          "role": "lead"
+        },
+        {
+          "block": "p5_b10",
+          "role": "body"
+        },
+        {
+          "block": "p5_b17",
+          "role": "body"
+        },
+        {
+          "block": "p5_b11",
+          "role": "body"
+        },
+        {
+          "block": "p5_b13",
+          "role": "body"
+        },
+        {
+          "block": "p5_b19",
+          "role": "body"
+        },
+        {
+          "block": "p5_b12",
+          "role": "body"
+        },
+        {
+          "page_crop": {
+            "page": 5,
+            "rect": [
+              425,
+              428,
+              588,
+              536
+            ],
+            "dpi": 200
+          },
           "filename": "06-q2-courses-table.jpg",
           "alt": "2018年第二季度（4-6月）證書課程時間表"
         },
-        { "block": "p5_b18", "role": "body" }
+        {
+          "block": "p5_b18",
+          "role": "body"
+        }
       ]
     },
     {
@@ -216,13 +549,29 @@
       "type": "announcement",
       "category": "校友退修會消息",
       "title": "校友退修會消息",
-      "pages": [5],
-      "metadataBlocks": ["p5_b20"],
+      "pages": [
+        5
+      ],
+      "metadataBlocks": [
+        "p5_b20"
+      ],
       "flow": [
-        { "block": "p5_b21", "role": "body" },
-        { "block": "p5_b22", "role": "body" },
-        { "block": "p5_b23", "role": "body" },
-        { "block": "p5_b24", "role": "body" }
+        {
+          "block": "p5_b21",
+          "role": "body"
+        },
+        {
+          "block": "p5_b22",
+          "role": "body"
+        },
+        {
+          "block": "p5_b23",
+          "role": "body"
+        },
+        {
+          "block": "p5_b24",
+          "role": "body"
+        }
       ]
     },
     {
@@ -231,16 +580,42 @@
       "type": "gallery",
       "category": "活動剪影",
       "title": "學院運動會及迎新春活動",
-      "pages": [6],
-      "metadataBlocks": ["p6_b01", "p6_b02"],
+      "pages": [
+        6
+      ],
+      "metadataBlocks": [
+        "p6_b01",
+        "p6_b02"
+      ],
       "flow": [
-        { "image": "p6_img01", "alt": "學院運動會活動剪影" },
-        { "image": "p6_img07", "alt": "學院運動會大合照" },
-        { "image": "p6_img03", "alt": "迎新春活動聚餐" },
-        { "image": "p6_img04", "alt": "運動會頒獎合照" },
-        { "image": "p6_img02", "alt": "迎新春活動現場" },
-        { "image": "p6_img05", "alt": "師生同包餃子迎新春" },
-        { "image": "p6_img06", "alt": "包餃子迎新春歡樂時光" }
+        {
+          "image": "p6_img01",
+          "alt": "學院運動會活動剪影"
+        },
+        {
+          "image": "p6_img07",
+          "alt": "學院運動會大合照"
+        },
+        {
+          "image": "p6_img03",
+          "alt": "迎新春活動聚餐"
+        },
+        {
+          "image": "p6_img04",
+          "alt": "運動會頒獎合照"
+        },
+        {
+          "image": "p6_img02",
+          "alt": "迎新春活動現場"
+        },
+        {
+          "image": "p6_img05",
+          "alt": "師生同包餃子迎新春"
+        },
+        {
+          "image": "p6_img06",
+          "alt": "包餃子迎新春歡樂時光"
+        }
       ]
     },
     {
@@ -250,14 +625,32 @@
       "category": "新生見證",
       "title": "全然為主",
       "authors": [
-        { "name": "金甌", "title": "道學碩士科" }
+        {
+          "name": "金甌",
+          "title": "道學碩士科"
+        }
       ],
-      "pages": [6],
-      "metadataBlocks": ["p6_b03", "p6_b04", "p6_b05"],
+      "pages": [
+        6
+      ],
+      "metadataBlocks": [
+        "p6_b03",
+        "p6_b04",
+        "p6_b05"
+      ],
       "flow": [
-        { "block": "p6_b06", "role": "body" },
-        { "block": "p6_b07", "role": "body" },
-        { "block": "p6_b08", "role": "body" }
+        {
+          "block": "p6_b06",
+          "role": "body"
+        },
+        {
+          "block": "p6_b07",
+          "role": "body"
+        },
+        {
+          "block": "p6_b08",
+          "role": "body"
+        }
       ]
     },
     {
@@ -267,27 +660,79 @@
       "category": "活動消息",
       "title": "2018灣區華人基督徒教育大會：三足鼎立 建造教會",
       "speakers": [
-        { "name": "林永健", "title": "牧師/博士" }
+        {
+          "name": "林永健",
+          "title": "牧師/博士",
+          "displayName": "林永健牧師"
+        }
       ],
-      "pages": [7],
-      "metadataBlocks": ["p7_b01", "p7_b16", "p7_b20"],
+      "pages": [
+        7
+      ],
+      "metadataBlocks": [
+        "p7_b01",
+        "p7_b16",
+        "p7_b20"
+      ],
       "flow": [
         {
-          "page_crop": { "page": 7, "rect": [18, 12, 642, 775], "dpi": 150 },
+          "page_crop": {
+            "page": 7,
+            "rect": [
+              18,
+              12,
+              642,
+              775
+            ],
+            "dpi": 150
+          },
           "filename": "10-babc-2018-flyer.jpg",
           "alt": "2018灣區華人基督徒教育大會海報：三足鼎立 建造教會"
         },
-        { "block": "p7_b17", "role": "body" },
-        { "block": "p7_b18", "role": "body" },
-        { "block": "p7_b22", "role": "body" },
-        { "block": "p7_b23", "role": "body" },
-        { "block": "p7_b26", "role": "body" },
-        { "block": "p7_b28", "role": "body" },
-        { "block": "p7_b29", "role": "body" },
-        { "block": "p7_b31", "role": "body" },
-        { "block": "p7_b32", "role": "body" },
-        { "block": "p7_b34", "role": "body" },
-        { "block": "p7_b35", "role": "body" }
+        {
+          "block": "p7_b17",
+          "role": "body"
+        },
+        {
+          "block": "p7_b18",
+          "role": "body"
+        },
+        {
+          "block": "p7_b22",
+          "role": "body"
+        },
+        {
+          "block": "p7_b23",
+          "role": "body"
+        },
+        {
+          "block": "p7_b26",
+          "role": "body"
+        },
+        {
+          "block": "p7_b28",
+          "role": "body"
+        },
+        {
+          "block": "p7_b29",
+          "role": "body"
+        },
+        {
+          "block": "p7_b31",
+          "role": "body"
+        },
+        {
+          "block": "p7_b32",
+          "role": "body"
+        },
+        {
+          "block": "p7_b34",
+          "role": "body"
+        },
+        {
+          "block": "p7_b35",
+          "role": "body"
+        }
       ]
     },
     {
@@ -296,77 +741,265 @@
       "type": "announcement",
       "category": "畢業典禮與奉獻",
       "title": "畢業典禮邀請與奉獻支持",
-      "pages": [8],
+      "pages": [
+        8
+      ],
       "heroImage": {
         "image": "p8_img01",
         "alt": "畢業典禮邀請"
       },
-      "metadataBlocks": ["p8_b06"],
+      "metadataBlocks": [
+        "p8_b06"
+      ],
       "flow": [
-        { "block": "p8_b07", "role": "body" },
-        { "block": "p8_b08", "role": "body" },
-        { "block": "p8_b09", "role": "body" },
-        { "block": "p8_b10", "role": "body" },
-        { "block": "p8_b11", "role": "body" },
-        { "block": "p8_b12", "role": "heading", "level": 2 },
-        { "block": "p8_b14", "role": "body" }
+        {
+          "block": "p8_b07",
+          "role": "body"
+        },
+        {
+          "block": "p8_b08",
+          "role": "body"
+        },
+        {
+          "block": "p8_b09",
+          "role": "body"
+        },
+        {
+          "block": "p8_b10",
+          "role": "body"
+        },
+        {
+          "block": "p8_b11",
+          "role": "body"
+        },
+        {
+          "block": "p8_b12",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p8_b14",
+          "role": "body"
+        }
       ]
     }
   ],
   "excluded_blocks": [
-    { "block": "p1_b01", "reason": "masthead" },
-    { "block": "p1_b02", "reason": "masthead_date" },
-    { "block": "p1_b03", "reason": "masthead" },
-    { "block": "p1_b04", "reason": "masthead" },
-    { "block": "p1_b07", "reason": "ats_badge" },
-    { "block": "p1_b08", "reason": "ats_badge" },
-    { "block": "p1_b09", "reason": "motto" },
-    { "block": "p1_b16", "reason": "printed_toc" },
-    { "block": "p1_b18", "reason": "printed_toc" },
-    { "block": "p1_b20", "reason": "printed_toc" },
-    { "block": "p1_b22", "reason": "printed_toc" },
-    { "block": "p1_b24", "reason": "printed_toc" },
-    { "block": "p1_b26", "reason": "printed_toc" },
-    { "block": "p1_b27", "reason": "printed_toc" },
-    { "block": "p1_b30", "reason": "board_of_directors" },
-    { "block": "p1_b31", "reason": "board_of_directors" },
-    { "block": "p1_b34", "reason": "colophon" },
-    { "block": "p2_b17", "reason": "page_number" },
-    { "block": "p3_b26", "reason": "page_number" },
-    { "block": "p4_b22", "reason": "page_number" },
-    { "block": "p5_b14", "reason": "rendered_as_table_image" },
-    { "block": "p5_b15", "reason": "rendered_as_table_image" },
-    { "block": "p5_b16", "reason": "rendered_as_table_image" },
-    { "block": "p5_b25", "reason": "page_number" },
-    { "block": "p6_b09", "reason": "page_number" },
-    { "block": "p7_b02", "reason": "flyer_overlay" },
-    { "block": "p7_b03", "reason": "flyer_overlay" },
-    { "block": "p7_b04", "reason": "flyer_overlay" },
-    { "block": "p7_b05", "reason": "flyer_overlay" },
-    { "block": "p7_b06", "reason": "flyer_overlay" },
-    { "block": "p7_b07", "reason": "flyer_overlay" },
-    { "block": "p7_b08", "reason": "flyer_overlay" },
-    { "block": "p7_b09", "reason": "flyer_overlay" },
-    { "block": "p7_b10", "reason": "flyer_overlay" },
-    { "block": "p7_b11", "reason": "flyer_overlay" },
-    { "block": "p7_b12", "reason": "flyer_overlay" },
-    { "block": "p7_b13", "reason": "flyer_overlay" },
-    { "block": "p7_b14", "reason": "flyer_overlay" },
-    { "block": "p7_b15", "reason": "flyer_overlay" },
-    { "block": "p7_b19", "reason": "flyer_overlay" },
-    { "block": "p7_b21", "reason": "flyer_overlay" },
-    { "block": "p7_b24", "reason": "flyer_overlay" },
-    { "block": "p7_b25", "reason": "flyer_overlay" },
-    { "block": "p7_b27", "reason": "flyer_overlay" },
-    { "block": "p7_b30", "reason": "flyer_overlay" },
-    { "block": "p7_b33", "reason": "flyer_overlay" },
-    { "block": "p7_b36", "reason": "flyer_overlay" },
-    { "block": "p7_b37", "reason": "page_number" },
-    { "block": "p8_b01", "reason": "back_cover_mailer" },
-    { "block": "p8_b02", "reason": "back_cover_mailer" },
-    { "block": "p8_b03", "reason": "back_cover_mailer" },
-    { "block": "p8_b04", "reason": "back_cover_mailer" },
-    { "block": "p8_b05", "reason": "back_cover_mailer" },
-    { "block": "p8_b16", "reason": "page_number" }
+    {
+      "block": "p1_b01",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b02",
+      "reason": "masthead_date"
+    },
+    {
+      "block": "p1_b03",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b04",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b07",
+      "reason": "ats_badge"
+    },
+    {
+      "block": "p1_b08",
+      "reason": "ats_badge"
+    },
+    {
+      "block": "p1_b09",
+      "reason": "motto"
+    },
+    {
+      "block": "p1_b16",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b18",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b20",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b22",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b24",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b26",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b27",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b30",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b31",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b34",
+      "reason": "colophon"
+    },
+    {
+      "block": "p2_b17",
+      "reason": "page_number"
+    },
+    {
+      "block": "p3_b26",
+      "reason": "page_number"
+    },
+    {
+      "block": "p4_b22",
+      "reason": "page_number"
+    },
+    {
+      "block": "p5_b14",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b15",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b16",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b25",
+      "reason": "page_number"
+    },
+    {
+      "block": "p6_b09",
+      "reason": "page_number"
+    },
+    {
+      "block": "p7_b02",
+      "reason": "flyer_overlay"
+    },
+    {
+      "block": "p7_b03",
+      "reason": "flyer_overlay"
+    },
+    {
+      "block": "p7_b04",
+      "reason": "flyer_overlay"
+    },
+    {
+      "block": "p7_b05",
+      "reason": "flyer_overlay"
+    },
+    {
+      "block": "p7_b06",
+      "reason": "flyer_overlay"
+    },
+    {
+      "block": "p7_b07",
+      "reason": "flyer_overlay"
+    },
+    {
+      "block": "p7_b08",
+      "reason": "flyer_overlay"
+    },
+    {
+      "block": "p7_b09",
+      "reason": "flyer_overlay"
+    },
+    {
+      "block": "p7_b10",
+      "reason": "flyer_overlay"
+    },
+    {
+      "block": "p7_b11",
+      "reason": "flyer_overlay"
+    },
+    {
+      "block": "p7_b12",
+      "reason": "flyer_overlay"
+    },
+    {
+      "block": "p7_b13",
+      "reason": "flyer_overlay"
+    },
+    {
+      "block": "p7_b14",
+      "reason": "flyer_overlay"
+    },
+    {
+      "block": "p7_b15",
+      "reason": "flyer_overlay"
+    },
+    {
+      "block": "p7_b19",
+      "reason": "flyer_overlay"
+    },
+    {
+      "block": "p7_b21",
+      "reason": "flyer_overlay"
+    },
+    {
+      "block": "p7_b24",
+      "reason": "flyer_overlay"
+    },
+    {
+      "block": "p7_b25",
+      "reason": "flyer_overlay"
+    },
+    {
+      "block": "p7_b27",
+      "reason": "flyer_overlay"
+    },
+    {
+      "block": "p7_b30",
+      "reason": "flyer_overlay"
+    },
+    {
+      "block": "p7_b33",
+      "reason": "flyer_overlay"
+    },
+    {
+      "block": "p7_b36",
+      "reason": "flyer_overlay"
+    },
+    {
+      "block": "p7_b37",
+      "reason": "page_number"
+    },
+    {
+      "block": "p8_b01",
+      "reason": "back_cover_mailer"
+    },
+    {
+      "block": "p8_b02",
+      "reason": "back_cover_mailer"
+    },
+    {
+      "block": "p8_b03",
+      "reason": "back_cover_mailer"
+    },
+    {
+      "block": "p8_b04",
+      "reason": "back_cover_mailer"
+    },
+    {
+      "block": "p8_b05",
+      "reason": "back_cover_mailer"
+    },
+    {
+      "block": "p8_b16",
+      "reason": "page_number"
+    }
   ]
 }

@@ -7,6 +7,7 @@ type: article
 authors:
 - name: 歐雨虹
   title: 博士
+  displayName: 歐雨虹博士
 authorBio: 作者係基督工人神學院新約助理教授。
 pages:
 - 7

@@ -7,6 +7,7 @@ type: article
 authors:
 - name: 賴可中
   title: 牧師
+  displayName: 賴可中牧師
 pages:
 - 7
 - 8

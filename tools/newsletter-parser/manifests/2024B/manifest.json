@@ -13,20 +13,47 @@
     "annualBudget": "$2,495,699",
     "period": "2024年1至4月報告",
     "items": [
-      { "label": "收入", "amount": "$496,594" },
-      { "label": "支出", "amount": "$670,200" },
-      { "label": "結餘", "amount": "-$173,606" }
+      {
+        "label": "收入",
+        "amount": "$496,594"
+      },
+      {
+        "label": "支出",
+        "amount": "$670,200"
+      },
+      {
+        "label": "結餘",
+        "amount": "-$173,606"
+      }
     ],
-    "sourceBlocks": ["p11_b23", "p11_b26"]
+    "sourceBlocks": [
+      "p11_b23",
+      "p11_b26"
+    ]
   },
   "boardOfDirectors": {
     "year": 2024,
     "officers": [
-      { "role": "榮譽主席", "name": "陳道明牧師/博士" },
-      { "role": "主席", "name": "呂紹昌牧師/博士" },
-      { "role": "副主席", "name": "陳鎮和弟兄" },
-      { "role": "文書", "name": "李光陵牧師/博士" },
-      { "role": "財務", "name": "趙連春博士" }
+      {
+        "role": "榮譽主席",
+        "name": "陳道明牧師/博士"
+      },
+      {
+        "role": "主席",
+        "name": "呂紹昌牧師/博士"
+      },
+      {
+        "role": "副主席",
+        "name": "陳鎮和弟兄"
+      },
+      {
+        "role": "文書",
+        "name": "李光陵牧師/博士"
+      },
+      {
+        "role": "財務",
+        "name": "趙連春博士"
+      }
     ],
     "members": [
       "宋曹琍璇姐妹",
@@ -44,34 +71,96 @@
       "category": "院長的話",
       "title": "打發工人收莊稼",
       "authors": [
-        { "name": "蔡明謀", "title": "院長/牧師/博士" }
+        {
+          "name": "蔡明謀",
+          "title": "院長/牧師/博士",
+          "displayName": "院長蔡明謀牧師/博士"
+        }
       ],
       "translators": [
-        { "name": "金甌" }
+        {
+          "name": "金甌"
+        }
       ],
-      "pages": [1, 2],
+      "pages": [
+        1,
+        2
+      ],
       "heroImage": {
         "image": "p1_img01",
         "alt": "打發工人收莊稼"
       },
-      "metadataBlocks": ["p1_b05", "p1_b06", "p1_b07", "p2_b01"],
+      "metadataBlocks": [
+        "p1_b05",
+        "p1_b06",
+        "p1_b07",
+        "p2_b01"
+      ],
       "flow": [
-        { "block": "p1_b10", "role": "callout" },
-        { "block": "p1_b11", "role": "callout" },
-        { "block": "p1_b12", "role": "body" },
-        { "block": "p1_b08", "role": "body" },
-        { "block": "p1_b13", "role": "body" },
-        { "block": "p1_b09", "role": "body" },
-        { "block": "p2_b02", "role": "body" },
-        { "block": "p2_b05", "role": "body" },
-        { "block": "p2_b07", "role": "body" },
-        { "block": "p2_b10", "role": "body" },
-        { "block": "p2_b03", "role": "body" },
-        { "block": "p2_b06", "role": "body" },
-        { "block": "p2_b09", "role": "body" },
-        { "block": "p2_b11", "role": "body" },
-        { "block": "p2_b04", "role": "body" },
-        { "block": "p2_b08", "role": "body" }
+        {
+          "block": "p1_b10",
+          "role": "callout"
+        },
+        {
+          "block": "p1_b11",
+          "role": "callout"
+        },
+        {
+          "block": "p1_b12",
+          "role": "body"
+        },
+        {
+          "block": "p1_b08",
+          "role": "body"
+        },
+        {
+          "block": "p1_b13",
+          "role": "body"
+        },
+        {
+          "block": "p1_b09",
+          "role": "body"
+        },
+        {
+          "block": "p2_b02",
+          "role": "body"
+        },
+        {
+          "block": "p2_b05",
+          "role": "body"
+        },
+        {
+          "block": "p2_b07",
+          "role": "body"
+        },
+        {
+          "block": "p2_b10",
+          "role": "body"
+        },
+        {
+          "block": "p2_b03",
+          "role": "body"
+        },
+        {
+          "block": "p2_b06",
+          "role": "body"
+        },
+        {
+          "block": "p2_b09",
+          "role": "body"
+        },
+        {
+          "block": "p2_b11",
+          "role": "body"
+        },
+        {
+          "block": "p2_b04",
+          "role": "body"
+        },
+        {
+          "block": "p2_b08",
+          "role": "body"
+        }
       ]
     },
     {
@@ -81,35 +170,102 @@
       "category": "BABC集萃",
       "title": "建立家庭 祝福全地",
       "speakers": [
-        { "name": "鄒永恆", "title": "博士" }
+        {
+          "name": "鄒永恆",
+          "title": "博士",
+          "displayName": "鄒永恆博士"
+        }
       ],
       "editors": [
-        { "name": "金甌", "role": "根據大會錄音整理" }
+        {
+          "name": "金甌",
+          "role": "根據大會錄音整理",
+          "displayName": "金甌姐妹"
+        }
       ],
-      "pages": [3],
+      "pages": [
+        3
+      ],
       "heroImage": {
         "image": "p3_img02",
         "alt": "鄒永恆博士"
       },
-      "metadataBlocks": ["p3_b03", "p3_b07", "p3_b08"],
+      "metadataBlocks": [
+        "p3_b03",
+        "p3_b07",
+        "p3_b08"
+      ],
       "flow": [
-        { "block": "p3_b01", "role": "dropcap" },
-        { "block": "p3_b02", "role": "lead" },
-        { "block": "p3_b04", "role": "lead" },
-        { "block": "p3_b05", "role": "lead" },
-        { "block": "p3_b06", "role": "lead" },
-        { "block": "p3_b09", "role": "heading", "level": 2 },
-        { "block": "p3_b11", "role": "body" },
-        { "block": "p3_b15", "role": "body" },
-        { "block": "p3_b16", "role": "body" },
-        { "block": "p3_b19", "role": "body" },
-        { "block": "p3_b10", "role": "body" },
-        { "block": "p3_b12", "role": "body" },
-        { "block": "p3_b13", "role": "heading", "level": 2 },
-        { "block": "p3_b14", "role": "body" },
-        { "block": "p3_b17", "role": "body" },
-        { "block": "p3_b18", "role": "body" },
-        { "block": "p3_b20", "role": "body" }
+        {
+          "block": "p3_b01",
+          "role": "dropcap"
+        },
+        {
+          "block": "p3_b02",
+          "role": "lead"
+        },
+        {
+          "block": "p3_b04",
+          "role": "lead"
+        },
+        {
+          "block": "p3_b05",
+          "role": "lead"
+        },
+        {
+          "block": "p3_b06",
+          "role": "lead"
+        },
+        {
+          "block": "p3_b09",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p3_b11",
+          "role": "body"
+        },
+        {
+          "block": "p3_b15",
+          "role": "body"
+        },
+        {
+          "block": "p3_b16",
+          "role": "body"
+        },
+        {
+          "block": "p3_b19",
+          "role": "body"
+        },
+        {
+          "block": "p3_b10",
+          "role": "body"
+        },
+        {
+          "block": "p3_b12",
+          "role": "body"
+        },
+        {
+          "block": "p3_b13",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p3_b14",
+          "role": "body"
+        },
+        {
+          "block": "p3_b17",
+          "role": "body"
+        },
+        {
+          "block": "p3_b18",
+          "role": "body"
+        },
+        {
+          "block": "p3_b20",
+          "role": "body"
+        }
       ]
     },
     {
@@ -119,33 +275,90 @@
       "category": "BABC集萃",
       "title": "教會中青少年的精神健康：認識並應對挑戰",
       "authors": [
-        { "name": "錢澄", "title": "博士" }
+        {
+          "name": "錢澄",
+          "title": "博士"
+        }
       ],
       "translators": [
-        { "name": "金甌" }
+        {
+          "name": "金甌"
+        }
       ],
-      "pages": [4],
+      "pages": [
+        4
+      ],
       "heroImage": {
         "image": "p4_img02",
         "alt": "錢澄博士"
       },
-      "metadataBlocks": ["p4_b01", "p4_b02", "p4_b03", "p4_b14"],
+      "metadataBlocks": [
+        "p4_b01",
+        "p4_b02",
+        "p4_b03",
+        "p4_b14"
+      ],
       "flow": [
-        { "block": "p4_b04", "role": "dropcap" },
-        { "block": "p4_b05", "role": "lead" },
-        { "block": "p4_b07", "role": "lead" },
-        { "block": "p4_b08", "role": "lead" },
-        { "block": "p4_b09", "role": "lead" },
-        { "block": "p4_b11", "role": "lead" },
-        { "block": "p4_b12", "role": "lead" },
-        { "block": "p4_b13", "role": "lead" },
-        { "block": "p4_b15", "role": "body" },
-        { "block": "p4_b18", "role": "body" },
-        { "block": "p4_b06", "role": "body" },
-        { "block": "p4_b10", "role": "body" },
-        { "block": "p4_b16", "role": "body" },
-        { "block": "p4_b17", "role": "footnote" },
-        { "block": "p4_b19", "role": "footnote" }
+        {
+          "block": "p4_b04",
+          "role": "dropcap"
+        },
+        {
+          "block": "p4_b05",
+          "role": "lead"
+        },
+        {
+          "block": "p4_b07",
+          "role": "lead"
+        },
+        {
+          "block": "p4_b08",
+          "role": "lead"
+        },
+        {
+          "block": "p4_b09",
+          "role": "lead"
+        },
+        {
+          "block": "p4_b11",
+          "role": "lead"
+        },
+        {
+          "block": "p4_b12",
+          "role": "lead"
+        },
+        {
+          "block": "p4_b13",
+          "role": "lead"
+        },
+        {
+          "block": "p4_b15",
+          "role": "body"
+        },
+        {
+          "block": "p4_b18",
+          "role": "body"
+        },
+        {
+          "block": "p4_b06",
+          "role": "body"
+        },
+        {
+          "block": "p4_b10",
+          "role": "body"
+        },
+        {
+          "block": "p4_b16",
+          "role": "body"
+        },
+        {
+          "block": "p4_b17",
+          "role": "footnote"
+        },
+        {
+          "block": "p4_b19",
+          "role": "footnote"
+        }
       ]
     },
     {
@@ -154,21 +367,49 @@
       "type": "gallery",
       "category": "BABC集萃",
       "title": "2024 BABC 剪影",
-      "pages": [5],
+      "pages": [
+        5
+      ],
       "heroImage": {
         "image": "p5_img01",
         "alt": "2024 BABC 報到會場"
       },
-      "metadataBlocks": ["p5_b01"],
+      "metadataBlocks": [
+        "p5_b01"
+      ],
       "flow": [
-        { "image": "p5_img03", "alt": "專題講座現場" },
-        { "image": "p5_img01", "alt": "與會嘉賓報到" },
-        { "image": "p5_img04", "alt": "基神同工團隊" },
-        { "image": "p5_img05", "alt": "敬拜讚美" },
-        { "image": "p5_img07", "alt": "BABC 灣區華人基督徒教育大會" },
-        { "image": "p5_img08", "alt": "牧長與同工交流" },
-        { "image": "p5_img06", "alt": "會眾同心禱告" },
-        { "image": "p5_img02", "alt": "午餐團契交流" }
+        {
+          "image": "p5_img03",
+          "alt": "專題講座現場"
+        },
+        {
+          "image": "p5_img01",
+          "alt": "與會嘉賓報到"
+        },
+        {
+          "image": "p5_img04",
+          "alt": "基神同工團隊"
+        },
+        {
+          "image": "p5_img05",
+          "alt": "敬拜讚美"
+        },
+        {
+          "image": "p5_img07",
+          "alt": "BABC 灣區華人基督徒教育大會"
+        },
+        {
+          "image": "p5_img08",
+          "alt": "牧長與同工交流"
+        },
+        {
+          "image": "p5_img06",
+          "alt": "會眾同心禱告"
+        },
+        {
+          "image": "p5_img02",
+          "alt": "午餐團契交流"
+        }
       ]
     },
     {
@@ -178,30 +419,81 @@
       "category": "BABC集萃",
       "title": "基督徒如何面對性別混亂的時代",
       "speakers": [
-        { "name": "劉慈謙", "title": "博士" }
+        {
+          "name": "劉慈謙",
+          "title": "博士",
+          "displayName": "劉慈謙博士"
+        }
       ],
       "editors": [
-        { "name": "金甌", "role": "根據大會錄音整理" }
+        {
+          "name": "金甌",
+          "role": "根據大會錄音整理",
+          "displayName": "金甌姐妹"
+        }
       ],
-      "pages": [6],
+      "pages": [
+        6
+      ],
       "heroImage": {
         "image": "p6_img02",
         "alt": "劉慈謙博士"
       },
-      "metadataBlocks": ["p6_b01", "p6_b07", "p6_b08", "p6_b09"],
+      "metadataBlocks": [
+        "p6_b01",
+        "p6_b07",
+        "p6_b08",
+        "p6_b09"
+      ],
       "flow": [
-        { "block": "p6_b02", "role": "dropcap" },
-        { "block": "p6_b03", "role": "lead" },
-        { "block": "p6_b04", "role": "lead" },
-        { "block": "p6_b05", "role": "lead" },
-        { "block": "p6_b06", "role": "lead" },
-        { "block": "p6_b10", "role": "body" },
-        { "block": "p6_b14", "role": "body" },
-        { "block": "p6_b16", "role": "body" },
-        { "block": "p6_b11", "role": "body" },
-        { "block": "p6_b15", "role": "body" },
-        { "block": "p6_b12", "role": "body" },
-        { "block": "p6_b13", "role": "body" }
+        {
+          "block": "p6_b02",
+          "role": "dropcap"
+        },
+        {
+          "block": "p6_b03",
+          "role": "lead"
+        },
+        {
+          "block": "p6_b04",
+          "role": "lead"
+        },
+        {
+          "block": "p6_b05",
+          "role": "lead"
+        },
+        {
+          "block": "p6_b06",
+          "role": "lead"
+        },
+        {
+          "block": "p6_b10",
+          "role": "body"
+        },
+        {
+          "block": "p6_b14",
+          "role": "body"
+        },
+        {
+          "block": "p6_b16",
+          "role": "body"
+        },
+        {
+          "block": "p6_b11",
+          "role": "body"
+        },
+        {
+          "block": "p6_b15",
+          "role": "body"
+        },
+        {
+          "block": "p6_b12",
+          "role": "body"
+        },
+        {
+          "block": "p6_b13",
+          "role": "body"
+        }
       ]
     },
     {
@@ -211,24 +503,61 @@
       "category": "BABC集萃",
       "title": "2024 BABC灣區基督徒教育大會總結回顧",
       "authors": [
-        { "name": "羅一強", "title": "博士/實踐神學助理教授" }
+        {
+          "name": "羅一強",
+          "title": "博士/實踐神學助理教授",
+          "displayName": "羅一強/博士 實踐神學助理教授"
+        }
       ],
-      "pages": [7],
+      "pages": [
+        7
+      ],
       "heroImage": {
         "image": "p7_img03",
         "alt": "羅一強博士"
       },
-      "metadataBlocks": ["p7_b01", "p7_b02", "p7_b03"],
+      "metadataBlocks": [
+        "p7_b01",
+        "p7_b02",
+        "p7_b03"
+      ],
       "flow": [
-        { "block": "p7_b04", "role": "dropcap" },
-        { "block": "p7_b05", "role": "body" },
-        { "block": "p7_b09", "role": "body" },
-        { "block": "p7_b10", "role": "body" },
-        { "block": "p7_b06", "role": "body" },
-        { "block": "p7_b08", "role": "body" },
-        { "block": "p7_b12", "role": "body" },
-        { "block": "p7_b07", "role": "body" },
-        { "block": "p7_b11", "role": "body" }
+        {
+          "block": "p7_b04",
+          "role": "dropcap"
+        },
+        {
+          "block": "p7_b05",
+          "role": "body"
+        },
+        {
+          "block": "p7_b09",
+          "role": "body"
+        },
+        {
+          "block": "p7_b10",
+          "role": "body"
+        },
+        {
+          "block": "p7_b06",
+          "role": "body"
+        },
+        {
+          "block": "p7_b08",
+          "role": "body"
+        },
+        {
+          "block": "p7_b12",
+          "role": "body"
+        },
+        {
+          "block": "p7_b07",
+          "role": "body"
+        },
+        {
+          "block": "p7_b11",
+          "role": "body"
+        }
       ]
     },
     {
@@ -237,21 +566,49 @@
       "type": "announcement",
       "category": "BABC",
       "title": "2025 BABC：整體宣教",
-      "pages": [7],
+      "pages": [
+        7
+      ],
       "heroImage": {
         "image": "p7_img04",
         "alt": "Dr. Craig Ott"
       },
-      "metadataBlocks": ["p7_b13"],
+      "metadataBlocks": [
+        "p7_b13"
+      ],
       "flow": [
-        { "block": "p7_b14", "role": "callout" },
-        { "block": "p7_b15", "role": "body" },
-        { "block": "p7_b18", "role": "body" },
-        { "block": "p7_b20", "role": "body" },
-        { "block": "p7_b16", "role": "body" },
-        { "block": "p7_b19", "role": "body" },
-        { "block": "p7_b17", "role": "body" },
-        { "block": "p7_b21", "role": "body" }
+        {
+          "block": "p7_b14",
+          "role": "callout"
+        },
+        {
+          "block": "p7_b15",
+          "role": "body"
+        },
+        {
+          "block": "p7_b18",
+          "role": "body"
+        },
+        {
+          "block": "p7_b20",
+          "role": "body"
+        },
+        {
+          "block": "p7_b16",
+          "role": "body"
+        },
+        {
+          "block": "p7_b19",
+          "role": "body"
+        },
+        {
+          "block": "p7_b17",
+          "role": "body"
+        },
+        {
+          "block": "p7_b21",
+          "role": "body"
+        }
       ]
     },
     {
@@ -260,54 +617,197 @@
       "type": "article",
       "category": "畢業感言",
       "title": "2024 畢業感言",
-      "pages": [8, 9],
+      "pages": [
+        8,
+        9
+      ],
       "heroImage": {
         "image": "p8_img07",
         "alt": "畢業生與老師們合影"
       },
-      "metadataBlocks": ["p8_b01", "p8_b03"],
+      "metadataBlocks": [
+        "p8_b01",
+        "p8_b03"
+      ],
       "flow": [
-        { "image": "p8_img03", "alt": "侯雷" },
-        { "block": "p8_b04", "role": "heading", "level": 3 },
-        { "block": "p8_b02", "role": "body" },
-        { "image": "p8_img05", "alt": "沈友芳" },
-        { "block": "p8_b08", "role": "heading", "level": 3 },
-        { "block": "p8_b06", "role": "body" },
-        { "image": "p8_img04", "alt": "陳冬勝" },
-        { "block": "p8_b11", "role": "heading", "level": 3 },
-        { "block": "p8_b09", "role": "body" },
-        { "block": "p8_b10", "role": "body" },
-        { "image": "p8_img09", "alt": "李淮中" },
-        { "block": "p8_b15", "role": "heading", "level": 3 },
-        { "block": "p8_b12", "role": "body" },
-        { "block": "p8_b16", "role": "heading", "level": 3 },
-        { "block": "p8_b17", "role": "body" },
-        { "image": "p8_img08", "alt": "閆驪" },
-        { "block": "p8_b05", "role": "heading", "level": 3 },
-        { "block": "p8_b07", "role": "body" },
-        { "image": "p8_img06", "alt": "張宏宇" },
-        { "block": "p8_b13", "role": "heading", "level": 3 },
-        { "block": "p8_b14", "role": "body" },
-        { "image": "p9_img02", "alt": "梁偉新" },
-        { "block": "p9_b04", "role": "heading", "level": 3 },
-        { "block": "p9_b01", "role": "body" },
-        { "image": "p9_img03", "alt": "溫保勝" },
-        { "block": "p9_b06", "role": "heading", "level": 3 },
-        { "block": "p9_b05", "role": "body" },
-        { "image": "p9_img04", "alt": "王星光" },
-        { "block": "p9_b10", "role": "heading", "level": 3 },
-        { "block": "p9_b09", "role": "body" },
-        { "image": "p9_img05", "alt": "吳欽遠" },
-        { "block": "p9_b14", "role": "heading", "level": 3 },
-        { "block": "p9_b11", "role": "body" },
-        { "image": "p9_img06", "alt": "謝園妹" },
-        { "block": "p9_b15", "role": "body" },
-        { "block": "p9_b02", "role": "heading", "level": 3 },
-        { "block": "p9_b03", "role": "body" },
-        { "block": "p9_b07", "role": "heading", "level": 3 },
-        { "block": "p9_b08", "role": "body" },
-        { "block": "p9_b12", "role": "heading", "level": 3 },
-        { "block": "p9_b13", "role": "body" }
+        {
+          "image": "p8_img03",
+          "alt": "侯雷"
+        },
+        {
+          "block": "p8_b04",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p8_b02",
+          "role": "body"
+        },
+        {
+          "image": "p8_img05",
+          "alt": "沈友芳"
+        },
+        {
+          "block": "p8_b08",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p8_b06",
+          "role": "body"
+        },
+        {
+          "image": "p8_img04",
+          "alt": "陳冬勝"
+        },
+        {
+          "block": "p8_b11",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p8_b09",
+          "role": "body"
+        },
+        {
+          "block": "p8_b10",
+          "role": "body"
+        },
+        {
+          "image": "p8_img09",
+          "alt": "李淮中"
+        },
+        {
+          "block": "p8_b15",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p8_b12",
+          "role": "body"
+        },
+        {
+          "block": "p8_b16",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p8_b17",
+          "role": "body"
+        },
+        {
+          "image": "p8_img08",
+          "alt": "閆驪"
+        },
+        {
+          "block": "p8_b05",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p8_b07",
+          "role": "body"
+        },
+        {
+          "image": "p8_img06",
+          "alt": "張宏宇"
+        },
+        {
+          "block": "p8_b13",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p8_b14",
+          "role": "body"
+        },
+        {
+          "image": "p9_img02",
+          "alt": "梁偉新"
+        },
+        {
+          "block": "p9_b04",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p9_b01",
+          "role": "body"
+        },
+        {
+          "image": "p9_img03",
+          "alt": "溫保勝"
+        },
+        {
+          "block": "p9_b06",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p9_b05",
+          "role": "body"
+        },
+        {
+          "image": "p9_img04",
+          "alt": "王星光"
+        },
+        {
+          "block": "p9_b10",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p9_b09",
+          "role": "body"
+        },
+        {
+          "image": "p9_img05",
+          "alt": "吳欽遠"
+        },
+        {
+          "block": "p9_b14",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p9_b11",
+          "role": "body"
+        },
+        {
+          "image": "p9_img06",
+          "alt": "謝園妹"
+        },
+        {
+          "block": "p9_b15",
+          "role": "body"
+        },
+        {
+          "block": "p9_b02",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p9_b03",
+          "role": "body"
+        },
+        {
+          "block": "p9_b07",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p9_b08",
+          "role": "body"
+        },
+        {
+          "block": "p9_b12",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p9_b13",
+          "role": "body"
+        }
       ]
     },
     {
@@ -317,33 +817,98 @@
       "category": "新老師介紹",
       "title": "寄居的我 同住的神",
       "authors": [
-        { "name": "歐雨虹", "title": "博士/新約助理教授" }
+        {
+          "name": "歐雨虹",
+          "title": "博士/新約助理教授",
+          "displayName": "歐雨虹/博士 新約助理教授"
+        }
       ],
-      "pages": [10],
+      "pages": [
+        10
+      ],
       "heroImage": {
         "image": "p10_img01",
         "alt": "歐雨虹博士一家"
       },
-      "metadataBlocks": ["p10_b01", "p10_b10", "p10_b11", "p10_b12"],
+      "metadataBlocks": [
+        "p10_b01",
+        "p10_b10",
+        "p10_b11",
+        "p10_b12"
+      ],
       "flow": [
-        { "block": "p10_b02", "role": "dropcap" },
-        { "block": "p10_b03", "role": "lead" },
-        { "block": "p10_b04", "role": "lead" },
-        { "block": "p10_b05", "role": "lead" },
-        { "block": "p10_b06", "role": "lead" },
-        { "block": "p10_b07", "role": "lead" },
-        { "block": "p10_b08", "role": "lead" },
-        { "block": "p10_b09", "role": "lead" },
-        { "block": "p10_b13", "role": "body" },
-        { "block": "p10_b18", "role": "body" },
-        { "block": "p10_b14", "role": "body" },
-        { "block": "p10_b17", "role": "body" },
-        { "block": "p10_b19", "role": "body" },
-        { "block": "p10_b22", "role": "body" },
-        { "block": "p10_b15", "role": "body" },
-        { "block": "p10_b16", "role": "body" },
-        { "block": "p10_b20", "role": "body" },
-        { "block": "p10_b21", "role": "body" }
+        {
+          "block": "p10_b02",
+          "role": "dropcap"
+        },
+        {
+          "block": "p10_b03",
+          "role": "lead"
+        },
+        {
+          "block": "p10_b04",
+          "role": "lead"
+        },
+        {
+          "block": "p10_b05",
+          "role": "lead"
+        },
+        {
+          "block": "p10_b06",
+          "role": "lead"
+        },
+        {
+          "block": "p10_b07",
+          "role": "lead"
+        },
+        {
+          "block": "p10_b08",
+          "role": "lead"
+        },
+        {
+          "block": "p10_b09",
+          "role": "lead"
+        },
+        {
+          "block": "p10_b13",
+          "role": "body"
+        },
+        {
+          "block": "p10_b18",
+          "role": "body"
+        },
+        {
+          "block": "p10_b14",
+          "role": "body"
+        },
+        {
+          "block": "p10_b17",
+          "role": "body"
+        },
+        {
+          "block": "p10_b19",
+          "role": "body"
+        },
+        {
+          "block": "p10_b22",
+          "role": "body"
+        },
+        {
+          "block": "p10_b15",
+          "role": "body"
+        },
+        {
+          "block": "p10_b16",
+          "role": "body"
+        },
+        {
+          "block": "p10_b20",
+          "role": "body"
+        },
+        {
+          "block": "p10_b21",
+          "role": "body"
+        }
       ]
     },
     {
@@ -354,75 +919,246 @@
       "title": "神學精要碩士",
       "subtitle": "Master of Theological Essentials (MTE)",
       "authors": [
-        { "name": "池峈鋒", "title": "博士/教務處主任/系統神學副教授" }
+        {
+          "name": "池峈鋒",
+          "title": "博士/教務處主任/系統神學副教授",
+          "displayName": "池峈鋒博士 教務處主任 系統神學副教授"
+        }
       ],
-      "pages": [11],
+      "pages": [
+        11
+      ],
       "heroImage": {
         "image": "p11_img02",
         "alt": "池峈鋒博士"
       },
-      "metadataBlocks": ["p11_b01", "p11_b02", "p11_b03", "p11_b04", "p11_b05"],
+      "metadataBlocks": [
+        "p11_b01",
+        "p11_b02",
+        "p11_b03",
+        "p11_b04",
+        "p11_b05"
+      ],
       "flow": [
-        { "block": "p11_b06", "role": "body" },
-        { "block": "p11_b10", "role": "body" },
-        { "block": "p11_b15", "role": "body" },
-        { "block": "p11_b18", "role": "body" },
-        { "block": "p11_b20", "role": "body" },
-        { "block": "p11_b24", "role": "body" },
-        { "block": "p11_b25", "role": "body" },
-        { "block": "p11_b27", "role": "body" },
         {
-          "page_crop": { "page": 11, "rect": [225, 200, 560, 440], "dpi": 200 },
+          "block": "p11_b06",
+          "role": "body"
+        },
+        {
+          "block": "p11_b10",
+          "role": "body"
+        },
+        {
+          "block": "p11_b15",
+          "role": "body"
+        },
+        {
+          "block": "p11_b18",
+          "role": "body"
+        },
+        {
+          "block": "p11_b20",
+          "role": "body"
+        },
+        {
+          "block": "p11_b24",
+          "role": "body"
+        },
+        {
+          "block": "p11_b25",
+          "role": "body"
+        },
+        {
+          "block": "p11_b27",
+          "role": "body"
+        },
+        {
+          "page_crop": {
+            "page": 11,
+            "rect": [
+              225,
+              200,
+              560,
+              440
+            ],
+            "dpi": 200
+          },
           "filename": "10-mte-curriculum.jpg",
           "alt": "MTE學科概覽"
         },
         {
-          "page_crop": { "page": 11, "rect": [225, 448, 595, 628], "dpi": 200 },
+          "page_crop": {
+            "page": 11,
+            "rect": [
+              225,
+              448,
+              595,
+              628
+            ],
+            "dpi": 200
+          },
           "filename": "10-mte-schedule.jpg",
           "alt": "建議修課時間表（網路科）"
         },
-        { "block": "p11_b22", "role": "footnote" }
+        {
+          "block": "p11_b22",
+          "role": "footnote"
+        }
       ]
     }
   ],
   "excluded_blocks": [
-    { "block": "p1_b01", "reason": "masthead" },
-    { "block": "p1_b02", "reason": "masthead_date" },
-    { "block": "p1_b03", "reason": "masthead" },
-    { "block": "p1_b04", "reason": "masthead" },
-    { "block": "p1_b14", "reason": "board_list" },
-    { "block": "p1_b15", "reason": "motto" },
-    { "block": "p1_b16", "reason": "ats_badge" },
-    { "block": "p1_b17", "reason": "board_list" },
-    { "block": "p1_b18", "reason": "board_list" },
-    { "block": "p1_b19", "reason": "ats_badge" },
-    { "block": "p2_b12", "reason": "mission_statement_footer" },
-    { "block": "p2_b13", "reason": "mission_statement_footer" },
-    { "block": "p2_b14", "reason": "page_number" },
-    { "block": "p2_b15", "reason": "page_number" },
-    { "block": "p3_b21", "reason": "page_number" },
-    { "block": "p4_b20", "reason": "page_number" },
-    { "block": "p5_b02", "reason": "page_number" },
-    { "block": "p6_b17", "reason": "page_number" },
-    { "block": "p7_b22", "reason": "page_number" },
-    { "block": "p8_b18", "reason": "page_number" },
-    { "block": "p9_b16", "reason": "page_number" },
-    { "block": "p10_b23", "reason": "page_number" },
-    { "block": "p11_b07", "reason": "rendered_as_table_image" },
-    { "block": "p11_b08", "reason": "rendered_as_table_image" },
-    { "block": "p11_b09", "reason": "rendered_as_table_image" },
-    { "block": "p11_b11", "reason": "rendered_as_table_image" },
-    { "block": "p11_b12", "reason": "rendered_as_table_image" },
-    { "block": "p11_b13", "reason": "rendered_as_table_image" },
-    { "block": "p11_b14", "reason": "rendered_as_table_image" },
-    { "block": "p11_b16", "reason": "rendered_as_table_image" },
-    { "block": "p11_b17", "reason": "rendered_as_table_image" },
-    { "block": "p11_b19", "reason": "rendered_as_table_image" },
-    { "block": "p11_b21", "reason": "rendered_as_table_image" },
-    { "block": "p11_b28", "reason": "page_number" },
-    { "block": "p12_b01", "reason": "back_cover_mailer" },
-    { "block": "p12_b02", "reason": "back_cover_mailer" },
-    { "block": "p12_b03", "reason": "back_cover_mailer" },
-    { "block": "p12_b04", "reason": "back_cover_mailer" }
+    {
+      "block": "p1_b01",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b02",
+      "reason": "masthead_date"
+    },
+    {
+      "block": "p1_b03",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b04",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b14",
+      "reason": "board_list"
+    },
+    {
+      "block": "p1_b15",
+      "reason": "motto"
+    },
+    {
+      "block": "p1_b16",
+      "reason": "ats_badge"
+    },
+    {
+      "block": "p1_b17",
+      "reason": "board_list"
+    },
+    {
+      "block": "p1_b18",
+      "reason": "board_list"
+    },
+    {
+      "block": "p1_b19",
+      "reason": "ats_badge"
+    },
+    {
+      "block": "p2_b12",
+      "reason": "mission_statement_footer"
+    },
+    {
+      "block": "p2_b13",
+      "reason": "mission_statement_footer"
+    },
+    {
+      "block": "p2_b14",
+      "reason": "page_number"
+    },
+    {
+      "block": "p2_b15",
+      "reason": "page_number"
+    },
+    {
+      "block": "p3_b21",
+      "reason": "page_number"
+    },
+    {
+      "block": "p4_b20",
+      "reason": "page_number"
+    },
+    {
+      "block": "p5_b02",
+      "reason": "page_number"
+    },
+    {
+      "block": "p6_b17",
+      "reason": "page_number"
+    },
+    {
+      "block": "p7_b22",
+      "reason": "page_number"
+    },
+    {
+      "block": "p8_b18",
+      "reason": "page_number"
+    },
+    {
+      "block": "p9_b16",
+      "reason": "page_number"
+    },
+    {
+      "block": "p10_b23",
+      "reason": "page_number"
+    },
+    {
+      "block": "p11_b07",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p11_b08",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p11_b09",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p11_b11",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p11_b12",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p11_b13",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p11_b14",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p11_b16",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p11_b17",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p11_b19",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p11_b21",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p11_b28",
+      "reason": "page_number"
+    },
+    {
+      "block": "p12_b01",
+      "reason": "back_cover_mailer"
+    },
+    {
+      "block": "p12_b02",
+      "reason": "back_cover_mailer"
+    },
+    {
+      "block": "p12_b03",
+      "reason": "back_cover_mailer"
+    },
+    {
+      "block": "p12_b04",
+      "reason": "back_cover_mailer"
+    }
   ]
 }

@@ -1,0 +1,47 @@
+---
+---
+
+<button
+  type="button"
+  id="newsletter-subscribe-fab"
+  class="fixed bottom-24 right-4 z-50 rounded-md bg-maxpurple px-4 py-2 text-sm font-semibold text-white shadow-lg transition hover:bg-darkviolet focus:outline-none focus:ring-2 focus:ring-darkviolet focus:ring-offset-2 md:bottom-4"
+>
+  訂閱基神電子院訊
+</button>
+
+<script is:inline>
+  (() => {
+    const btn = document.getElementById("newsletter-subscribe-fab");
+    const target = document.getElementById("newsletter-subscribe");
+    if (!btn) return;
+    btn.addEventListener("click", () => {
+      if (target) {
+        const reduced = window.matchMedia(
+          "(prefers-reduced-motion: reduce)"
+        ).matches;
+        target.scrollIntoView({
+          behavior: reduced ? "auto" : "smooth",
+          block: "start",
+        });
+      }
+    });
+    if (target && "IntersectionObserver" in window) {
+      const observer = new IntersectionObserver(
+        (entries) => {
+          const isVisible = entries.some((entry) => entry.isIntersecting);
+          btn.classList.toggle("opacity-0", isVisible);
+          btn.classList.toggle("pointer-events-none", isVisible);
+          if (isVisible) {
+            btn.setAttribute("tabindex", "-1");
+            btn.setAttribute("aria-hidden", "true");
+          } else {
+            btn.removeAttribute("tabindex");
+            btn.removeAttribute("aria-hidden");
+          }
+        },
+        { threshold: 0.1 }
+      );
+      observer.observe(target);
+    }
+  })();
+</script>

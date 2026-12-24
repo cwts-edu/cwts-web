@@ -3,7 +3,7 @@ title: 2021秋季課程安排
 issue: 2021C
 order: 6
 category: 課程預告
-type: article
+type: courses
 pages:
 - 11
 ---

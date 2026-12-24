@@ -7,9 +7,11 @@ type: article
 authors:
 - name: Lawrence Ko
   title: 牧師
+  displayName: Lawrence Ko牧師
 translators:
 - name: 曹馨竹
   role: 翻譯
+  displayName: 曹馨竹姐妹
 pages:
 - 6
 heroImage: /images/newsletters/2025A/05-hero.jpg

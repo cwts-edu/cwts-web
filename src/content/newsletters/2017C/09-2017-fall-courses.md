@@ -3,7 +3,7 @@ title: 課程招生
 issue: 2017C
 order: 9
 category: 課程招生
-type: article
+type: courses
 pages:
 - 7
 ---

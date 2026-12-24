@@ -7,6 +7,7 @@ type: article
 speakers:
 - name: 呂紹昌
   title: 牧師/博士/基督工人神學院榮譽院長
+  displayName: 呂紹昌牧師/博士
 authorBio: 講員係亞特蘭大華人基督教會主任牧師，基督工人神學院榮譽院長。
 pages:
 - 3

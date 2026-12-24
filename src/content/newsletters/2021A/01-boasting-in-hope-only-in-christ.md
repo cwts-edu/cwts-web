@@ -7,6 +7,7 @@ type: article
 authors:
 - name: 呂紹昌
   title: 院長/牧師/博士
+  displayName: 呂紹昌院長
 pages:
 - 1
 - 2

@@ -7,6 +7,7 @@ type: article
 authors:
 - name: 林祥源
   title: 牧師
+  displayName: 林祥源牧師
 pages:
 - 3
 - 4

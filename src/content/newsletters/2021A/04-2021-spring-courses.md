@@ -3,7 +3,7 @@ title: 2021年春季學期課程安排
 issue: 2021A
 order: 4
 category: 課程安排
-type: article
+type: courses
 pages:
 - 7
 ---

@@ -7,6 +7,7 @@ type: article
 authors:
 - name: 呂紹昌
   title: 院長
+  displayName: 呂紹昌院長
 authorBio: 根據呂紹昌院長在2020年5月基神畢業典禮上的勸勉信息整理而成
 pages:
 - 1

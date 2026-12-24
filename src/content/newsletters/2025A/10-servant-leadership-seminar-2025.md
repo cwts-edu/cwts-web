@@ -7,6 +7,7 @@ type: article
 authors:
 - name: 蔡明謀
   title: 院長
+  displayName: 蔡明謀院長
 translators:
 - name: 金甌
   role: 翻譯

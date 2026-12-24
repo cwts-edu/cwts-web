@@ -7,6 +7,7 @@ type: article
 authors:
 - name: 蔡明謀
   title: 博士
+  displayName: 蔡明謀博士
 pages:
 - 3
 - 4

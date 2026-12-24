@@ -7,6 +7,7 @@ type: article
 authors:
 - name: 尤天祥
   title: 聖經研究碩士學位
+  displayName: 聖經研究碩士學位尤天祥
 pages:
 - 3
 ---

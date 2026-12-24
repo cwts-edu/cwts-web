@@ -7,6 +7,7 @@ type: article
 authors:
 - name: 吳羅瑜
   title: 博士
+  displayName: 吳羅瑜博士
 pages:
 - 4
 - 5

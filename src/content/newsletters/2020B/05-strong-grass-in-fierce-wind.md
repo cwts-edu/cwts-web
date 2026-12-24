@@ -7,6 +7,7 @@ type: article
 authors:
 - name: 李亞丁
   title: 牧師
+  displayName: 李亞丁牧師
 pages:
 - 5
 - 6

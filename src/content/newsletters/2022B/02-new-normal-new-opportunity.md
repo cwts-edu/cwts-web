@@ -7,6 +7,7 @@ type: article
 authors:
 - name: 呂紹昌
   title: 榮譽院長/牧師
+  displayName: 呂紹昌榮譽院長/牧師
 pages:
 - 3
 - 4

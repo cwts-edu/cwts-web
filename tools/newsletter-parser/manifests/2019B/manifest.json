@@ -13,20 +13,46 @@
     "annualBudget": "$1,595,325",
     "period": "2019年1至3月財務報告",
     "items": [
-      { "label": "收入", "amount": "$265,367" },
-      { "label": "支出", "amount": "$356,949" },
-      { "label": "結餘", "amount": "-$91,582" }
+      {
+        "label": "收入",
+        "amount": "$265,367"
+      },
+      {
+        "label": "支出",
+        "amount": "$356,949"
+      },
+      {
+        "label": "結餘",
+        "amount": "-$91,582"
+      }
     ],
-    "sourceBlocks": ["p7_b10"]
+    "sourceBlocks": [
+      "p7_b10"
+    ]
   },
   "boardOfDirectors": {
     "year": 2019,
     "officers": [
-      { "role": "主席", "name": "孫雅各牧師" },
-      { "role": "榮譽主席", "name": "陳道明牧師" },
-      { "role": "副主席", "name": "鄭欽炎牧師" },
-      { "role": "文書", "name": "宋仲虎先生" },
-      { "role": "財政", "name": "方潤生先生" }
+      {
+        "role": "主席",
+        "name": "孫雅各牧師"
+      },
+      {
+        "role": "榮譽主席",
+        "name": "陳道明牧師"
+      },
+      {
+        "role": "副主席",
+        "name": "鄭欽炎牧師"
+      },
+      {
+        "role": "文書",
+        "name": "宋仲虎先生"
+      },
+      {
+        "role": "財政",
+        "name": "方潤生先生"
+      }
     ],
     "members": [
       "黃呈松 博士",
@@ -43,45 +69,155 @@
       "category": "講台信息",
       "title": "將屬靈資產傳給下一代",
       "authors": [
-        { "name": "文恩賦", "title": "牧師" }
+        {
+          "name": "文恩賦",
+          "title": "牧師",
+          "displayName": "文恩賦牧師"
+        }
       ],
       "speakers": [],
       "translators": [],
       "editors": [],
-      "pages": [1, 2],
-      "heroImage": { "image": "p1_img02", "alt": "將屬靈資產傳給下一代" },
-      "metadataBlocks": ["p1_b05", "p1_b06", "p2_b01"],
+      "pages": [
+        1,
+        2
+      ],
+      "heroImage": {
+        "image": "p1_img02",
+        "alt": "將屬靈資產傳給下一代"
+      },
+      "metadataBlocks": [
+        "p1_b05",
+        "p1_b06",
+        "p2_b01"
+      ],
       "flow": [
-        { "block": "p1_b08", "role": "dropcap" },
-        { "block": "p1_b09", "role": "lead" },
-        { "block": "p1_b10", "role": "lead" },
-        { "block": "p1_b11", "role": "lead" },
-        { "block": "p1_b12", "role": "lead" },
-        { "block": "p1_b15", "role": "heading", "level": 2 },
-        { "block": "p1_b16", "role": "body" },
-        { "block": "p1_b28", "role": "body" },
-        { "block": "p1_b41", "role": "body" },
-        { "image": "p1_img03", "caption_block": "p1_b23", "alt": "文恩賦牧師傳講信息" },
-        { "block": "p1_b25", "role": "body" },
-        { "block": "p1_b29", "role": "body" },
-        { "block": "p1_b33", "role": "body" },
-        { "block": "p1_b48", "role": "body" },
-        { "block": "p2_b06", "role": "body" },
-        { "block": "p2_b08", "role": "heading", "level": 2 },
-        { "block": "p2_b09", "role": "body" },
-        { "block": "p2_b11", "role": "body" },
-        { "block": "p2_b13", "role": "body" },
-        { "block": "p2_b16", "role": "body" },
-        { "block": "p2_b12", "role": "body" },
-        { "block": "p2_b02", "role": "body" },
-        { "block": "p2_b03", "role": "body" },
-        { "block": "p2_b05", "role": "body" },
-        { "block": "p2_b07", "role": "body" },
-        { "block": "p2_b15", "role": "bio" },
-        { "image": "p2_img04", "caption_block": "p2_b04", "alt": "BABC工作坊之與時俱進的教與學" },
-        { "image": "p2_img02", "caption_block": "p2_b10", "alt": "BABC工作坊之你要留給子孫的是什麼" },
-        { "image": "p2_img05", "caption_block": "p2_b14", "alt": "BABC工作坊之學校教育的信仰傳承" },
-        { "image": "p2_img03", "alt": "文恩賦牧師（Rev. Hans M. Wilhelm）" }
+        {
+          "block": "p1_b08",
+          "role": "dropcap"
+        },
+        {
+          "block": "p1_b09",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b10",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b11",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b12",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b15",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p1_b16",
+          "role": "body"
+        },
+        {
+          "block": "p1_b28",
+          "role": "body"
+        },
+        {
+          "block": "p1_b41",
+          "role": "body"
+        },
+        {
+          "image": "p1_img03",
+          "caption_block": "p1_b23",
+          "alt": "文恩賦牧師傳講信息"
+        },
+        {
+          "block": "p1_b25",
+          "role": "body"
+        },
+        {
+          "block": "p1_b29",
+          "role": "body"
+        },
+        {
+          "block": "p1_b33",
+          "role": "body"
+        },
+        {
+          "block": "p1_b48",
+          "role": "body"
+        },
+        {
+          "block": "p2_b06",
+          "role": "body"
+        },
+        {
+          "block": "p2_b08",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p2_b09",
+          "role": "body"
+        },
+        {
+          "block": "p2_b11",
+          "role": "body"
+        },
+        {
+          "block": "p2_b13",
+          "role": "body"
+        },
+        {
+          "block": "p2_b16",
+          "role": "body"
+        },
+        {
+          "block": "p2_b12",
+          "role": "body"
+        },
+        {
+          "block": "p2_b02",
+          "role": "body"
+        },
+        {
+          "block": "p2_b03",
+          "role": "body"
+        },
+        {
+          "block": "p2_b05",
+          "role": "body"
+        },
+        {
+          "block": "p2_b07",
+          "role": "body"
+        },
+        {
+          "block": "p2_b15",
+          "role": "bio"
+        },
+        {
+          "image": "p2_img04",
+          "caption_block": "p2_b04",
+          "alt": "BABC工作坊之與時俱進的教與學"
+        },
+        {
+          "image": "p2_img02",
+          "caption_block": "p2_b10",
+          "alt": "BABC工作坊之你要留給子孫的是什麼"
+        },
+        {
+          "image": "p2_img05",
+          "caption_block": "p2_b14",
+          "alt": "BABC工作坊之學校教育的信仰傳承"
+        },
+        {
+          "image": "p2_img03",
+          "alt": "文恩賦牧師（Rev. Hans M. Wilhelm）"
+        }
       ]
     },
     {
@@ -91,40 +227,133 @@
       "category": "講台信息",
       "title": "如何找到好牧者",
       "authors": [
-        { "name": "朱樂華", "title": "牧師" }
+        {
+          "name": "朱樂華",
+          "title": "牧師",
+          "displayName": "朱樂華牧師"
+        }
       ],
       "speakers": [],
       "translators": [],
       "editors": [],
-      "pages": [3],
-      "heroImage": { "image": "p3_img02", "alt": "如何找到好牧者" },
-      "metadataBlocks": ["p3_b05", "p3_b06"],
+      "pages": [
+        3
+      ],
+      "heroImage": {
+        "image": "p3_img02",
+        "alt": "如何找到好牧者"
+      },
+      "metadataBlocks": [
+        "p3_b05",
+        "p3_b06"
+      ],
       "flow": [
-        { "block": "p3_b01", "role": "dropcap", "lines": [1] },
-        { "block": "p3_b02", "role": "lead" },
-        { "block": "p3_b03", "role": "lead" },
-        { "block": "p3_b04", "role": "lead" },
-        { "image": "p3_img03", "alt": "朱樂華牧師" },
-        { "block": "p3_b07", "role": "heading", "level": 2 },
-        { "block": "p3_b09", "role": "body" },
-        { "block": "p3_b14", "role": "body" },
-        { "block": "p3_b18", "role": "heading", "level": 2 },
-        { "block": "p3_b19", "role": "body" },
-        { "block": "p3_b24", "role": "body" },
-        { "block": "p3_b08", "role": "heading", "level": 2 },
-        { "block": "p3_b10", "role": "body" },
-        { "block": "p3_b13", "role": "body" },
-        { "block": "p3_b16", "role": "body" },
-        { "block": "p3_b21", "role": "body" },
-        { "block": "p3_b25", "role": "body" },
-        { "block": "p3_b11", "role": "body" },
-        { "block": "p3_b12", "role": "body" },
-        { "block": "p3_b15", "role": "body" },
-        { "block": "p3_b17", "role": "body" },
-        { "block": "p3_b20", "role": "body" },
-        { "block": "p3_b22", "role": "body" },
-        { "block": "p3_b23", "role": "body" },
-        { "block": "p3_b26", "role": "bio" }
+        {
+          "block": "p3_b01",
+          "role": "dropcap",
+          "lines": [
+            1
+          ]
+        },
+        {
+          "block": "p3_b02",
+          "role": "lead"
+        },
+        {
+          "block": "p3_b03",
+          "role": "lead"
+        },
+        {
+          "block": "p3_b04",
+          "role": "lead"
+        },
+        {
+          "image": "p3_img03",
+          "alt": "朱樂華牧師"
+        },
+        {
+          "block": "p3_b07",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p3_b09",
+          "role": "body"
+        },
+        {
+          "block": "p3_b14",
+          "role": "body"
+        },
+        {
+          "block": "p3_b18",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p3_b19",
+          "role": "body"
+        },
+        {
+          "block": "p3_b24",
+          "role": "body"
+        },
+        {
+          "block": "p3_b08",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p3_b10",
+          "role": "body"
+        },
+        {
+          "block": "p3_b13",
+          "role": "body"
+        },
+        {
+          "block": "p3_b16",
+          "role": "body"
+        },
+        {
+          "block": "p3_b21",
+          "role": "body"
+        },
+        {
+          "block": "p3_b25",
+          "role": "body"
+        },
+        {
+          "block": "p3_b11",
+          "role": "body"
+        },
+        {
+          "block": "p3_b12",
+          "role": "body"
+        },
+        {
+          "block": "p3_b15",
+          "role": "body"
+        },
+        {
+          "block": "p3_b17",
+          "role": "body"
+        },
+        {
+          "block": "p3_b20",
+          "role": "body"
+        },
+        {
+          "block": "p3_b22",
+          "role": "body"
+        },
+        {
+          "block": "p3_b23",
+          "role": "body"
+        },
+        {
+          "block": "p3_b26",
+          "role": "bio"
+        }
       ]
     },
     {
@@ -134,36 +363,112 @@
       "category": "事奉心得",
       "title": "信心上跨出一小步",
       "authors": [
-        { "name": "區均來", "title": "牧師" },
-        { "name": "周志芬" }
+        {
+          "name": "區均來",
+          "title": "牧師"
+        },
+        {
+          "name": "周志芬"
+        }
       ],
       "speakers": [],
       "translators": [],
       "editors": [],
-      "pages": [4],
-      "heroImage": { "image": "p4_img02", "alt": "區均來牧師與周志芬師母" },
-      "metadataBlocks": ["p4_b01", "p4_b02", "p4_b09"],
+      "pages": [
+        4
+      ],
+      "heroImage": {
+        "image": "p4_img02",
+        "alt": "區均來牧師與周志芬師母"
+      },
+      "metadataBlocks": [
+        "p4_b01",
+        "p4_b02",
+        "p4_b09"
+      ],
       "flow": [
-        { "block": "p4_b03", "role": "dropcap" },
-        { "block": "p4_b04", "role": "lead" },
-        { "block": "p4_b05", "role": "lead" },
-        { "block": "p4_b06", "role": "lead" },
-        { "block": "p4_b07", "role": "lead" },
-        { "block": "p4_b08", "role": "lead" },
-        { "block": "p4_b10", "role": "heading", "level": 2 },
-        { "block": "p4_b12", "role": "body" },
-        { "block": "p4_b16", "role": "body" },
-        { "block": "p4_b17", "role": "body" },
-        { "block": "p4_b18", "role": "body" },
-        { "block": "p4_b19", "role": "body" },
-        { "block": "p4_b21", "role": "body" },
-        { "block": "p4_b11", "role": "body" },
-        { "block": "p4_b13", "role": "heading", "level": 2 },
-        { "block": "p4_b15", "role": "body" },
-        { "block": "p4_b20", "role": "body" },
-        { "block": "p4_b22", "role": "body" },
-        { "block": "p4_b14", "role": "body" },
-        { "block": "p4_b23", "role": "bio" }
+        {
+          "block": "p4_b03",
+          "role": "dropcap"
+        },
+        {
+          "block": "p4_b04",
+          "role": "lead"
+        },
+        {
+          "block": "p4_b05",
+          "role": "lead"
+        },
+        {
+          "block": "p4_b06",
+          "role": "lead"
+        },
+        {
+          "block": "p4_b07",
+          "role": "lead"
+        },
+        {
+          "block": "p4_b08",
+          "role": "lead"
+        },
+        {
+          "block": "p4_b10",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p4_b12",
+          "role": "body"
+        },
+        {
+          "block": "p4_b16",
+          "role": "body"
+        },
+        {
+          "block": "p4_b17",
+          "role": "body"
+        },
+        {
+          "block": "p4_b18",
+          "role": "body"
+        },
+        {
+          "block": "p4_b19",
+          "role": "body"
+        },
+        {
+          "block": "p4_b21",
+          "role": "body"
+        },
+        {
+          "block": "p4_b11",
+          "role": "body"
+        },
+        {
+          "block": "p4_b13",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p4_b15",
+          "role": "body"
+        },
+        {
+          "block": "p4_b20",
+          "role": "body"
+        },
+        {
+          "block": "p4_b22",
+          "role": "body"
+        },
+        {
+          "block": "p4_b14",
+          "role": "body"
+        },
+        {
+          "block": "p4_b23",
+          "role": "bio"
+        }
       ]
     },
     {
@@ -173,28 +478,81 @@
       "category": "新生見證",
       "title": "祂必在我前面行",
       "authors": [
-        { "name": "李敏燁" }
+        {
+          "name": "李敏燁"
+        }
       ],
       "speakers": [],
       "translators": [],
       "editors": [],
-      "pages": [5],
-      "heroImage": { "image": "p5_img02", "alt": "李敏燁" },
-      "metadataBlocks": ["p5_b01", "p5_b02", "p5_b03"],
+      "pages": [
+        5
+      ],
+      "heroImage": {
+        "image": "p5_img02",
+        "alt": "李敏燁"
+      },
+      "metadataBlocks": [
+        "p5_b01",
+        "p5_b02",
+        "p5_b03"
+      ],
       "flow": [
-        { "block": "p5_b04", "role": "body" },
-        { "block": "p5_b07", "role": "heading", "level": 2 },
-        { "block": "p5_b08", "role": "body" },
-        { "block": "p5_b10", "role": "body" },
-        { "block": "p5_b05", "role": "body" },
-        { "block": "p5_b06", "role": "body" },
-        { "image": "p5_img03", "alt": "李敏燁帶領敬拜" },
-        { "block": "p5_b13", "role": "heading", "level": 2 },
-        { "block": "p5_b14", "role": "body" },
-        { "block": "p5_b09", "role": "body" },
-        { "block": "p5_b11", "role": "heading", "level": 2 },
-        { "block": "p5_b12", "role": "body" },
-        { "block": "p5_b15", "role": "bio" }
+        {
+          "block": "p5_b04",
+          "role": "body"
+        },
+        {
+          "block": "p5_b07",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p5_b08",
+          "role": "body"
+        },
+        {
+          "block": "p5_b10",
+          "role": "body"
+        },
+        {
+          "block": "p5_b05",
+          "role": "body"
+        },
+        {
+          "block": "p5_b06",
+          "role": "body"
+        },
+        {
+          "image": "p5_img03",
+          "alt": "李敏燁帶領敬拜"
+        },
+        {
+          "block": "p5_b13",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p5_b14",
+          "role": "body"
+        },
+        {
+          "block": "p5_b09",
+          "role": "body"
+        },
+        {
+          "block": "p5_b11",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p5_b12",
+          "role": "body"
+        },
+        {
+          "block": "p5_b15",
+          "role": "bio"
+        }
       ]
     },
     {
@@ -207,34 +565,86 @@
       "speakers": [],
       "translators": [],
       "editors": [],
-      "pages": [6, 7],
-      "heroImage": { "image": "p6_img02", "alt": "第六屆灣區華人基督徒教育大會回顧" },
-      "metadataBlocks": ["p6_b01", "p6_b02", "p6_b03"],
+      "pages": [
+        6,
+        7
+      ],
+      "heroImage": {
+        "image": "p6_img02",
+        "alt": "第六屆灣區華人基督徒教育大會回顧"
+      },
+      "metadataBlocks": [
+        "p6_b01",
+        "p6_b02",
+        "p6_b03"
+      ],
       "flow": [
-        { "image": "p6_img02", "caption_block": "p6_b04", "alt": "共享屬靈盛宴" },
-        { "image": "p6_img03", "caption_block": "p6_b05", "alt": "高聲敬拜讚美" },
-        { "image": "p6_img01", "caption_block": "p6_b06", "alt": "引發深思的討論" },
-        { "image": "p7_img02", "caption_block": "p7_b01", "alt": "跨代事工座談會" },
-        { "image": "p7_img04", "caption_block": "p7_b02", "alt": "利用午餐時間了解基神" },
-        { "image": "p7_img03", "caption_block": "p7_b03", "alt": "專業的兒童看顧" },
-        { "image": "p7_img06", "caption_block": "p7_b05", "alt": "主內盡心的服事" }
+        {
+          "image": "p6_img02",
+          "caption_block": "p6_b04",
+          "alt": "共享屬靈盛宴"
+        },
+        {
+          "image": "p6_img03",
+          "caption_block": "p6_b05",
+          "alt": "高聲敬拜讚美"
+        },
+        {
+          "image": "p6_img01",
+          "caption_block": "p6_b06",
+          "alt": "引發深思的討論"
+        },
+        {
+          "image": "p7_img02",
+          "caption_block": "p7_b01",
+          "alt": "跨代事工座談會"
+        },
+        {
+          "image": "p7_img04",
+          "caption_block": "p7_b02",
+          "alt": "利用午餐時間了解基神"
+        },
+        {
+          "image": "p7_img03",
+          "caption_block": "p7_b03",
+          "alt": "專業的兒童看顧"
+        },
+        {
+          "image": "p7_img06",
+          "caption_block": "p7_b05",
+          "alt": "主內盡心的服事"
+        }
       ]
     },
     {
       "order": 6,
       "slug": "2019-fall-courses",
-      "type": "article",
+      "type": "courses",
       "category": "課程信息",
       "title": "2019年秋季學期課程安排",
       "authors": [],
       "speakers": [],
       "translators": [],
       "editors": [],
-      "pages": [6],
-      "metadataBlocks": ["p6_b07", "p6_b08"],
+      "pages": [
+        6
+      ],
+      "metadataBlocks": [
+        "p6_b07",
+        "p6_b08"
+      ],
       "flow": [
         {
-          "page_crop": { "page": 6, "rect": [45, 582, 622, 768], "dpi": 200 },
+          "page_crop": {
+            "page": 6,
+            "rect": [
+              45,
+              582,
+              622,
+              768
+            ],
+            "dpi": 200
+          },
           "filename": "06-course-schedule.jpg",
           "alt": "2019年秋季學期課程安排"
         }
@@ -250,11 +660,21 @@
       "speakers": [],
       "translators": [],
       "editors": [],
-      "pages": [7],
-      "metadataBlocks": ["p7_b04"],
+      "pages": [
+        7
+      ],
+      "metadataBlocks": [
+        "p7_b04"
+      ],
       "flow": [
-        { "block": "p7_b07", "role": "body" },
-        { "block": "p7_b08", "role": "body" }
+        {
+          "block": "p7_b07",
+          "role": "body"
+        },
+        {
+          "block": "p7_b08",
+          "role": "body"
+        }
       ]
     },
     {
@@ -267,61 +687,212 @@
       "speakers": [],
       "translators": [],
       "editors": [],
-      "pages": [7],
-      "metadataBlocks": ["p7_b06"],
+      "pages": [
+        7
+      ],
+      "metadataBlocks": [
+        "p7_b06"
+      ],
       "flow": [
-        { "block": "p7_b09", "role": "body" }
+        {
+          "block": "p7_b09",
+          "role": "body"
+        }
       ]
     }
   ],
   "excluded_blocks": [
-    { "block": "p1_b01", "reason": "masthead" },
-    { "block": "p1_b02", "reason": "issue_date" },
-    { "block": "p1_b03", "reason": "masthead" },
-    { "block": "p1_b04", "reason": "masthead" },
-    { "block": "p1_b07", "reason": "motto" },
-    { "block": "p1_b13", "reason": "ats_badge" },
-    { "block": "p1_b14", "reason": "ats_badge" },
-    { "block": "p1_b17", "reason": "printed_toc" },
-    { "block": "p1_b18", "reason": "printed_toc" },
-    { "block": "p1_b19", "reason": "printed_toc" },
-    { "block": "p1_b20", "reason": "printed_toc" },
-    { "block": "p1_b21", "reason": "printed_toc" },
-    { "block": "p1_b22", "reason": "printed_toc" },
-    { "block": "p1_b24", "reason": "printed_toc" },
-    { "block": "p1_b26", "reason": "printed_toc" },
-    { "block": "p1_b27", "reason": "printed_toc" },
-    { "block": "p1_b30", "reason": "printed_toc" },
-    { "block": "p1_b31", "reason": "printed_toc" },
-    { "block": "p1_b32", "reason": "board_of_directors" },
-    { "block": "p1_b34", "reason": "board_of_directors" },
-    { "block": "p1_b35", "reason": "board_of_directors" },
-    { "block": "p1_b36", "reason": "board_of_directors" },
-    { "block": "p1_b37", "reason": "board_of_directors" },
-    { "block": "p1_b38", "reason": "board_of_directors" },
-    { "block": "p1_b39", "reason": "board_of_directors" },
-    { "block": "p1_b40", "reason": "board_of_directors" },
-    { "block": "p1_b42", "reason": "board_of_directors" },
-    { "block": "p1_b43", "reason": "board_of_directors" },
-    { "block": "p1_b44", "reason": "board_of_directors" },
-    { "block": "p1_b45", "reason": "board_of_directors" },
-    { "block": "p1_b46", "reason": "board_of_directors" },
-    { "block": "p1_b47", "reason": "board_of_directors" },
-    { "block": "p2_b17", "reason": "page_number" },
-    { "block": "p3_b27", "reason": "page_number" },
-    { "block": "p4_b24", "reason": "page_number" },
-    { "block": "p5_b16", "reason": "page_number" },
-    { "block": "p6_b09", "reason": "rendered_as_table_image" },
-    { "block": "p6_b10", "reason": "rendered_as_table_image" },
-    { "block": "p6_b11", "reason": "rendered_as_table_image" },
-    { "block": "p6_b12", "reason": "rendered_as_table_image" },
-    { "block": "p6_b13", "reason": "rendered_as_table_image" },
-    { "block": "p6_b14", "reason": "rendered_as_table_image" },
-    { "block": "p6_b15", "reason": "page_number" },
-    { "block": "p7_b11", "reason": "page_number" },
-    { "block": "p8_b01", "reason": "back_cover_mailer" },
-    { "block": "p8_b02", "reason": "back_cover_mailer" },
-    { "block": "p8_b03", "reason": "back_cover_mailer" },
-    { "block": "p8_b04", "reason": "back_cover_mailer" }
+    {
+      "block": "p1_b01",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b02",
+      "reason": "issue_date"
+    },
+    {
+      "block": "p1_b03",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b04",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b07",
+      "reason": "motto"
+    },
+    {
+      "block": "p1_b13",
+      "reason": "ats_badge"
+    },
+    {
+      "block": "p1_b14",
+      "reason": "ats_badge"
+    },
+    {
+      "block": "p1_b17",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b18",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b19",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b20",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b21",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b22",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b24",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b26",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b27",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b30",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b31",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b32",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b34",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b35",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b36",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b37",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b38",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b39",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b40",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b42",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b43",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b44",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b45",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b46",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b47",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p2_b17",
+      "reason": "page_number"
+    },
+    {
+      "block": "p3_b27",
+      "reason": "page_number"
+    },
+    {
+      "block": "p4_b24",
+      "reason": "page_number"
+    },
+    {
+      "block": "p5_b16",
+      "reason": "page_number"
+    },
+    {
+      "block": "p6_b09",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p6_b10",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p6_b11",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p6_b12",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p6_b13",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p6_b14",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p6_b15",
+      "reason": "page_number"
+    },
+    {
+      "block": "p7_b11",
+      "reason": "page_number"
+    },
+    {
+      "block": "p8_b01",
+      "reason": "back_cover_mailer"
+    },
+    {
+      "block": "p8_b02",
+      "reason": "back_cover_mailer"
+    },
+    {
+      "block": "p8_b03",
+      "reason": "back_cover_mailer"
+    },
+    {
+      "block": "p8_b04",
+      "reason": "back_cover_mailer"
+    }
   ]
 }

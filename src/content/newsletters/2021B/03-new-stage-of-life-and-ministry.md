@@ -7,6 +7,7 @@ type: article
 authors:
 - name: 羅一強
   title: 牧師
+  displayName: 羅一強牧師
 authorBio: 羅一強牧師，基督工人神學院實踐神學助理教授。他與春美師母之前在德州福遍中國教會牧會多年，育有一雙兒女（Alan, Karen）。他們今年二月份搬至北加州，加入本神學院服事。
 pages:
 - 5

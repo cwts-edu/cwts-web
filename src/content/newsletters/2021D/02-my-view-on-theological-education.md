@@ -8,6 +8,7 @@ authors:
 - name: 孫雅各
   title: 牧師
   affiliation: 基神董事會主席
+  displayName: 基神董事會主席孫雅各牧師
 authorBio: 孫雅各牧師，基督工人神學院董事會主席，該文章撰於2021年九月北加州。
 pages:
 - 5

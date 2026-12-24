@@ -7,6 +7,7 @@ type: article
 authors:
 - name: 文恩賦
   title: 牧師
+  displayName: 文恩賦牧師
 authorBio: 文恩賦牧師（Rev. Hans M. Wilhelm），出生於中國貴州，父母為德籍駐華宣教士。文牧師在華人群體中服事多年，過去的28年中他在灣區和華人教會合作服事神和教會，並在World Outreach Ministries同工。文牧師在第六屆灣區華人基督徒教育大會中擔任主題講員。
 pages:
 - 1

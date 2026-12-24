@@ -7,9 +7,11 @@ type: article
 speakers:
 - name: 劉慈謙
   title: 博士
+  displayName: 劉慈謙博士
 editors:
 - name: 金甌
   role: 根據大會錄音整理
+  displayName: 金甌姐妹
 pages:
 - 6
 heroImage: /images/newsletters/2024B/05-hero.jpg

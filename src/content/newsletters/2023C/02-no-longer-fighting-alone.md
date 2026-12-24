@@ -7,6 +7,7 @@ type: article
 authors:
 - name: 鄭春煥
   title: 牧師
+  displayName: 鄭春煥牧師
 authorBio: 本文作者是基神 2014 年畢業生，現任基神校友會會長。
 pages:
 - 3

@@ -74,7 +74,8 @@
       "authors": [
         {
           "name": "蔡明謀",
-          "title": "院長"
+          "title": "院長",
+          "displayName": "蔡明謀院長"
         }
       ],
       "speakers": [],
@@ -245,7 +246,8 @@
         {
           "name": "孫雅各",
           "title": "牧師",
-          "affiliation": "基神董事會主席"
+          "affiliation": "基神董事會主席",
+          "displayName": "基神董事會主席孫雅各牧師"
         }
       ],
       "speakers": [],
@@ -547,7 +549,7 @@
     {
       "order": 6,
       "slug": "doctor-of-ministry-program",
-      "type": "article",
+      "type": "courses",
       "category": "課程介紹",
       "title": "從新得力的學習—教牧博士課程",
       "authors": [],

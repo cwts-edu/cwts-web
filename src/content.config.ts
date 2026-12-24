@@ -9,6 +9,7 @@ const pages = defineCollection({
     coverImage: z.optional(z.string()),
     thumbnail: z.optional(z.string()),
     showChildren: z.optional(z.boolean()),
+    hideChatbot: z.optional(z.boolean()),
   }),
 });
 
@@ -138,6 +139,7 @@ const menu = defineCollection({
 
 const contributorSchema = z.object({
   name: z.string(),
+  displayName: z.string().optional(),
   title: z.string().optional(),
   affiliation: z.string().optional(),
   role: z.string().optional(),

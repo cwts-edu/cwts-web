@@ -3,7 +3,7 @@ title: 春季證書課程
 issue: 2026C
 order: 4
 category: 課程介紹
-type: article
+type: courses
 pages:
 - 6
 heroImage: /images/newsletters/2026C/04-hero.jpg

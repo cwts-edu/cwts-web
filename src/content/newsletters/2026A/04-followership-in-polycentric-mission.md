@@ -8,6 +8,7 @@ type: article
 authors:
 - name: 劉浩宇
   title: 博士
+  displayName: 劉浩宇博士
 authorBio: 作者係基督工人神學院實踐神學副教授。
 pages:
 - 6

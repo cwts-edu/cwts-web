@@ -39,7 +39,7 @@
         { "name": "蔡明謀", "title": "院長/牧師/博士", "affiliation": "Optional" }
       ],
       "speakers": [],
-      "translators": [{ "name": "金甌", "role": "翻譯整理" }],
+      "translators": [{ "name": "金甌", "displayName": "金甌姐妹", "role": "翻譯整理" }],
       "editors": [],
       "pages": [1, 2],
       "heroImage": { "image": "p1_img01", "alt": "純一清潔的心" },
@@ -70,6 +70,11 @@
   ]
 }
 ```
+
+### Contributor fields (`authors`, `speakers`, `translators`, `editors`)
+- `name` (required) — canonical short name used for author indexing, filtering, and link URLs (e.g. `"蔡明謀"`).
+- `displayName` (optional) — exact PDF byline long form (e.g. `"院長蔡明謀牧師/博士"`, `"實踐神學副教授 羅一強牧師/博士"`). When present, templates display `displayName` verbatim and link only the `name` substring inside it.
+- `title` / `affiliation` / `role` (optional) — structured fallback metadata.
 
 ### Supported `flow` roles
 - `dropcap` — prepended directly (no space) onto the next `lead`/`body` line; suppresses dropcap-wrap indent false split.

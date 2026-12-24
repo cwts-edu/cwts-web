@@ -8,6 +8,7 @@ type: article
 authors:
 - name: 歐雨虹
   title: 新約助理教授/博士
+  displayName: 新約助理教授歐雨虹博士
 pages:
 - 3
 heroImage: /images/newsletters/2026B/02-hero.jpg

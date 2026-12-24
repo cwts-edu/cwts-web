@@ -66,7 +66,8 @@
       "authors": [
         {
           "name": "呂紹昌",
-          "title": "院長"
+          "title": "院長",
+          "displayName": "呂紹昌院長"
         }
       ],
       "speakers": [],
@@ -294,7 +295,8 @@
       "authors": [
         {
           "name": "蔡明謀",
-          "title": "基神教務主任/牧師"
+          "title": "基神教務主任/牧師",
+          "displayName": "基神教務主任蔡明謀牧師"
         }
       ],
       "speakers": [],
@@ -361,7 +363,7 @@
     {
       "order": 4,
       "slug": "2020-spring-courses",
-      "type": "article",
+      "type": "courses",
       "category": "課程信息",
       "title": "2020春季學期課程安排",
       "authors": [],

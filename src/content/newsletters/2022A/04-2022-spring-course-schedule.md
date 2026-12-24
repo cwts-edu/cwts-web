@@ -3,7 +3,7 @@ title: 2022春季學期課程安排
 issue: 2022A
 order: 4
 category: 神學進修
-type: article
+type: courses
 pages:
 - 5
 ---

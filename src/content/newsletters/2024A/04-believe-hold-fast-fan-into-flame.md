@@ -7,6 +7,7 @@ type: article
 authors:
 - name: 呂紹昌
   title: 牧師/博士/基神榮譽院長/亞特蘭大華人基督教會主任牧師
+  displayName: 呂紹昌牧師/博士
 pages:
 - 6
 - 7

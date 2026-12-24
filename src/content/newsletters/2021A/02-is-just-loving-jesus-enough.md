@@ -8,6 +8,7 @@ type: article
 authors:
 - name: 池峈鋒
   title: 博士
+  displayName: 池峈鋒博士
 pages:
 - 3
 - 4

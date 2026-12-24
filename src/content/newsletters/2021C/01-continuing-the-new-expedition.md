@@ -7,6 +7,7 @@ type: article
 authors:
 - name: 蔡明謀
   title: 牧師
+  displayName: 蔡明謀牧師
 pages:
 - 1
 - 2

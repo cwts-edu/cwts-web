@@ -8,6 +8,7 @@ type: article
 authors:
 - name: 張志奇
   title: 2022年春季入學神學碩士學生
+  displayName: 張志奇 2022年春季入學神學碩士學生
 pages:
 - 9
 heroImage: /images/newsletters/2024A/06-hero.jpg
