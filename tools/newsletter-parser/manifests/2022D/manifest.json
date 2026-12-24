@@ -70,7 +70,6 @@
       "authors": [
         {
           "name": "蔡明謀",
-          "title": "院長/牧師",
           "displayName": "蔡明謀院長/牧師"
         }
       ],
@@ -205,7 +204,6 @@
       "authors": [
         {
           "name": "劉浩宇",
-          "title": "博士",
           "displayName": "劉浩宇博士"
         }
       ],
@@ -288,7 +286,6 @@
       "authors": [
         {
           "name": "趙保羅",
-          "title": "牧師",
           "displayName": "趙保羅牧師"
         }
       ],
@@ -396,7 +393,7 @@
       "authors": [
         {
           "name": "匿名",
-          "title": "作者因服事原因匿名"
+          "displayName": "作者因服事原因匿名"
         }
       ],
       "speakers": [],

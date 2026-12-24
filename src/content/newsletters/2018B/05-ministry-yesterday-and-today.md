@@ -6,7 +6,7 @@ category: 校友分享
 type: article
 authors:
 - name: 曾逸川
-  title: 校友/資訊技術經理
+  displayName: 校友/資訊技術經理 曾逸川
 authorBio: 曾逸川校友2015年畢業，獲教牧碩士學位。目前擔任基神資訊技術經理並在基列聖經教會事奉。
 pages:
 - 4

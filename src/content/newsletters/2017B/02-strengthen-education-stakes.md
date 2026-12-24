@@ -6,7 +6,7 @@ category: 本期專文
 type: article
 authors:
 - name: 呂紹昌
-  title: 牧師
+  displayName: 呂紹昌 牧師
 pages:
 - 2
 - 3

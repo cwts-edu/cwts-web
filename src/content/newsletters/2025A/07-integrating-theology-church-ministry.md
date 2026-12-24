@@ -10,7 +10,6 @@ authors:
 - name: 陳聲漢
 editors:
 - name: 金甌
-  role: 根據本書序言整理
 pages:
 - 8
 heroImage: /images/newsletters/2025A/07-hero.jpg

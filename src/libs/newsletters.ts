@@ -10,8 +10,6 @@ export interface NewsletterPrimaryAuthor {
   displayName?: string;
   slug: string;
   url: string;
-  title?: string;
-  affiliation?: string;
   role: PrimaryAuthorRole;
 }
 
@@ -19,8 +17,6 @@ export interface NewsletterAuthorSummary {
   name: string;
   slug: string;
   url: string;
-  title?: string;
-  affiliation?: string;
   roles: PrimaryAuthorRole[];
   articleCount: number;
   latestIssueId: string;
@@ -48,85 +44,25 @@ export function getAuthorUrl(nameOrSlug: string): string {
   return `/zh/news-events/newsletter/authors/${encodeURIComponent(getAuthorSlug(nameOrSlug))}/`;
 }
 
-const AUTHOR_SUFFIX_TITLES = new Set([
-  "牧師",
-  "博士",
-  "長老",
-  "傳道",
-  "弟兄",
-  "姊妹",
-  "師母",
-  "老師",
-  "女士",
-  "先生",
-  "PhD",
-  "DMin",
-]);
-
 /**
- * Splits a slash-delimited title string into a position prefix (before the
- * name) and an honorific/degree suffix (after the name) for authentic Chinese
- * formatting, e.g. `院長/牧師/博士` -> `{ prefix: "院長", suffix: "牧師/博士" }`.
- */
-export function splitAuthorTitle(title?: string): {
-  prefix: string;
-  suffix: string;
-} {
-  if (!title) return { prefix: "", suffix: "" };
-  const parts = title
-    .split("/")
-    .map((p) => p.trim())
-    .filter(Boolean);
-  const prefixParts: string[] = [];
-  const suffixParts: string[] = [];
-
-  for (const part of parts) {
-    if (AUTHOR_SUFFIX_TITLES.has(part)) {
-      suffixParts.push(part);
-    } else {
-      prefixParts.push(part);
-    }
-  }
-
-  return {
-    prefix: prefixParts.join("/"),
-    suffix: suffixParts.join("/"),
-  };
-}
-
-/**
- * Formats an author/contributor as authentic plain text, preferring explicit
- * `displayName` (PDF-exact long form) when present, otherwise falling back to
- * `splitAuthorTitle` (e.g. `院長 蔡明謀 牧師/博士`, `Joey Fung PhD`, `Dr. Craig Ott`).
+ * Formats an author/contributor as display text, preferring explicit
+ * `displayName` when present and falling back to `name`.
  */
 export function formatAuthorText(entry: {
   name: string;
   displayName?: string;
-  title?: string;
-  affiliation?: string;
 }): string {
-  const custom = entry.displayName?.trim();
-  if (custom) return custom;
-  const { prefix, suffix } = splitAuthorTitle(entry.title);
-  const isCjk = /[\u4e00-\u9fff]/.test(entry.name);
-  if (!isCjk) {
-    const core = [prefix, entry.name, suffix].filter(Boolean).join(" ");
-    return entry.affiliation ? `${core}, ${entry.affiliation}` : core;
-  }
-  const lead = [entry.affiliation, prefix].filter(Boolean).join(" ");
-  return [lead, entry.name, suffix].filter(Boolean).join(" ");
+  return entry.displayName?.trim() || entry.name;
 }
 
 /**
  * Splits the formatted author string around `entry.name` so templates can
  * wrap only the short `name` in an anchor link while keeping surrounding
- * titles/degrees as plain text.
+ * titles/credentials as plain text.
  */
 export function splitAuthorLinkParts(entry: {
   name: string;
   displayName?: string;
-  title?: string;
-  affiliation?: string;
 }): { before: string; name: string; after: string } {
   const full = formatAuthorText(entry);
   const idx = full.indexOf(entry.name);
@@ -154,8 +90,6 @@ export function getArticlePrimaryAuthors(
     entry: {
       name: string;
       displayName?: string;
-      title?: string;
-      affiliation?: string;
     };
     role: PrimaryAuthorRole;
   }> = [
@@ -180,8 +114,6 @@ export function getArticlePrimaryAuthors(
       displayName: entry.displayName,
       slug,
       url: getAuthorUrl(slug),
-      title: entry.title,
-      affiliation: entry.affiliation,
       role,
     });
   }
@@ -540,7 +472,7 @@ export async function getRecommendedArticles(
 
 /**
  * Returns all unique primary authors (`authors` + `speakers`) across all
- * newsletter issues, with latest title/affiliation/issue and article count.
+ * newsletter issues, with latest issue and article count.
  */
 export async function getAllNewsletterAuthors(): Promise<
   NewsletterAuthorSummary[]
@@ -552,8 +484,6 @@ export async function getAllNewsletterAuthors(): Promise<
       name: string;
       slug: string;
       url: string;
-      title?: string;
-      affiliation?: string;
       roles: Set<PrimaryAuthorRole>;
       articleCount: number;
       latestIssueId: string;
@@ -568,8 +498,6 @@ export async function getAllNewsletterAuthors(): Promise<
           name: author.name,
           slug: author.slug,
           url: author.url,
-          title: author.title,
-          affiliation: author.affiliation,
           roles: new Set([author.role]),
           articleCount: 1,
           latestIssueId: article.issue.id,
@@ -577,12 +505,6 @@ export async function getAllNewsletterAuthors(): Promise<
       } else {
         existing.articleCount += 1;
         existing.roles.add(author.role);
-        if (!existing.title && author.title) {
-          existing.title = author.title;
-        }
-        if (!existing.affiliation && author.affiliation) {
-          existing.affiliation = author.affiliation;
-        }
       }
     }
   }
@@ -592,8 +514,6 @@ export async function getAllNewsletterAuthors(): Promise<
       name: entry.name,
       slug: entry.slug,
       url: entry.url,
-      title: entry.title,
-      affiliation: entry.affiliation,
       roles: Array.from(entry.roles),
       articleCount: entry.articleCount,
       latestIssueId: entry.latestIssueId,

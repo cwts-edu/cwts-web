@@ -6,7 +6,7 @@ category: 歌譜
 type: article
 authors:
 - name: 戴世順
-  title: 2020屆畢業生
+  displayName: 2020屆畢業生 戴世順
 pages:
 - 12
 ---

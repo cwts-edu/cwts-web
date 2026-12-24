@@ -6,7 +6,6 @@ category: 牧者之聲
 type: article
 authors:
 - name: 池峈鋒
-  title: 本院教務長
   displayName: 本院教務長池峈鋒
 pages:
 - 4

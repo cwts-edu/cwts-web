@@ -70,7 +70,6 @@
       "authors": [
         {
           "name": "蔡明謀",
-          "title": "院長/牧師",
           "displayName": "蔡明謀院長/牧師"
         }
       ],
@@ -200,7 +199,6 @@
       "authors": [
         {
           "name": "呂紹昌",
-          "title": "榮譽院長/牧師",
           "displayName": "呂紹昌榮譽院長/牧師"
         }
       ],
@@ -370,8 +368,7 @@
       "speakers": [
         {
           "name": "Ted Hahs",
-          "displayName": "Ted Hahs, Strategic Indigenous Missions",
-          "affiliation": "Strategic Indigenous Missions"
+          "displayName": "Ted Hahs, Strategic Indigenous Missions"
         }
       ],
       "pages": [
@@ -460,7 +457,6 @@
       "authors": [
         {
           "name": "孫慈俠",
-          "title": "工作坊講員/牧師",
           "displayName": "工作坊講員孫慈俠牧師"
         }
       ],

@@ -6,7 +6,6 @@ category: 專業動態
 type: article
 authors:
 - name: 蔡明謀
-  title: 基神教務主任/牧師
   displayName: 基神教務主任蔡明謀牧師
 pages:
 - 4

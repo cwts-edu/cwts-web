@@ -69,7 +69,6 @@
       "authors": [
         {
           "name": "呂紹昌",
-          "title": "院長",
           "displayName": "呂紹昌院長"
         }
       ],
@@ -196,7 +195,6 @@
       "authors": [
         {
           "name": "蔡明謀",
-          "title": "博士",
           "displayName": "蔡明謀博士"
         }
       ],
@@ -358,7 +356,6 @@
       "authors": [
         {
           "name": "李雪誼",
-          "title": "牧師",
           "displayName": "李雪誼牧師"
         }
       ],
@@ -537,12 +534,10 @@
       ],
       "translators": [
         {
-          "name": "Deep L",
-          "role": "譯"
+          "name": "Deep L"
         },
         {
-          "name": "JFX",
-          "role": "校"
+          "name": "JFX"
         }
       ],
       "pages": [

@@ -71,7 +71,6 @@
       "authors": [
         {
           "name": "文恩賦",
-          "title": "牧師",
           "displayName": "文恩賦牧師"
         }
       ],
@@ -229,7 +228,6 @@
       "authors": [
         {
           "name": "朱樂華",
-          "title": "牧師",
           "displayName": "朱樂華牧師"
         }
       ],
@@ -365,7 +363,7 @@
       "authors": [
         {
           "name": "區均來",
-          "title": "牧師"
+          "displayName": "區均來 牧師"
         },
         {
           "name": "周志芬"

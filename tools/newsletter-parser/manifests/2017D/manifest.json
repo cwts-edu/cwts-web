@@ -67,7 +67,7 @@
       "authors": [
         {
           "name": "陳道明",
-          "title": "牧師"
+          "displayName": "陳道明 牧師"
         }
       ],
       "speakers": [],
@@ -213,7 +213,7 @@
       "authors": [
         {
           "name": "呂紹昌",
-          "title": "院長/牧師"
+          "displayName": "院長 呂紹昌 牧師"
         }
       ],
       "speakers": [],
@@ -353,7 +353,7 @@
       "authors": [
         {
           "name": "池峈鋒",
-          "title": "博士"
+          "displayName": "池峈鋒 博士"
         }
       ],
       "speakers": [],
@@ -461,7 +461,7 @@
       "authors": [
         {
           "name": "沈有方",
-          "title": "牧師"
+          "displayName": "沈有方 牧師"
         }
       ],
       "speakers": [],
@@ -785,15 +785,15 @@
       "speakers": [
         {
           "name": "林榮洪",
-          "title": "博士"
+          "displayName": "林榮洪 博士"
         },
         {
           "name": "呂紹昌",
-          "title": "院長"
+          "displayName": "呂紹昌院長"
         },
         {
           "name": "池峈鋒",
-          "title": "博士"
+          "displayName": "池峈鋒 博士"
         }
       ],
       "translators": [],

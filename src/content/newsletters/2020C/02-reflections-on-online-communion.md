@@ -7,7 +7,6 @@ category: 疫情思考
 type: article
 authors:
 - name: 池峈鋒
-  title: 博士/系統神學教授
   displayName: 池峈鋒博士
 authorBio: 註：作者係基督工人神學院系統神學教授。
 pages:

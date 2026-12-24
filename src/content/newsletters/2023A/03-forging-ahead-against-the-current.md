@@ -6,7 +6,6 @@ category: 建院五十周年紀念
 type: article
 authors:
 - name: 區穎寧
-  title: 前院長/牧師
   displayName: 前院長區穎寧牧師
 authorBio: 作者現爲加州三藩市警察總部牧師。
 pages:

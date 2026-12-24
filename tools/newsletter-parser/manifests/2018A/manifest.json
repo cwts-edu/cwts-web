@@ -67,7 +67,7 @@
       "authors": [
         {
           "name": "呂紹昌",
-          "title": "院長"
+          "displayName": "院長 呂紹昌"
         }
       ],
       "pages": [
@@ -238,7 +238,7 @@
       "authors": [
         {
           "name": "葉裕波",
-          "title": "副院長/牧師"
+          "displayName": "副院長 葉裕波 牧師"
         }
       ],
       "pages": [
@@ -454,7 +454,7 @@
       "authors": [
         {
           "name": "陳厚博",
-          "title": "牧師"
+          "displayName": "陳厚博 牧師"
         }
       ],
       "pages": [
@@ -497,7 +497,7 @@
       "authors": [
         {
           "name": "吳羅瑜",
-          "title": "博士"
+          "displayName": "吳羅瑜 博士"
         }
       ],
       "pages": [

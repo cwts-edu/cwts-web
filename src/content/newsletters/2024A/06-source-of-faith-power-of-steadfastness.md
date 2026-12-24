@@ -7,7 +7,6 @@ category: 新生見證
 type: article
 authors:
 - name: 張志奇
-  title: 2022年春季入學神學碩士學生
   displayName: 張志奇 2022年春季入學神學碩士學生
 pages:
 - 9

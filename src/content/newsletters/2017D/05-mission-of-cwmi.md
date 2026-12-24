@@ -6,7 +6,7 @@ category: 事工介紹
 type: article
 authors:
 - name: 沈有方
-  title: 牧師
+  displayName: 沈有方 牧師
 pages:
 - 5
 ---

@@ -6,9 +6,9 @@ category: 畢業感言
 type: article
 authors:
 - name: 張乃千
-  title: 牧師
+  displayName: 張乃千 牧師
 - name: 劉少銘
-  title: 牧師
+  displayName: 劉少銘 牧師
 - name: 李忠波
 - name: 伍凱明
 - name: 王潔

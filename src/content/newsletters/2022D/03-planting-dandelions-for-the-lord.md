@@ -6,7 +6,6 @@ category: 在綫教育
 type: article
 authors:
 - name: 趙保羅
-  title: 牧師
   displayName: 趙保羅牧師
 pages:
 - 4

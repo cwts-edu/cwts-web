@@ -7,7 +7,6 @@ category: BABC主題信息
 type: article
 authors:
 - name: 梁澤銘
-  title: 博士
   displayName: 梁澤銘博士
 authorBio: 作者係「聖格與隊工」事工創辦人，專注領導力發展與團隊建立。
 pages:

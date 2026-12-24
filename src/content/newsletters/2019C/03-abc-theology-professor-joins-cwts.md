@@ -6,7 +6,7 @@ category: 新教授見證
 type: article
 authors:
 - name: 陳聲漢
-  title: 舊約副教授/博士
+  displayName: 舊約副教授 陳聲漢 博士
 pages:
 - 3
 heroImage: /images/newsletters/2019C/03-hero.jpg

@@ -6,7 +6,7 @@ category: 封面文章
 type: article
 authors:
 - name: 陳道明
-  title: 牧師
+  displayName: 陳道明 牧師
 pages:
 - 1
 - 2

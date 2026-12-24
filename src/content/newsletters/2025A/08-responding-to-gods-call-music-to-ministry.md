@@ -6,7 +6,7 @@ category: 新生見證
 type: article
 authors:
 - name: 丁磊
-  title: 2024秋季MDiv新生
+  displayName: 2024秋季MDiv新生 丁磊
 pages:
 - 9
 heroImage: /images/newsletters/2025A/08-hero.jpg

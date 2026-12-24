@@ -6,7 +6,6 @@ category: 活動消息
 type: announcement
 speakers:
 - name: 林永健
-  title: 牧師/博士
   displayName: 林永健牧師
 pages:
 - 7

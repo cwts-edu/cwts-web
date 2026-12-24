@@ -6,7 +6,6 @@ category: 新生見證
 type: article
 authors:
 - name: 馮以勒
-  title: 2023年秋季入學道學碩士學生
   displayName: 馮以勒 2023年秋季入學道學碩士學生
 pages:
 - 8

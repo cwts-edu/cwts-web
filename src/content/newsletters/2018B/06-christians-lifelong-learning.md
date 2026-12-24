@@ -6,7 +6,7 @@ category: 培育中心消息
 type: article
 authors:
 - name: 沈有方
-  title: 牧師/培育中心主任
+  displayName: 培育中心主任 沈有方 牧師
 pages:
 - 5
 heroImage: /images/newsletters/2018B/06-hero.jpg

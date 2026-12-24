@@ -6,7 +6,7 @@ category: 學術交流
 type: article
 authors:
 - name: 賴可中
-  title: 牧師
+  displayName: 賴可中 牧師
 pages:
 - 6
 ---

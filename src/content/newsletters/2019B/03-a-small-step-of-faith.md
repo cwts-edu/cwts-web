@@ -6,7 +6,7 @@ category: 事奉心得
 type: article
 authors:
 - name: 區均來
-  title: 牧師
+  displayName: 區均來 牧師
 - name: 周志芬
 authorBio: 區均來牧師，2011年與太太周志芬一同入讀基督工人神學院，攻讀聖經研究碩士學位，畢業後夫婦共同在灣區華人聖經教會忠心服事。
 pages:

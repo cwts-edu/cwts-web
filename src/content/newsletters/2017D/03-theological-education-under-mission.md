@@ -6,7 +6,7 @@ category: 院長的話
 type: article
 authors:
 - name: 呂紹昌
-  title: 院長/牧師
+  displayName: 院長 呂紹昌 牧師
 pages:
 - 3
 heroImage: /images/newsletters/2017D/03-hero.jpg

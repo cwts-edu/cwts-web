@@ -6,7 +6,7 @@ category: 專文
 type: article
 authors:
 - name: 池峈鋒
-  title: 博士
+  displayName: 池峈鋒 博士
 authorBio: 作者是本院系統神學教授。
 pages:
 - 4

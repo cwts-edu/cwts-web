@@ -6,7 +6,7 @@ category: ETS年會報導
 type: article
 authors:
 - name: 吳羅瑜
-  title: 博士
+  displayName: 吳羅瑜 博士
 authorBio: 吳博士任教本院十多年，本年7月退休，改任客座教授。
 pages:
 - 3

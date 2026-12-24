@@ -6,7 +6,6 @@ category: 新學位介紹
 type: article
 authors:
 - name: 劉浩宇
-  title: 博士/實踐神學副教授
   displayName: 劉浩宇博士 實踐神學副教授
 translators:
 - name: 金甌

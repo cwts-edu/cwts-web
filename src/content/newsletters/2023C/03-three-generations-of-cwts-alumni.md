@@ -7,7 +7,6 @@ category: 校友訪談
 type: article
 editors:
 - name: 金甌
-  role: 文字整理
 pages:
 - 4
 - 5

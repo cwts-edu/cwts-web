@@ -6,7 +6,7 @@ category: 專題報導
 type: article
 speakers:
 - name: 唐崇榮
-  title: 牧師
+  displayName: 唐崇榮 牧師
 pages:
 - 2
 ---

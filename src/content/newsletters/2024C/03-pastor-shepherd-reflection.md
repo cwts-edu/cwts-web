@@ -7,7 +7,6 @@ category: 神學園地
 type: article
 authors:
 - name: 曹馨竹
-  title: 道學碩士在讀生
   displayName: 曹馨竹 道學碩士在讀生
 pages:
 - 4

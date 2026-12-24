@@ -6,7 +6,6 @@ category: 恩典軌跡
 type: article
 authors:
 - name: Jessica Deng
-  title: 行政部副主任
   displayName: Jessica Deng 行政部副主任
 pages:
 - 8

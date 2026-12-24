@@ -6,7 +6,7 @@ category: BABC集萃
 type: article
 authors:
 - name: 錢澄
-  title: 博士
+  displayName: 錢澄 博士
 translators:
 - name: 金甌
 pages:

@@ -6,7 +6,7 @@ category: 感恩見證
 type: article
 authors:
 - name: 鄧芳屏
-  title: 基神拓展部副主任
+  displayName: 基神拓展部鄧芳屏副主任
 pages:
 - 6
 ---

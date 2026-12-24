@@ -6,11 +6,9 @@ category: 活動推廣
 type: article
 authors:
 - name: 蔡明謀
-  title: 院長
   displayName: 蔡明謀院長
 translators:
 - name: 金甌
-  role: 翻譯
 pages:
 - 11
 heroImage: /images/newsletters/2025A/10-hero.jpg

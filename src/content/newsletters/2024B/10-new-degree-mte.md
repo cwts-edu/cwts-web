@@ -7,7 +7,6 @@ category: 新學位介紹
 type: article
 authors:
 - name: 池峈鋒
-  title: 博士/教務處主任/系統神學副教授
   displayName: 池峈鋒博士 教務處主任 系統神學副教授
 pages:
 - 11

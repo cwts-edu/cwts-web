@@ -6,7 +6,6 @@ category: 新老師介紹
 type: article
 authors:
 - name: 歐雨虹
-  title: 博士/新約助理教授
   displayName: 歐雨虹/博士 新約助理教授
 pages:
 - 10

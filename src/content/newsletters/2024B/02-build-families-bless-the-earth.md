@@ -6,11 +6,9 @@ category: BABC集萃
 type: article
 speakers:
 - name: 鄒永恆
-  title: 博士
   displayName: 鄒永恆博士
 editors:
 - name: 金甌
-  role: 根據大會錄音整理
   displayName: 金甌姐妹
 pages:
 - 3

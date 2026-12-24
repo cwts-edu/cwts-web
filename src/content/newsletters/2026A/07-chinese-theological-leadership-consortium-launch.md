@@ -6,7 +6,6 @@ category: 異象和使命
 type: article
 authors:
 - name: 池峈鋒
-  title: 博士
   displayName: 池峈鋒博士
 authorBio: 作者係基督工人神學院教務主任及系統神學副教授。
 pages:

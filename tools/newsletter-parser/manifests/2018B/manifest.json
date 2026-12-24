@@ -66,7 +66,7 @@
       "authors": [
         {
           "name": "呂紹昌",
-          "title": "院長/牧師"
+          "displayName": "院長 呂紹昌 牧師"
         }
       ],
       "pages": [
@@ -241,7 +241,7 @@
       "authors": [
         {
           "name": "曾祥新",
-          "title": "牧師/資深客座教授"
+          "displayName": "資深客座教授 曾祥新 牧師"
         }
       ],
       "pages": [
@@ -405,7 +405,7 @@
       "authors": [
         {
           "name": "曾逸川",
-          "title": "校友/資訊技術經理"
+          "displayName": "校友/資訊技術經理 曾逸川"
         }
       ],
       "pages": [
@@ -452,7 +452,7 @@
       "authors": [
         {
           "name": "沈有方",
-          "title": "牧師/培育中心主任"
+          "displayName": "培育中心主任 沈有方 牧師"
         }
       ],
       "pages": [
@@ -627,7 +627,7 @@
       "authors": [
         {
           "name": "金甌",
-          "title": "道學碩士科"
+          "displayName": "金甌/道學碩士科"
         }
       ],
       "pages": [
@@ -662,7 +662,6 @@
       "speakers": [
         {
           "name": "林永健",
-          "title": "牧師/博士",
           "displayName": "林永健牧師"
         }
       ],

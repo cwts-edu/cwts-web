@@ -8,8 +8,6 @@ type: article
 authors:
 - name: Joey Fung
   displayName: Joey Fung PhD, Fuller Theological Seminary, School of Psychology & Marriage and Family Therapy
-  title: PhD
-  affiliation: Fuller Theological Seminary, School of Psychology & Marriage and Family Therapy
 translators:
 - name: 金甌
 pages:

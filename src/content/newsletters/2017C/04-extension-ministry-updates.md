@@ -6,7 +6,7 @@ category: 拓展部動態
 type: article
 authors:
 - name: 鄒發森
-  title: 拓展部副主任
+  displayName: 拓展部副主任 鄒發森
 pages:
 - 3
 ---

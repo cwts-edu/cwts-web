@@ -6,8 +6,7 @@ category: 牧者文苑
 type: article
 authors:
 - name: 焦惠東
-  title: 長老
-  affiliation: 聖荷西基督徒會堂
+  displayName: 聖荷西基督徒會堂 焦惠東 長老
 authorBio: 焦惠東弟兄是2012年畢業的基神校友，2019年8月被按立為聖荷西基督徒會堂長老。
 pages:
 - 3

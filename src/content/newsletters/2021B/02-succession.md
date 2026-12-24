@@ -6,7 +6,6 @@ category: 候任院長的話
 type: article
 authors:
 - name: 蔡明謀
-  title: 牧師/博士
   displayName: 蔡明謀牧師/博士
 pages:
 - 3

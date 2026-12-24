@@ -70,15 +70,13 @@
       "authors": [
         {
           "name": "蔡明謀",
-          "title": "院長/牧師",
           "displayName": "院長蔡明謀牧師"
         }
       ],
       "speakers": [],
       "translators": [
         {
-          "name": "金甌",
-          "role": "翻譯"
+          "name": "金甌"
         }
       ],
       "editors": [],
@@ -175,7 +173,6 @@
       "authors": [
         {
           "name": "鄭春煥",
-          "title": "牧師",
           "displayName": "鄭春煥牧師"
         }
       ],
@@ -279,8 +276,7 @@
       "translators": [],
       "editors": [
         {
-          "name": "金甌",
-          "role": "文字整理"
+          "name": "金甌"
         }
       ],
       "pages": [

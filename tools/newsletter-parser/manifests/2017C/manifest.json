@@ -68,7 +68,7 @@
       "authors": [
         {
           "name": "呂紹昌",
-          "title": "院長"
+          "displayName": "院長 呂紹昌"
         }
       ],
       "speakers": [],
@@ -187,7 +187,7 @@
       "authors": [
         {
           "name": "陳濟民",
-          "title": "博士/牧師"
+          "displayName": "陳濟民 博士/牧師"
         }
       ],
       "speakers": [],
@@ -335,7 +335,7 @@
       "authors": [
         {
           "name": "鄒發森",
-          "title": "拓展部副主任"
+          "displayName": "拓展部副主任 鄒發森"
         }
       ],
       "speakers": [],
@@ -393,11 +393,11 @@
       "authors": [
         {
           "name": "張乃千",
-          "title": "牧師"
+          "displayName": "張乃千 牧師"
         },
         {
           "name": "劉少銘",
-          "title": "牧師"
+          "displayName": "劉少銘 牧師"
         },
         {
           "name": "李忠波"
@@ -869,7 +869,7 @@
       "speakers": [
         {
           "name": "陳道明",
-          "title": "牧師"
+          "displayName": "陳道明 牧師"
         }
       ],
       "translators": [],

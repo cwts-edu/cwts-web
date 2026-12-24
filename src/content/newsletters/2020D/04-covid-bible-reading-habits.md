@@ -8,9 +8,7 @@ authors:
 - name: Joe Carter
 translators:
 - name: Deep L
-  role: 譯
 - name: JFX
-  role: 校
 pages:
 - 7
 - 8

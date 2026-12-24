@@ -6,7 +6,6 @@ category: 牧者之聲
 type: article
 authors:
 - name: 吳羅瑜
-  title: 本院資深客座教授
   displayName: 本院資深客座教授吳羅瑜
 pages:
 - 6

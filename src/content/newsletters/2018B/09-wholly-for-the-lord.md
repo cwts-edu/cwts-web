@@ -6,7 +6,7 @@ category: 新生見證
 type: article
 authors:
 - name: 金甌
-  title: 道學碩士科
+  displayName: 金甌/道學碩士科
 pages:
 - 6
 ---

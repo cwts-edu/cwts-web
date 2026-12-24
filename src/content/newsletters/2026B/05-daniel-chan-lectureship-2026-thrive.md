@@ -6,7 +6,6 @@ category: 活動推廣
 type: article
 authors:
 - name: 劉浩宇
-  title: 實踐神學副教授/博士
   displayName: 實踐神學副教授劉浩宇博士
 pages:
 - 6

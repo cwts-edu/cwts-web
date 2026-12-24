@@ -68,7 +68,6 @@
       "authors": [
         {
           "name": "蔡明謀",
-          "title": "牧師",
           "displayName": "蔡明謀牧師"
         }
       ],
@@ -187,7 +186,6 @@
       "authors": [
         {
           "name": "林祥源",
-          "title": "牧師",
           "displayName": "林祥源牧師"
         }
       ],
@@ -338,8 +336,7 @@
       "authors": [
         {
           "name": "程陽傑",
-          "title": "長老",
-          "affiliation": "基督之家第六家"
+          "displayName": "程陽傑長老（基督之家第六家）"
         }
       ],
       "speakers": [],

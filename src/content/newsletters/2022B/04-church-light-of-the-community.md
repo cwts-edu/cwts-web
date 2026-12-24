@@ -6,7 +6,6 @@ category: 基督徒教育大會專題
 type: article
 authors:
 - name: 孫慈俠
-  title: 工作坊講員/牧師
   displayName: 工作坊講員孫慈俠牧師
 pages:
 - 6

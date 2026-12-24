@@ -6,7 +6,7 @@ category: 校友分享
 type: article
 authors:
 - name: 陳厚博
-  title: 牧師
+  displayName: 陳厚博 牧師
 authorBio: 作者在南灣中華福音教會牧會，已在「基神」獲得教牧碩學位，現在繼續修讀道碩課程。
 pages:
 - 4

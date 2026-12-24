@@ -7,7 +7,7 @@ category: 專題文章
 type: article
 authors:
 - name: 賴可中
-  title: 牧師
+  displayName: 賴可中 牧師
 pages:
 - 3
 heroImage: /images/newsletters/2018C/04-hero.jpg

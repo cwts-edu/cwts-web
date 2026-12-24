@@ -6,7 +6,6 @@ category: 牧者來鴻
 type: article
 authors:
 - name: 陳慶偉
-  title: 傳道
   displayName: 陳慶偉傳道
 pages:
 - 3

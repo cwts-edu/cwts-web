@@ -6,7 +6,7 @@ category: 專題文章
 type: article
 authors:
 - name: 曾祥新
-  title: 牧師/資深客座教授
+  displayName: 資深客座教授 曾祥新 牧師
 authorBio: 曾祥新牧師任教本院多年，去年底退休，現為資深客座教授。
 pages:
 - 3

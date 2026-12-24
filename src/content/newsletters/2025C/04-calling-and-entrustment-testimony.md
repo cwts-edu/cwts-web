@@ -6,7 +6,7 @@ category: 新生見證
 type: article
 authors:
 - name: 馮偉
-  title: 基督教聖工碩士新生
+  displayName: 基督教聖工碩士新生 馮偉
 pages:
 - 6
 heroImage: /images/newsletters/2025C/04-hero.jpg

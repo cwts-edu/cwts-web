@@ -6,7 +6,6 @@ category: 講台信息
 type: article
 authors:
 - name: 朱樂華
-  title: 牧師
   displayName: 朱樂華牧師
 authorBio: 朱樂華牧師，原來在大學做科研工作，後辭職進入神學院進修，從1986年起，在北美及歐洲多個華人教會服事，2015返美任三藩市真光浸信會及灣區基督教會顧問，並協助舊金山灣區一些教會事工。
 pages:

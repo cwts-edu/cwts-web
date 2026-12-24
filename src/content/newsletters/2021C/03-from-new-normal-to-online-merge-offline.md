@@ -7,8 +7,7 @@ category: 教牧園地
 type: article
 authors:
 - name: 程陽傑
-  title: 長老
-  affiliation: 基督之家第六家
+  displayName: 程陽傑長老（基督之家第六家）
 pages:
 - 5
 - 6

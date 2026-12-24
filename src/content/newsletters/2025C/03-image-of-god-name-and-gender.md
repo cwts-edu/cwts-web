@@ -7,7 +7,7 @@ category: 神學講堂
 type: article
 authors:
 - name: 吳羅瑜
-  title: 博士/基神資深客座教授
+  displayName: 基神資深客座教授 吳羅瑜 博士
 pages:
 - 4
 - 5

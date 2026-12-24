@@ -6,7 +6,7 @@ category: 新生見證
 type: article
 authors:
 - name: 曹馨竹
-  title: 2023年秋季入學道學碩士學生
+  displayName: 2023年秋季入學道學碩士學生 曹馨竹
 pages:
 - 10
 heroImage: /images/newsletters/2024A/07-hero.jpg

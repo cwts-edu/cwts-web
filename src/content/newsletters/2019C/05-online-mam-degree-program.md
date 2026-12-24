@@ -6,7 +6,7 @@ category: 課程推介
 type: article
 authors:
 - name: 蔡明謀
-  title: 教務主任/牧師
+  displayName: 教務主任 蔡明謀 牧師
 pages:
 - 7
 ---

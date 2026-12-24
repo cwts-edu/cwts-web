@@ -7,7 +7,6 @@ category: 牧場進深
 type: article
 authors:
 - name: 李雪誼
-  title: 牧師
   displayName: 李雪誼牧師
 authorBio: 作者係曙光基督教會牧師，基督工人神學院教牧學博士科2025年新生。
 pages:

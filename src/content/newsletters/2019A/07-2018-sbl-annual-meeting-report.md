@@ -6,7 +6,7 @@ category: 學術交流
 type: article
 authors:
 - name: 蔡明謀
-  title: 牧師
+  displayName: 蔡明謀 牧師
 pages:
 - 6
 ---

@@ -6,10 +6,9 @@ category: 教授分享
 type: article
 authors:
 - name: 蔡明謀
-  title: 牧師/新約神學教授
+  displayName: 新約神學教授 蔡明謀 牧師
 translators:
 - name: 蔡林為華
-  role: 師母翻譯
 authorBio: 作者蔡明謀牧師是本院新約神學教授。本文是他在會中的教導。由蔡林為華師母幫忙翻譯成中文。
 pages:
 - 4

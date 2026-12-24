@@ -6,11 +6,11 @@ category: 專題講座
 type: announcement
 speakers:
 - name: 林榮洪
-  title: 博士
+  displayName: 林榮洪 博士
 - name: 呂紹昌
-  title: 院長
+  displayName: 呂紹昌院長
 - name: 池峈鋒
-  title: 博士
+  displayName: 池峈鋒 博士
 pages:
 - 8
 ---

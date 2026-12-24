@@ -6,11 +6,9 @@ category: 院長的話
 type: article
 authors:
 - name: 蔡明謀
-  title: 院長/牧師/博士
   displayName: 院長蔡明謀牧師/博士
 translators:
 - name: 金甌
-  role: 譯
 pages:
 - 1
 - 2

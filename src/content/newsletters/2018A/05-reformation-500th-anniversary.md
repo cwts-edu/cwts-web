@@ -6,7 +6,7 @@ category: 專題報導
 type: article
 authors:
 - name: 吳羅瑜
-  title: 博士
+  displayName: 吳羅瑜 博士
 authorBio: 作者為基督工人神學院資深客座教授。
 pages:
 - 5

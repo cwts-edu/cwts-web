@@ -73,7 +73,6 @@
       "authors": [
         {
           "name": "蔡明謀",
-          "title": "院長/牧師/博士",
           "displayName": "院長蔡明謀牧師/博士"
         }
       ],
@@ -172,14 +171,12 @@
       "speakers": [
         {
           "name": "鄒永恆",
-          "title": "博士",
           "displayName": "鄒永恆博士"
         }
       ],
       "editors": [
         {
           "name": "金甌",
-          "role": "根據大會錄音整理",
           "displayName": "金甌姐妹"
         }
       ],
@@ -277,7 +274,7 @@
       "authors": [
         {
           "name": "錢澄",
-          "title": "博士"
+          "displayName": "錢澄 博士"
         }
       ],
       "translators": [
@@ -421,14 +418,12 @@
       "speakers": [
         {
           "name": "劉慈謙",
-          "title": "博士",
           "displayName": "劉慈謙博士"
         }
       ],
       "editors": [
         {
           "name": "金甌",
-          "role": "根據大會錄音整理",
           "displayName": "金甌姐妹"
         }
       ],
@@ -505,7 +500,6 @@
       "authors": [
         {
           "name": "羅一強",
-          "title": "博士/實踐神學助理教授",
           "displayName": "羅一強/博士 實踐神學助理教授"
         }
       ],
@@ -819,7 +813,6 @@
       "authors": [
         {
           "name": "歐雨虹",
-          "title": "博士/新約助理教授",
           "displayName": "歐雨虹/博士 新約助理教授"
         }
       ],
@@ -921,7 +914,6 @@
       "authors": [
         {
           "name": "池峈鋒",
-          "title": "博士/教務處主任/系統神學副教授",
           "displayName": "池峈鋒博士 教務處主任 系統神學副教授"
         }
       ],

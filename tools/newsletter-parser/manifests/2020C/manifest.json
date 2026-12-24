@@ -69,7 +69,6 @@
       "authors": [
         {
           "name": "呂紹昌",
-          "title": "院長",
           "displayName": "呂紹昌院長"
         }
       ],
@@ -203,7 +202,6 @@
       "authors": [
         {
           "name": "池峈鋒",
-          "title": "博士/系統神學教授",
           "displayName": "池峈鋒博士"
         }
       ],
@@ -754,7 +752,7 @@
       "authors": [
         {
           "name": "戴世順",
-          "title": "2020屆畢業生"
+          "displayName": "2020屆畢業生 戴世順"
         }
       ],
       "speakers": [],

@@ -6,10 +6,9 @@ category: 感恩餐會
 type: article
 speakers:
 - name: 呂紹昌
-  title: 牧師/博士/基神榮譽院長
+  displayName: 呂紹昌牧師/博士/基神榮譽院長
 editors:
 - name: 倪國旭
-  role: 整理
 pages:
 - 3
 heroImage: /images/newsletters/2025C/02-hero.jpg

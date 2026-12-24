@@ -6,7 +6,6 @@ category: BABC集萃
 type: article
 authors:
 - name: 羅一強
-  title: 博士/實踐神學助理教授
   displayName: 羅一強/博士 實踐神學助理教授
 pages:
 - 7

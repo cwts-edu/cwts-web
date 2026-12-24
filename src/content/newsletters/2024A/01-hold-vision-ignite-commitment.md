@@ -6,7 +6,6 @@ category: 50週年慶
 type: article
 authors:
 - name: 蔡明謀
-  title: 院長/牧師
   displayName: 院長蔡明謀牧師
 pages:
 - 1

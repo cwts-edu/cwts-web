@@ -66,7 +66,6 @@
       "authors": [
         {
           "name": "呂紹昌",
-          "title": "院長",
           "displayName": "呂紹昌院長"
         }
       ],
@@ -198,8 +197,7 @@
       "authors": [
         {
           "name": "焦惠東",
-          "title": "長老",
-          "affiliation": "聖荷西基督徒會堂"
+          "displayName": "聖荷西基督徒會堂 焦惠東 長老"
         }
       ],
       "speakers": [],
@@ -295,7 +293,6 @@
       "authors": [
         {
           "name": "蔡明謀",
-          "title": "基神教務主任/牧師",
           "displayName": "基神教務主任蔡明謀牧師"
         }
       ],
@@ -407,7 +404,7 @@
       "authors": [
         {
           "name": "鄧芳屏",
-          "title": "基神拓展部副主任"
+          "displayName": "基神拓展部鄧芳屏副主任"
         }
       ],
       "speakers": [],

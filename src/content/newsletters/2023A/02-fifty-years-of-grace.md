@@ -7,7 +7,6 @@ category: 建院五十周年紀念
 type: article
 authors:
 - name: 呂紹昌
-  title: 榮譽院長/牧師
   displayName: 榮譽院長呂紹昌牧師
 pages:
 - 4

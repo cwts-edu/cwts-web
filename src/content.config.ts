@@ -140,9 +140,6 @@ const menu = defineCollection({
 const contributorSchema = z.object({
   name: z.string(),
   displayName: z.string().optional(),
-  title: z.string().optional(),
-  affiliation: z.string().optional(),
-  role: z.string().optional(),
 });
 
 const newsletterIssues = defineCollection({

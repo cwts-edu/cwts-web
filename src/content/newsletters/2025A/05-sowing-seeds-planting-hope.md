@@ -6,11 +6,9 @@ category: BABC2025
 type: article
 authors:
 - name: Lawrence Ko
-  title: 牧師
   displayName: Lawrence Ko牧師
 translators:
 - name: 曹馨竹
-  role: 翻譯
   displayName: 曹馨竹姐妹
 pages:
 - 6

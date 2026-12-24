@@ -6,7 +6,7 @@ category: BABC2025
 type: article
 speakers:
 - name: Craig Ott
-  title: Dr.
+  displayName: Dr. Craig Ott
 pages:
 - 3
 heroImage: /images/newsletters/2025A/02-hero.jpg

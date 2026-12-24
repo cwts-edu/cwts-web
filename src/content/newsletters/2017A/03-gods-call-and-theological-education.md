@@ -6,7 +6,7 @@ category: 個人見證
 type: article
 authors:
 - name: 池峈鋒
-  title: 博士
+  displayName: 池峈鋒 博士
 pages:
 - 4
 - 5

@@ -6,7 +6,7 @@ category: 新生見證
 type: article
 authors:
 - name: 王騰
-  title: 2024秋季MTE新生
+  displayName: 2024秋季MTE新生 王騰
 pages:
 - 10
 heroImage: /images/newsletters/2025A/09-hero.jpg

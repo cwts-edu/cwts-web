@@ -66,7 +66,6 @@
       "authors": [
         {
           "name": "呂紹昌",
-          "title": "院長",
           "displayName": "呂紹昌院長"
         }
       ],
@@ -189,7 +188,7 @@
       "speakers": [
         {
           "name": "唐崇榮",
-          "title": "牧師"
+          "displayName": "唐崇榮 牧師"
         }
       ],
       "translators": [],

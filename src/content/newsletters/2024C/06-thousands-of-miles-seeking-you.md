@@ -6,7 +6,6 @@ category: 新生見證
 type: article
 authors:
 - name: 倪國旭
-  title: 神學碩士學位新生
   displayName: 倪國旭 神學碩士學位新生
 pages:
 - 7

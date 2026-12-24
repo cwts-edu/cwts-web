@@ -8,7 +8,6 @@ type: article
 speakers:
 - name: Ted Hahs
   displayName: Ted Hahs, Strategic Indigenous Missions
-  affiliation: Strategic Indigenous Missions
 pages:
 - 5
 heroImage: /images/newsletters/2022B/03-hero.jpg

@@ -6,7 +6,7 @@ category: 本期專文
 type: article
 authors:
 - name: 陳濟民
-  title: 博士/牧師
+  displayName: 陳濟民 博士/牧師
 pages:
 - 2
 - 3

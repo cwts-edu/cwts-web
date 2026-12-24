@@ -68,7 +68,7 @@
       "authors": [
         {
           "name": "呂紹昌",
-          "title": "院長"
+          "displayName": "院長 呂紹昌"
         }
       ],
       "pages": [
@@ -164,7 +164,7 @@
       "authors": [
         {
           "name": "呂紹昌",
-          "title": "牧師"
+          "displayName": "呂紹昌 牧師"
         }
       ],
       "pages": [
@@ -288,7 +288,7 @@
       "authors": [
         {
           "name": "鄒發森",
-          "title": "拓展部副主任"
+          "displayName": "拓展部副主任 鄒發森"
         }
       ],
       "pages": [
@@ -361,13 +361,12 @@
       "authors": [
         {
           "name": "蔡明謀",
-          "title": "牧師/新約神學教授"
+          "displayName": "新約神學教授 蔡明謀 牧師"
         }
       ],
       "translators": [
         {
-          "name": "蔡林為華",
-          "role": "師母翻譯"
+          "name": "蔡林為華"
         }
       ],
       "pages": [

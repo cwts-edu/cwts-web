@@ -6,7 +6,6 @@ category: 畢業典禮
 type: article
 authors:
 - name: 周功和
-  title: 牧師
   displayName: 周功和牧師
 pages:
 - 1

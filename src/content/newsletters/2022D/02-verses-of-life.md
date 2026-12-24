@@ -6,7 +6,6 @@ category: 教授園地
 type: article
 authors:
 - name: 劉浩宇
-  title: 博士
   displayName: 劉浩宇博士
 authorBio: 劉浩宇博士，基神實踐神學副教授，主授：宣教、佈道和教育。劉博士在西南浸信神學院獲得道學碩士後，在Biola大學獲得哲學博士。他的研究包括跨文化教育，佛教道教徒的宗教身份和本土化宣教策略。他曾在新加坡的教育部，Biola大學，Concordia Chicago大學，Raffles 基督國際學校 (印尼)，和William Carey 國際大學擔任教職，也在南加州及新加坡不同的教會以國語和英語服事講台。
 pages:

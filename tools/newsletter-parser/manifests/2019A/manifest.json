@@ -13,20 +13,50 @@
     "annualBudget": "$1,487,836",
     "period": "2018年1至11月財務報告",
     "items": [
-      { "label": "收入", "amount": "$1,305,301.00" },
-      { "label": "支出", "amount": "$1,212,651.00" },
-      { "label": "結餘", "amount": "$92,650.00" }
+      {
+        "label": "收入",
+        "amount": "$1,305,301.00"
+      },
+      {
+        "label": "支出",
+        "amount": "$1,212,651.00"
+      },
+      {
+        "label": "結餘",
+        "amount": "$92,650.00"
+      }
     ],
-    "sourceBlocks": ["p7_b10", "p7_b12", "p7_b13", "p7_b14", "p7_b15"]
+    "sourceBlocks": [
+      "p7_b10",
+      "p7_b12",
+      "p7_b13",
+      "p7_b14",
+      "p7_b15"
+    ]
   },
   "boardOfDirectors": {
     "year": 2019,
     "officers": [
-      { "role": "主席", "name": "孫雅各牧師" },
-      { "role": "榮譽主席", "name": "陳道明牧師" },
-      { "role": "副主席", "name": "鄭欽炎牧師" },
-      { "role": "文書", "name": "宋仲虎先生" },
-      { "role": "財政", "name": "方潤生先生" }
+      {
+        "role": "主席",
+        "name": "孫雅各牧師"
+      },
+      {
+        "role": "榮譽主席",
+        "name": "陳道明牧師"
+      },
+      {
+        "role": "副主席",
+        "name": "鄭欽炎牧師"
+      },
+      {
+        "role": "文書",
+        "name": "宋仲虎先生"
+      },
+      {
+        "role": "財政",
+        "name": "方潤生先生"
+      }
     ],
     "members": [
       "黃呈松博士",
@@ -43,55 +73,188 @@
       "category": "新年異象",
       "title": "神正在攪動鷹巢",
       "authors": [
-        { "name": "呂紹昌", "title": "院長" }
+        {
+          "name": "呂紹昌",
+          "displayName": "院長 呂紹昌"
+        }
       ],
-      "pages": [1, 2],
+      "pages": [
+        1,
+        2
+      ],
       "heroImage": {
         "image": "p1_img04",
         "alt": "呂紹昌院長"
       },
-      "metadataBlocks": ["p1_b05", "p1_b08", "p2_b01"],
+      "metadataBlocks": [
+        "p1_b05",
+        "p1_b08",
+        "p2_b01"
+      ],
       "flow": [
-        { "block": "p1_b10", "role": "dropcap" },
-        { "block": "p1_b11", "role": "lead" },
-        { "block": "p1_b14", "role": "lead" },
-        { "block": "p1_b16", "role": "lead" },
-        { "block": "p1_b21", "role": "lead" },
-        { "block": "p1_b23", "role": "lead" },
-        { "block": "p1_b26", "role": "lead" },
-        { "block": "p1_b32", "role": "lead" },
-        { "block": "p1_b34", "role": "lead" },
-        { "block": "p1_b12", "role": "lead" },
-        { "block": "p1_b17", "role": "lead" },
-        { "block": "p1_b22", "role": "lead" },
-        { "block": "p1_b24", "role": "lead" },
-        { "block": "p1_b27", "role": "lead" },
-        { "block": "p1_b33", "role": "lead" },
-        { "block": "p1_b35", "role": "lead" },
-        { "block": "p1_b37", "role": "heading", "level": 2 },
-        { "block": "p1_b42", "role": "body" },
-        { "block": "p1_b46", "role": "body" },
-        { "block": "p1_b52", "role": "body" },
-        { "block": "p1_b57", "role": "body" },
-        { "block": "p1_b38", "role": "body" },
-        { "block": "p1_b45", "role": "body" },
-        { "block": "p1_b48", "role": "heading", "level": 2 },
-        { "block": "p1_b50", "role": "body" },
-        { "block": "p1_b53", "role": "body" },
-        { "block": "p2_b02", "role": "body" },
-        { "block": "p2_b09", "role": "body" },
-        { "block": "p2_b12", "role": "body" },
-        { "block": "p2_b03", "role": "body" },
-        { "block": "p2_b05", "role": "body" },
-        { "block": "p2_b07", "role": "heading", "level": 2 },
-        { "block": "p2_b08", "role": "body" },
-        { "block": "p2_b10", "role": "body" },
-        { "block": "p2_b13", "role": "body" },
-        { "block": "p2_b15", "role": "body" },
-        { "block": "p2_b04", "role": "body" },
-        { "block": "p2_b06", "role": "body" },
-        { "block": "p2_b11", "role": "body" },
-        { "block": "p2_b14", "role": "body" }
+        {
+          "block": "p1_b10",
+          "role": "dropcap"
+        },
+        {
+          "block": "p1_b11",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b14",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b16",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b21",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b23",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b26",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b32",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b34",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b12",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b17",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b22",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b24",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b27",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b33",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b35",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b37",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p1_b42",
+          "role": "body"
+        },
+        {
+          "block": "p1_b46",
+          "role": "body"
+        },
+        {
+          "block": "p1_b52",
+          "role": "body"
+        },
+        {
+          "block": "p1_b57",
+          "role": "body"
+        },
+        {
+          "block": "p1_b38",
+          "role": "body"
+        },
+        {
+          "block": "p1_b45",
+          "role": "body"
+        },
+        {
+          "block": "p1_b48",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p1_b50",
+          "role": "body"
+        },
+        {
+          "block": "p1_b53",
+          "role": "body"
+        },
+        {
+          "block": "p2_b02",
+          "role": "body"
+        },
+        {
+          "block": "p2_b09",
+          "role": "body"
+        },
+        {
+          "block": "p2_b12",
+          "role": "body"
+        },
+        {
+          "block": "p2_b03",
+          "role": "body"
+        },
+        {
+          "block": "p2_b05",
+          "role": "body"
+        },
+        {
+          "block": "p2_b07",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p2_b08",
+          "role": "body"
+        },
+        {
+          "block": "p2_b10",
+          "role": "body"
+        },
+        {
+          "block": "p2_b13",
+          "role": "body"
+        },
+        {
+          "block": "p2_b15",
+          "role": "body"
+        },
+        {
+          "block": "p2_b04",
+          "role": "body"
+        },
+        {
+          "block": "p2_b06",
+          "role": "body"
+        },
+        {
+          "block": "p2_b11",
+          "role": "body"
+        },
+        {
+          "block": "p2_b14",
+          "role": "body"
+        }
       ]
     },
     {
@@ -101,32 +264,94 @@
       "category": "人物專訪",
       "title": "認識神之美麗 對抗世俗化侵襲",
       "authors": [],
-      "pages": [3],
+      "pages": [
+        3
+      ],
       "heroImage": {
         "image": "p3_img02",
         "alt": "范甘麥倫博士 (Willem A. VanGemeren)"
       },
-      "metadataBlocks": ["p3_b03", "p3_b11"],
+      "metadataBlocks": [
+        "p3_b03",
+        "p3_b11"
+      ],
       "flow": [
-        { "block": "p3_b01", "role": "dropcap" },
-        { "block": "p3_b02", "role": "lead" },
-        { "block": "p3_b04", "role": "lead" },
-        { "block": "p3_b05", "role": "lead" },
-        { "block": "p3_b06", "role": "lead" },
-        { "block": "p3_b07", "role": "lead" },
-        { "block": "p3_b08", "role": "lead" },
-        { "block": "p3_b09", "role": "lead" },
-        { "block": "p3_b10", "role": "lead" },
-        { "block": "p3_b12", "role": "body" },
-        { "block": "p3_b16", "role": "body" },
-        { "block": "p3_b19", "role": "body" },
-        { "block": "p3_b21", "role": "body" },
-        { "block": "p3_b13", "role": "body" },
-        { "block": "p3_b15", "role": "body" },
-        { "block": "p3_b17", "role": "body" },
-        { "block": "p3_b20", "role": "body" },
-        { "block": "p3_b14", "role": "body" },
-        { "block": "p3_b18", "role": "body" }
+        {
+          "block": "p3_b01",
+          "role": "dropcap"
+        },
+        {
+          "block": "p3_b02",
+          "role": "lead"
+        },
+        {
+          "block": "p3_b04",
+          "role": "lead"
+        },
+        {
+          "block": "p3_b05",
+          "role": "lead"
+        },
+        {
+          "block": "p3_b06",
+          "role": "lead"
+        },
+        {
+          "block": "p3_b07",
+          "role": "lead"
+        },
+        {
+          "block": "p3_b08",
+          "role": "lead"
+        },
+        {
+          "block": "p3_b09",
+          "role": "lead"
+        },
+        {
+          "block": "p3_b10",
+          "role": "lead"
+        },
+        {
+          "block": "p3_b12",
+          "role": "body"
+        },
+        {
+          "block": "p3_b16",
+          "role": "body"
+        },
+        {
+          "block": "p3_b19",
+          "role": "body"
+        },
+        {
+          "block": "p3_b21",
+          "role": "body"
+        },
+        {
+          "block": "p3_b13",
+          "role": "body"
+        },
+        {
+          "block": "p3_b15",
+          "role": "body"
+        },
+        {
+          "block": "p3_b17",
+          "role": "body"
+        },
+        {
+          "block": "p3_b20",
+          "role": "body"
+        },
+        {
+          "block": "p3_b14",
+          "role": "body"
+        },
+        {
+          "block": "p3_b18",
+          "role": "body"
+        }
       ]
     },
     {
@@ -136,24 +361,60 @@
       "category": "新生見證",
       "title": "主啊，求祢使用",
       "authors": [
-        { "name": "葉錫光" }
+        {
+          "name": "葉錫光"
+        }
       ],
-      "pages": [4],
+      "pages": [
+        4
+      ],
       "heroImage": {
         "image": "p4_img02",
         "alt": "葉錫光同學一家"
       },
-      "metadataBlocks": ["p4_b01", "p4_b02", "p4_b03"],
+      "metadataBlocks": [
+        "p4_b01",
+        "p4_b02",
+        "p4_b03"
+      ],
       "flow": [
-        { "block": "p4_b04", "role": "body" },
-        { "block": "p4_b08", "role": "body" },
-        { "block": "p4_b05", "role": "body" },
-        { "block": "p4_b09", "role": "body" },
-        { "block": "p4_b10", "role": "body" },
-        { "block": "p4_b06", "role": "body" },
-        { "block": "p4_b07", "role": "body" },
-        { "block": "p4_b11", "role": "body" },
-        { "image": "p4_img02", "caption_block": "p4_b12", "alt": "葉錫光同學一家" }
+        {
+          "block": "p4_b04",
+          "role": "body"
+        },
+        {
+          "block": "p4_b08",
+          "role": "body"
+        },
+        {
+          "block": "p4_b05",
+          "role": "body"
+        },
+        {
+          "block": "p4_b09",
+          "role": "body"
+        },
+        {
+          "block": "p4_b10",
+          "role": "body"
+        },
+        {
+          "block": "p4_b06",
+          "role": "body"
+        },
+        {
+          "block": "p4_b07",
+          "role": "body"
+        },
+        {
+          "block": "p4_b11",
+          "role": "body"
+        },
+        {
+          "image": "p4_img02",
+          "caption_block": "p4_b12",
+          "alt": "葉錫光同學一家"
+        }
       ]
     },
     {
@@ -162,11 +423,25 @@
       "type": "announcement",
       "category": "課程信息",
       "title": "2019年春季學期課程",
-      "pages": [4],
-      "metadataBlocks": ["p4_b13", "p4_b14"],
+      "pages": [
+        4
+      ],
+      "metadataBlocks": [
+        "p4_b13",
+        "p4_b14"
+      ],
       "flow": [
         {
-          "page_crop": { "page": 4, "rect": [50, 642, 620, 770], "dpi": 220 },
+          "page_crop": {
+            "page": 4,
+            "rect": [
+              50,
+              642,
+              620,
+              770
+            ],
+            "dpi": 220
+          },
           "filename": "04-spring-courses.png",
           "alt": "2019年春季學期課程"
         }
@@ -180,28 +455,75 @@
       "title": "準師母甘嘗“神學苦”",
       "subtitle": "人心籌算自己的道路；惟耶和華指引他的腳步。箴言16:9",
       "authors": [
-        { "name": "歐娜" }
+        {
+          "name": "歐娜"
+        }
       ],
-      "pages": [5],
+      "pages": [
+        5
+      ],
       "heroImage": {
         "image": "p5_img04",
         "alt": "歐娜同學一家"
       },
-      "metadataBlocks": ["p5_b01", "p5_b02", "p5_b03"],
+      "metadataBlocks": [
+        "p5_b01",
+        "p5_b02",
+        "p5_b03"
+      ],
       "flow": [
-        { "block": "p5_b04", "role": "body" },
-        { "block": "p5_b07", "role": "body" },
-        { "block": "p5_b10", "role": "body" },
-        { "block": "p5_b13", "role": "body" },
-        { "block": "p5_b15", "role": "body" },
-        { "block": "p5_b16", "role": "body" },
-        { "block": "p5_b05", "role": "body" },
-        { "block": "p5_b09", "role": "body" },
-        { "block": "p5_b12", "role": "body" },
-        { "block": "p5_b06", "role": "body" },
-        { "block": "p5_b08", "role": "body" },
-        { "block": "p5_b11", "role": "body" },
-        { "block": "p5_b14", "role": "body" }
+        {
+          "block": "p5_b04",
+          "role": "body"
+        },
+        {
+          "block": "p5_b07",
+          "role": "body"
+        },
+        {
+          "block": "p5_b10",
+          "role": "body"
+        },
+        {
+          "block": "p5_b13",
+          "role": "body"
+        },
+        {
+          "block": "p5_b15",
+          "role": "body"
+        },
+        {
+          "block": "p5_b16",
+          "role": "body"
+        },
+        {
+          "block": "p5_b05",
+          "role": "body"
+        },
+        {
+          "block": "p5_b09",
+          "role": "body"
+        },
+        {
+          "block": "p5_b12",
+          "role": "body"
+        },
+        {
+          "block": "p5_b06",
+          "role": "body"
+        },
+        {
+          "block": "p5_b08",
+          "role": "body"
+        },
+        {
+          "block": "p5_b11",
+          "role": "body"
+        },
+        {
+          "block": "p5_b14",
+          "role": "body"
+        }
       ]
     },
     {
@@ -211,17 +533,44 @@
       "category": "學術交流",
       "title": "2018年度ETS研討大會概覽",
       "authors": [
-        { "name": "賴可中", "title": "牧師" }
+        {
+          "name": "賴可中",
+          "displayName": "賴可中 牧師"
+        }
       ],
-      "pages": [6],
-      "metadataBlocks": ["p6_b01", "p6_b02", "p6_b03"],
+      "pages": [
+        6
+      ],
+      "metadataBlocks": [
+        "p6_b01",
+        "p6_b02",
+        "p6_b03"
+      ],
       "flow": [
-        { "block": "p6_b04", "role": "body" },
-        { "block": "p6_b08", "role": "body" },
-        { "block": "p6_b05", "role": "body" },
-        { "block": "p6_b09", "role": "body" },
-        { "block": "p6_b06", "role": "body" },
-        { "block": "p6_b07", "role": "body" }
+        {
+          "block": "p6_b04",
+          "role": "body"
+        },
+        {
+          "block": "p6_b08",
+          "role": "body"
+        },
+        {
+          "block": "p6_b05",
+          "role": "body"
+        },
+        {
+          "block": "p6_b09",
+          "role": "body"
+        },
+        {
+          "block": "p6_b06",
+          "role": "body"
+        },
+        {
+          "block": "p6_b07",
+          "role": "body"
+        }
       ]
     },
     {
@@ -231,19 +580,51 @@
       "category": "學術交流",
       "title": "2018年度SBL年會參會報告",
       "authors": [
-        { "name": "蔡明謀", "title": "牧師" }
+        {
+          "name": "蔡明謀",
+          "displayName": "蔡明謀 牧師"
+        }
       ],
-      "pages": [6],
-      "metadataBlocks": ["p6_b10", "p6_b11"],
+      "pages": [
+        6
+      ],
+      "metadataBlocks": [
+        "p6_b10",
+        "p6_b11"
+      ],
       "flow": [
-        { "block": "p6_b12", "role": "body" },
-        { "block": "p6_b16", "role": "body" },
-        { "block": "p6_b18", "role": "body" },
-        { "block": "p6_b13", "role": "body" },
-        { "block": "p6_b17", "role": "body" },
-        { "block": "p6_b14", "role": "body" },
-        { "block": "p6_b15", "role": "body" },
-        { "block": "p6_b19", "role": "body" }
+        {
+          "block": "p6_b12",
+          "role": "body"
+        },
+        {
+          "block": "p6_b16",
+          "role": "body"
+        },
+        {
+          "block": "p6_b18",
+          "role": "body"
+        },
+        {
+          "block": "p6_b13",
+          "role": "body"
+        },
+        {
+          "block": "p6_b17",
+          "role": "body"
+        },
+        {
+          "block": "p6_b14",
+          "role": "body"
+        },
+        {
+          "block": "p6_b15",
+          "role": "body"
+        },
+        {
+          "block": "p6_b19",
+          "role": "body"
+        }
       ]
     },
     {
@@ -252,20 +633,53 @@
       "type": "gallery",
       "category": "學院動態",
       "title": "45周年感恩餐會回顧",
-      "pages": [7],
+      "pages": [
+        7
+      ],
       "heroImage": {
         "image": "p7_img04",
         "alt": "會前敬拜讚美"
       },
-      "metadataBlocks": ["p7_b01", "p7_b02"],
+      "metadataBlocks": [
+        "p7_b01",
+        "p7_b02"
+      ],
       "flow": [
-        { "image": "p7_img04", "caption_block": "p7_b03", "alt": "會前敬拜讚美" },
-        { "image": "p7_img08", "caption_block": "p7_b05", "alt": "院長講話" },
-        { "image": "p7_img05", "caption_block": "p7_b04", "alt": "快樂同工" },
-        { "image": "p7_img06", "caption_block": "p7_b06", "alt": "學生會弟兄組" },
-        { "image": "p7_img07", "caption_block": "p7_b07", "alt": "基督三家詩班獻唱" },
-        { "image": "p7_img02", "caption_block": "p7_b08", "alt": "學院歷任院長董事歡聚一堂" },
-        { "image": "p7_img03", "caption_block": "p7_b16", "alt": "餐前禱告" }
+        {
+          "image": "p7_img04",
+          "caption_block": "p7_b03",
+          "alt": "會前敬拜讚美"
+        },
+        {
+          "image": "p7_img08",
+          "caption_block": "p7_b05",
+          "alt": "院長講話"
+        },
+        {
+          "image": "p7_img05",
+          "caption_block": "p7_b04",
+          "alt": "快樂同工"
+        },
+        {
+          "image": "p7_img06",
+          "caption_block": "p7_b06",
+          "alt": "學生會弟兄組"
+        },
+        {
+          "image": "p7_img07",
+          "caption_block": "p7_b07",
+          "alt": "基督三家詩班獻唱"
+        },
+        {
+          "image": "p7_img02",
+          "caption_block": "p7_b08",
+          "alt": "學院歷任院長董事歡聚一堂"
+        },
+        {
+          "image": "p7_img03",
+          "caption_block": "p7_b16",
+          "alt": "餐前禱告"
+        }
       ]
     },
     {
@@ -274,57 +688,196 @@
       "type": "announcement",
       "category": "奉獻支持",
       "title": "奉獻支持",
-      "pages": [7],
-      "metadataBlocks": ["p7_b09"],
+      "pages": [
+        7
+      ],
+      "metadataBlocks": [
+        "p7_b09"
+      ],
       "flow": [
-        { "block": "p7_b11", "role": "body" }
+        {
+          "block": "p7_b11",
+          "role": "body"
+        }
       ]
     }
   ],
   "excluded_blocks": [
-    { "block": "p1_b01", "reason": "masthead" },
-    { "block": "p1_b02", "reason": "masthead_date" },
-    { "block": "p1_b03", "reason": "masthead" },
-    { "block": "p1_b04", "reason": "masthead" },
-    { "block": "p1_b06", "reason": "motto" },
-    { "block": "p1_b07", "reason": "ats_badge" },
-    { "block": "p1_b09", "reason": "ats_badge" },
-    { "block": "p1_b13", "reason": "printed_toc" },
-    { "block": "p1_b15", "reason": "printed_toc" },
-    { "block": "p1_b18", "reason": "printed_toc" },
-    { "block": "p1_b19", "reason": "printed_toc" },
-    { "block": "p1_b20", "reason": "printed_toc" },
-    { "block": "p1_b25", "reason": "printed_toc" },
-    { "block": "p1_b28", "reason": "printed_toc" },
-    { "block": "p1_b29", "reason": "printed_toc" },
-    { "block": "p1_b30", "reason": "printed_toc" },
-    { "block": "p1_b31", "reason": "printed_toc" },
-    { "block": "p1_b36", "reason": "board_list" },
-    { "block": "p1_b39", "reason": "board_list" },
-    { "block": "p1_b40", "reason": "board_list" },
-    { "block": "p1_b41", "reason": "board_list" },
-    { "block": "p1_b43", "reason": "board_list" },
-    { "block": "p1_b44", "reason": "board_list" },
-    { "block": "p1_b47", "reason": "board_list" },
-    { "block": "p1_b49", "reason": "board_list" },
-    { "block": "p1_b51", "reason": "board_list" },
-    { "block": "p1_b54", "reason": "colophon" },
-    { "block": "p1_b55", "reason": "colophon" },
-    { "block": "p1_b56", "reason": "colophon" },
-    { "block": "p2_b16", "reason": "page_number" },
-    { "block": "p2_b17", "reason": "page_number" },
-    { "block": "p3_b22", "reason": "page_number" },
-    { "block": "p4_b15", "reason": "rendered_as_table_image" },
-    { "block": "p4_b16", "reason": "rendered_as_table_image" },
-    { "block": "p4_b17", "reason": "rendered_as_table_image" },
-    { "block": "p4_b18", "reason": "rendered_as_table_image" },
-    { "block": "p4_b19", "reason": "page_number" },
-    { "block": "p5_b17", "reason": "page_number" },
-    { "block": "p6_b20", "reason": "page_number" },
-    { "block": "p7_b17", "reason": "page_number" },
-    { "block": "p8_b01", "reason": "back_cover_mailer" },
-    { "block": "p8_b02", "reason": "back_cover_mailer" },
-    { "block": "p8_b03", "reason": "back_cover_mailer" },
-    { "block": "p8_b04", "reason": "back_cover_mailer" }
+    {
+      "block": "p1_b01",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b02",
+      "reason": "masthead_date"
+    },
+    {
+      "block": "p1_b03",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b04",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b06",
+      "reason": "motto"
+    },
+    {
+      "block": "p1_b07",
+      "reason": "ats_badge"
+    },
+    {
+      "block": "p1_b09",
+      "reason": "ats_badge"
+    },
+    {
+      "block": "p1_b13",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b15",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b18",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b19",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b20",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b25",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b28",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b29",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b30",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b31",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b36",
+      "reason": "board_list"
+    },
+    {
+      "block": "p1_b39",
+      "reason": "board_list"
+    },
+    {
+      "block": "p1_b40",
+      "reason": "board_list"
+    },
+    {
+      "block": "p1_b41",
+      "reason": "board_list"
+    },
+    {
+      "block": "p1_b43",
+      "reason": "board_list"
+    },
+    {
+      "block": "p1_b44",
+      "reason": "board_list"
+    },
+    {
+      "block": "p1_b47",
+      "reason": "board_list"
+    },
+    {
+      "block": "p1_b49",
+      "reason": "board_list"
+    },
+    {
+      "block": "p1_b51",
+      "reason": "board_list"
+    },
+    {
+      "block": "p1_b54",
+      "reason": "colophon"
+    },
+    {
+      "block": "p1_b55",
+      "reason": "colophon"
+    },
+    {
+      "block": "p1_b56",
+      "reason": "colophon"
+    },
+    {
+      "block": "p2_b16",
+      "reason": "page_number"
+    },
+    {
+      "block": "p2_b17",
+      "reason": "page_number"
+    },
+    {
+      "block": "p3_b22",
+      "reason": "page_number"
+    },
+    {
+      "block": "p4_b15",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p4_b16",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p4_b17",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p4_b18",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p4_b19",
+      "reason": "page_number"
+    },
+    {
+      "block": "p5_b17",
+      "reason": "page_number"
+    },
+    {
+      "block": "p6_b20",
+      "reason": "page_number"
+    },
+    {
+      "block": "p7_b17",
+      "reason": "page_number"
+    },
+    {
+      "block": "p8_b01",
+      "reason": "back_cover_mailer"
+    },
+    {
+      "block": "p8_b02",
+      "reason": "back_cover_mailer"
+    },
+    {
+      "block": "p8_b03",
+      "reason": "back_cover_mailer"
+    },
+    {
+      "block": "p8_b04",
+      "reason": "back_cover_mailer"
+    }
   ]
 }

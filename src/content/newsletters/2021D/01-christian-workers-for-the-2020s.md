@@ -6,7 +6,6 @@ category: 院長的話
 type: article
 authors:
 - name: 蔡明謀
-  title: 院長
   displayName: 蔡明謀院長
 pages:
 - 2

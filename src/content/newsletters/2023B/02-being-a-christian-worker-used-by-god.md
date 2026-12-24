@@ -6,7 +6,6 @@ category: 牧者園地
 type: article
 authors:
 - name: 葉裕波
-  title: 牧師
   displayName: 葉裕波牧師
 pages:
 - 3

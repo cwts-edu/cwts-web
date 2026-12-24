@@ -6,7 +6,6 @@ category: 新生見證
 type: article
 authors:
 - name: 邱維貞
-  title: 聖經研究碩士學位新生
   displayName: 邱維貞姐妹
 pages:
 - 6

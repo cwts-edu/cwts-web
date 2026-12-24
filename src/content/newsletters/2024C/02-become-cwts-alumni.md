@@ -6,7 +6,6 @@ category: 校友動態
 type: article
 authors:
 - name: 曾逸川
-  title: 牧師/校友及教會關係主任/院牧
   displayName: 曾逸川牧師 校友及教會關係主任/院牧
 pages:
 - 3

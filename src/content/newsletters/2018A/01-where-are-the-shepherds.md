@@ -6,7 +6,7 @@ category: 院長的話
 type: article
 authors:
 - name: 呂紹昌
-  title: 院長
+  displayName: 院長 呂紹昌
 pages:
 - 1
 - 2

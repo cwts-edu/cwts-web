@@ -6,10 +6,9 @@ category: 神學講堂
 type: article
 speakers:
 - name: Carmen Joy Imes
-  title: 博士
+  displayName: Carmen Joy Imes 博士
 editors:
 - name: 金甌
-  role: 整理
 pages:
 - 3
 heroImage: /images/newsletters/2025B/02-hero.jpg

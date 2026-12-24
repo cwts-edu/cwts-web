@@ -6,7 +6,7 @@ category: 新生見證
 type: article
 authors:
 - name: 匿名
-  title: 作者因服事原因匿名
+  displayName: 作者因服事原因匿名
 pages:
 - 5
 ---

@@ -7,7 +7,6 @@ category: 牧場進深
 type: article
 authors:
 - name: 羅一強
-  title: 牧師/博士
   displayName: 羅一強牧師/博士
 authorBio: 作者係基督工人神學院教牧學博士科主任。
 pages:

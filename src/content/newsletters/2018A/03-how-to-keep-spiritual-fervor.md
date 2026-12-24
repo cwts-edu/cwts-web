@@ -6,7 +6,7 @@ category: 專題文章
 type: article
 authors:
 - name: 葉裕波
-  title: 副院長/牧師
+  displayName: 副院長 葉裕波 牧師
 authorBio: 作者為基督工人神學院副院長、舊約副教授。
 pages:
 - 3

@@ -6,11 +6,9 @@ category: BABC2025
 type: article
 authors:
 - name: Nick Wu
-  title: 弟兄
   displayName: Nick Wu弟兄
 translators:
 - name: 曹馨竹
-  role: 翻譯
   displayName: 曹馨竹姐妹
 pages:
 - 7
