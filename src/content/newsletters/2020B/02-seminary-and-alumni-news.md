@@ -3,7 +3,7 @@ title: 學院/校友動態
 issue: 2020B
 order: 2
 category: 學院/校友動態
-type: news
+type: announcement
 pages:
 - 2
 ---

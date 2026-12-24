@@ -3,7 +3,7 @@ title: 基神8～10月大事記
 issue: 2025B
 order: 6
 category: 基神大事記
-type: events
+type: announcement
 pages:
 - 7
 heroImage: /images/newsletters/2025B/06-hero.jpg

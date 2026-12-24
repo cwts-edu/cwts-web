@@ -3,7 +3,7 @@ title: 宗教改革講座：十六世紀改教運動風雲
 issue: 2017D
 order: 12
 category: 專題講座
-type: event
+type: announcement
 speakers:
 - name: 林榮洪
   title: 博士

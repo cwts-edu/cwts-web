@@ -31,7 +31,7 @@
     {
       "order": 1,
       "slug": "pure-and-undivided-heart",
-      "type": "article",
+      "type": "article", // "article" | "gallery" | "announcement" | "courses"
       "category": "院長的話",
       "title": "純一清潔的心",
       "subtitle": "Optional subtitle",

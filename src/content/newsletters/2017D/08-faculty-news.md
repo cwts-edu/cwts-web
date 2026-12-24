@@ -3,7 +3,7 @@ title: 教授動態
 issue: 2017D
 order: 8
 category: 教授動態
-type: news
+type: announcement
 pages:
 - 7
 ---

@@ -3,7 +3,7 @@ title: 校友動態
 issue: 2017D
 order: 9
 category: 校友動態
-type: news
+type: announcement
 pages:
 - 7
 ---

@@ -3,7 +3,7 @@ title: 學院動態
 issue: 2021A
 order: 3
 category: 學院動態
-type: news
+type: announcement
 pages:
 - 5
 - 6

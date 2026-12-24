@@ -3,7 +3,7 @@ title: 校友動態
 issue: 2018A
 order: 6
 category: 校友動態
-type: news
+type: announcement
 pages:
 - 6
 ---

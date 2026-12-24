@@ -3,7 +3,7 @@ title: 學院動態
 issue: 2021B
 order: 4
 category: 學院動態
-type: news
+type: announcement
 pages:
 - 6
 heroImage: /images/newsletters/2021B/04-hero.jpg

@@ -3,7 +3,7 @@ title: 2020秋季學期課程安排
 issue: 2020B
 order: 7
 category: 神學課程
-type: course-info
+type: courses
 pages:
 - 7
 ---

@@ -3,7 +3,7 @@ title: 學院動態
 issue: 2021D
 order: 5
 category: 學院動態
-type: news
+type: announcement
 pages:
 - 9
 ---

@@ -13,19 +13,42 @@
     "annualBudget": "$1,759,192",
     "period": "2020年1至3月財務報告",
     "items": [
-      { "label": "收入", "amount": "$328,778" },
-      { "label": "支出", "amount": "$348,352" },
-      { "label": "結餘", "amount": "-$19,574" }
+      {
+        "label": "收入",
+        "amount": "$328,778"
+      },
+      {
+        "label": "支出",
+        "amount": "$348,352"
+      },
+      {
+        "label": "結餘",
+        "amount": "-$19,574"
+      }
     ],
-    "sourceBlocks": ["p6_b14"]
+    "sourceBlocks": [
+      "p6_b14"
+    ]
   },
   "boardOfDirectors": {
     "year": 2020,
     "officers": [
-      { "role": "主席", "name": "孫雅各牧師" },
-      { "role": "榮譽主席", "name": "陳道明牧師" },
-      { "role": "文書", "name": "黃呈松博士" },
-      { "role": "財政", "name": "趙連春博士" }
+      {
+        "role": "主席",
+        "name": "孫雅各牧師"
+      },
+      {
+        "role": "榮譽主席",
+        "name": "陳道明牧師"
+      },
+      {
+        "role": "文書",
+        "name": "黃呈松博士"
+      },
+      {
+        "role": "財政",
+        "name": "趙連春博士"
+      }
     ],
     "members": [
       "饒孝柏博士",
@@ -41,56 +64,154 @@
       "category": "院長的話",
       "title": "勇跨約旦不落空",
       "authors": [
-        { "name": "呂紹昌", "title": "院長" }
+        {
+          "name": "呂紹昌",
+          "title": "院長"
+        }
       ],
       "speakers": [],
       "translators": [],
       "editors": [],
-      "pages": [1, 2],
-      "heroImage": { "image": "p1_img01", "alt": "勇跨約旦不落空" },
-      "metadataBlocks": ["p1_b05", "p1_b06", "p1_b07", "p2_b01", "p2_b02"],
+      "pages": [
+        1,
+        2
+      ],
+      "heroImage": {
+        "image": "p1_img01",
+        "alt": "勇跨約旦不落空"
+      },
+      "metadataBlocks": [
+        "p1_b05",
+        "p1_b06",
+        "p1_b07",
+        "p2_b01",
+        "p2_b02"
+      ],
       "flow": [
-        { "block": "p1_b09", "role": "dropcap" },
-        { "block": "p1_b10", "role": "lead" },
-        { "block": "p1_b11", "role": "lead" },
-        { "block": "p1_b12", "role": "lead" },
-        { "block": "p1_b13", "role": "lead" },
-        { "block": "p1_b14", "role": "lead" },
-        { "block": "p1_b16", "role": "lead" },
-        { "block": "p1_b17", "role": "lead" },
-        { "image": "p1_img03", "alt": "呂紹昌院長", "filename": "01-photo-01.jpg" },
-        { "block": "p1_b19", "role": "body" },
-        { "block": "p1_b26", "role": "body" },
-        { "block": "p1_b31", "role": "body" },
-        { "block": "p1_b20", "role": "body" },
-        { "block": "p1_b29", "role": "body" },
-        { "block": "p1_b41", "role": "body" },
-        { "block": "p2_b04", "role": "body" },
-        { "block": "p2_b06", "role": "body" },
-        { "block": "p2_b08", "role": "body" },
-        { "block": "p2_b09", "role": "body" },
-        { "block": "p2_b03", "role": "body" },
-        { "block": "p2_b05", "role": "body" },
-        { "block": "p2_b07", "role": "body" },
-        { "block": "p2_b10", "role": "callout" }
+        {
+          "block": "p1_b09",
+          "role": "dropcap"
+        },
+        {
+          "block": "p1_b10",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b11",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b12",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b13",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b14",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b16",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b17",
+          "role": "lead"
+        },
+        {
+          "image": "p1_img03",
+          "alt": "呂紹昌院長",
+          "filename": "01-photo-01.jpg"
+        },
+        {
+          "block": "p1_b19",
+          "role": "body"
+        },
+        {
+          "block": "p1_b26",
+          "role": "body"
+        },
+        {
+          "block": "p1_b31",
+          "role": "body"
+        },
+        {
+          "block": "p1_b20",
+          "role": "body"
+        },
+        {
+          "block": "p1_b29",
+          "role": "body"
+        },
+        {
+          "block": "p1_b41",
+          "role": "body"
+        },
+        {
+          "block": "p2_b04",
+          "role": "body"
+        },
+        {
+          "block": "p2_b06",
+          "role": "body"
+        },
+        {
+          "block": "p2_b08",
+          "role": "body"
+        },
+        {
+          "block": "p2_b09",
+          "role": "body"
+        },
+        {
+          "block": "p2_b03",
+          "role": "body"
+        },
+        {
+          "block": "p2_b05",
+          "role": "body"
+        },
+        {
+          "block": "p2_b07",
+          "role": "body"
+        },
+        {
+          "block": "p2_b10",
+          "role": "callout"
+        }
       ]
     },
     {
       "order": 2,
       "slug": "seminary-and-alumni-news",
-      "type": "news",
+      "type": "announcement",
       "category": "學院/校友動態",
       "title": "學院/校友動態",
       "authors": [],
       "speakers": [],
       "translators": [],
       "editors": [],
-      "pages": [2],
-      "metadataBlocks": ["p2_b11"],
+      "pages": [
+        2
+      ],
+      "metadataBlocks": [
+        "p2_b11"
+      ],
       "flow": [
-        { "block": "p2_b12", "role": "body" },
-        { "block": "p2_b13", "role": "body" },
-        { "block": "p2_b14", "role": "body" }
+        {
+          "block": "p2_b12",
+          "role": "body"
+        },
+        {
+          "block": "p2_b13",
+          "role": "body"
+        },
+        {
+          "block": "p2_b14",
+          "role": "body"
+        }
       ]
     },
     {
@@ -100,27 +221,75 @@
       "category": "牧者來鴻",
       "title": "給教會的一封信",
       "authors": [
-        { "name": "陳慶偉", "title": "傳道" }
+        {
+          "name": "陳慶偉",
+          "title": "傳道"
+        }
       ],
       "speakers": [],
       "translators": [],
       "editors": [],
-      "pages": [3],
-      "heroImage": { "image": "p3_img01", "alt": "給教會的一封信" },
-      "metadataBlocks": ["p3_b01", "p3_b02", "p3_b03"],
+      "pages": [
+        3
+      ],
+      "heroImage": {
+        "image": "p3_img01",
+        "alt": "給教會的一封信"
+      },
+      "metadataBlocks": [
+        "p3_b01",
+        "p3_b02",
+        "p3_b03"
+      ],
       "flow": [
-        { "block": "p3_b04", "role": "body" },
-        { "block": "p3_b07", "role": "body" },
-        { "block": "p3_b09", "role": "body" },
-        { "block": "p3_b12", "role": "body" },
-        { "block": "p3_b15", "role": "body" },
-        { "block": "p3_b05", "role": "body" },
-        { "block": "p3_b10", "role": "body" },
-        { "block": "p3_b13", "role": "body" },
-        { "block": "p3_b06", "role": "body" },
-        { "block": "p3_b08", "role": "body" },
-        { "block": "p3_b11", "role": "body" },
-        { "block": "p3_b14", "role": "body" }
+        {
+          "block": "p3_b04",
+          "role": "body"
+        },
+        {
+          "block": "p3_b07",
+          "role": "body"
+        },
+        {
+          "block": "p3_b09",
+          "role": "body"
+        },
+        {
+          "block": "p3_b12",
+          "role": "body"
+        },
+        {
+          "block": "p3_b15",
+          "role": "body"
+        },
+        {
+          "block": "p3_b05",
+          "role": "body"
+        },
+        {
+          "block": "p3_b10",
+          "role": "body"
+        },
+        {
+          "block": "p3_b13",
+          "role": "body"
+        },
+        {
+          "block": "p3_b06",
+          "role": "body"
+        },
+        {
+          "block": "p3_b08",
+          "role": "body"
+        },
+        {
+          "block": "p3_b11",
+          "role": "body"
+        },
+        {
+          "block": "p3_b14",
+          "role": "body"
+        }
       ]
     },
     {
@@ -130,31 +299,93 @@
       "category": "武漢之聲",
       "title": "世界安靜 似乎都在聽",
       "authors": [
-        { "name": "Peter" }
+        {
+          "name": "Peter"
+        }
       ],
       "speakers": [],
       "translators": [],
       "editors": [],
-      "pages": [4],
-      "heroImage": { "image": "p4_img01", "alt": "世界安靜 似乎都在聽" },
-      "metadataBlocks": ["p4_b01", "p4_b02", "p4_b03"],
+      "pages": [
+        4
+      ],
+      "heroImage": {
+        "image": "p4_img01",
+        "alt": "世界安靜 似乎都在聽"
+      },
+      "metadataBlocks": [
+        "p4_b01",
+        "p4_b02",
+        "p4_b03"
+      ],
       "flow": [
-        { "block": "p4_b04", "lines": [0], "role": "dropcap" },
-        { "block": "p4_b05", "role": "body" },
-        { "block": "p4_b09", "role": "body" },
-        { "block": "p4_b12", "role": "body" },
-        { "block": "p4_b15", "role": "body" },
-        { "block": "p4_b19", "role": "body" },
-        { "block": "p4_b06", "role": "body" },
-        { "block": "p4_b08", "role": "body" },
-        { "block": "p4_b10", "role": "body" },
-        { "block": "p4_b13", "role": "body" },
-        { "block": "p4_b17", "role": "body" },
-        { "block": "p4_b07", "role": "body" },
-        { "block": "p4_b11", "role": "body" },
-        { "block": "p4_b14", "role": "body" },
-        { "block": "p4_b16", "role": "body" },
-        { "block": "p4_b18", "role": "body" }
+        {
+          "block": "p4_b04",
+          "lines": [
+            0
+          ],
+          "role": "dropcap"
+        },
+        {
+          "block": "p4_b05",
+          "role": "body"
+        },
+        {
+          "block": "p4_b09",
+          "role": "body"
+        },
+        {
+          "block": "p4_b12",
+          "role": "body"
+        },
+        {
+          "block": "p4_b15",
+          "role": "body"
+        },
+        {
+          "block": "p4_b19",
+          "role": "body"
+        },
+        {
+          "block": "p4_b06",
+          "role": "body"
+        },
+        {
+          "block": "p4_b08",
+          "role": "body"
+        },
+        {
+          "block": "p4_b10",
+          "role": "body"
+        },
+        {
+          "block": "p4_b13",
+          "role": "body"
+        },
+        {
+          "block": "p4_b17",
+          "role": "body"
+        },
+        {
+          "block": "p4_b07",
+          "role": "body"
+        },
+        {
+          "block": "p4_b11",
+          "role": "body"
+        },
+        {
+          "block": "p4_b14",
+          "role": "body"
+        },
+        {
+          "block": "p4_b16",
+          "role": "body"
+        },
+        {
+          "block": "p4_b18",
+          "role": "body"
+        }
       ]
     },
     {
@@ -164,43 +395,145 @@
       "category": "生命省察",
       "title": "疾風知勁草",
       "authors": [
-        { "name": "李亞丁", "title": "牧師" }
+        {
+          "name": "李亞丁",
+          "title": "牧師"
+        }
       ],
       "speakers": [],
       "translators": [],
       "editors": [],
-      "pages": [5, 6],
-      "heroImage": { "image": "p5_img01", "alt": "疾風知勁草" },
-      "metadataBlocks": ["p5_b01", "p5_b02", "p5_b03", "p6_b01", "p6_b03"],
+      "pages": [
+        5,
+        6
+      ],
+      "heroImage": {
+        "image": "p5_img01",
+        "alt": "疾風知勁草"
+      },
+      "metadataBlocks": [
+        "p5_b01",
+        "p5_b02",
+        "p5_b03",
+        "p6_b01",
+        "p6_b03"
+      ],
       "flow": [
-        { "block": "p5_b04", "role": "dropcap" },
-        { "block": "p5_b05", "role": "lead" },
-        { "block": "p5_b07", "role": "lead" },
-        { "block": "p5_b08", "role": "lead" },
-        { "block": "p5_b09", "role": "lead" },
-        { "block": "p5_b10", "role": "lead" },
-        { "block": "p5_b11", "role": "lead" },
-        { "block": "p5_b12", "role": "lead" },
-        { "block": "p5_b14", "role": "lead" },
-        { "block": "p5_b16", "role": "lead" },
-        { "block": "p5_b17", "role": "lead" },
-        { "block": "p5_b18", "role": "lead" },
-        { "block": "p5_b19", "role": "body" },
-        { "block": "p5_b20", "role": "body" },
-        { "block": "p5_b21", "role": "body" },
-        { "block": "p5_b06", "role": "body" },
-        { "block": "p5_b13", "role": "heading", "level": 2 },
-        { "block": "p5_b15", "role": "body" },
-        { "block": "p6_b05", "role": "body" },
-        { "block": "p6_b08", "role": "heading", "level": 2 },
-        { "block": "p6_b09", "role": "body" },
-        { "block": "p6_b04", "role": "body" },
-        { "block": "p6_b07", "role": "body" },
-        { "block": "p6_b11", "role": "heading", "level": 2 },
-        { "block": "p6_b12", "role": "body" },
-        { "block": "p6_b02", "role": "body" },
-        { "block": "p6_b06", "role": "body" },
-        { "block": "p6_b10", "role": "body" }
+        {
+          "block": "p5_b04",
+          "role": "dropcap"
+        },
+        {
+          "block": "p5_b05",
+          "role": "lead"
+        },
+        {
+          "block": "p5_b07",
+          "role": "lead"
+        },
+        {
+          "block": "p5_b08",
+          "role": "lead"
+        },
+        {
+          "block": "p5_b09",
+          "role": "lead"
+        },
+        {
+          "block": "p5_b10",
+          "role": "lead"
+        },
+        {
+          "block": "p5_b11",
+          "role": "lead"
+        },
+        {
+          "block": "p5_b12",
+          "role": "lead"
+        },
+        {
+          "block": "p5_b14",
+          "role": "lead"
+        },
+        {
+          "block": "p5_b16",
+          "role": "lead"
+        },
+        {
+          "block": "p5_b17",
+          "role": "lead"
+        },
+        {
+          "block": "p5_b18",
+          "role": "lead"
+        },
+        {
+          "block": "p5_b19",
+          "role": "body"
+        },
+        {
+          "block": "p5_b20",
+          "role": "body"
+        },
+        {
+          "block": "p5_b21",
+          "role": "body"
+        },
+        {
+          "block": "p5_b06",
+          "role": "body"
+        },
+        {
+          "block": "p5_b13",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p5_b15",
+          "role": "body"
+        },
+        {
+          "block": "p6_b05",
+          "role": "body"
+        },
+        {
+          "block": "p6_b08",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p6_b09",
+          "role": "body"
+        },
+        {
+          "block": "p6_b04",
+          "role": "body"
+        },
+        {
+          "block": "p6_b07",
+          "role": "body"
+        },
+        {
+          "block": "p6_b11",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p6_b12",
+          "role": "body"
+        },
+        {
+          "block": "p6_b02",
+          "role": "body"
+        },
+        {
+          "block": "p6_b06",
+          "role": "body"
+        },
+        {
+          "block": "p6_b10",
+          "role": "body"
+        }
       ]
     },
     {
@@ -213,27 +546,48 @@
       "speakers": [],
       "translators": [],
       "editors": [],
-      "pages": [6],
-      "metadataBlocks": ["p6_b13"],
+      "pages": [
+        6
+      ],
+      "metadataBlocks": [
+        "p6_b13"
+      ],
       "flow": [
-        { "block": "p6_b15", "role": "body" }
+        {
+          "block": "p6_b15",
+          "role": "body"
+        }
       ]
     },
     {
       "order": 7,
       "slug": "2020-fall-course-schedule",
-      "type": "course-info",
+      "type": "courses",
       "category": "神學課程",
       "title": "2020秋季學期課程安排",
       "authors": [],
       "speakers": [],
       "translators": [],
       "editors": [],
-      "pages": [7],
-      "metadataBlocks": ["p7_b01", "p7_b02"],
+      "pages": [
+        7
+      ],
+      "metadataBlocks": [
+        "p7_b01",
+        "p7_b02"
+      ],
       "flow": [
         {
-          "page_crop": { "page": 7, "rect": [35, 95, 620, 655], "dpi": 200 },
+          "page_crop": {
+            "page": 7,
+            "rect": [
+              35,
+              95,
+              620,
+              655
+            ],
+            "dpi": 200
+          },
           "filename": "07-fall-2020-schedule.jpg",
           "alt": "2020秋季學期課程安排"
         }
@@ -241,67 +595,253 @@
     }
   ],
   "excluded_blocks": [
-    { "block": "p1_b01", "reason": "masthead" },
-    { "block": "p1_b02", "reason": "issue_date" },
-    { "block": "p1_b03", "reason": "masthead" },
-    { "block": "p1_b04", "reason": "masthead" },
-    { "block": "p1_b08", "reason": "motto" },
-    { "block": "p1_b15", "reason": "ats_badge" },
-    { "block": "p1_b18", "reason": "printed_toc" },
-    { "block": "p1_b21", "reason": "printed_toc" },
-    { "block": "p1_b22", "reason": "printed_toc" },
-    { "block": "p1_b23", "reason": "printed_toc" },
-    { "block": "p1_b24", "reason": "printed_toc" },
-    { "block": "p1_b25", "reason": "printed_toc" },
-    { "block": "p1_b27", "reason": "printed_toc" },
-    { "block": "p1_b28", "reason": "printed_toc" },
-    { "block": "p1_b30", "reason": "board_of_directors" },
-    { "block": "p1_b32", "reason": "board_of_directors" },
-    { "block": "p1_b33", "reason": "board_of_directors" },
-    { "block": "p1_b34", "reason": "board_of_directors" },
-    { "block": "p1_b35", "reason": "board_of_directors" },
-    { "block": "p1_b36", "reason": "board_of_directors" },
-    { "block": "p1_b37", "reason": "board_of_directors" },
-    { "block": "p1_b38", "reason": "board_of_directors" },
-    { "block": "p1_b39", "reason": "board_of_directors" },
-    { "block": "p1_b40", "reason": "board_of_directors" },
-    { "block": "p1_b42", "reason": "board_of_directors" },
-    { "block": "p1_b43", "reason": "continuation_marker" },
-    { "block": "p2_b15", "reason": "page_number" },
-    { "block": "p3_b16", "reason": "page_number" },
-    { "block": "p4_b20", "reason": "page_number" },
-    { "block": "p5_b22", "reason": "page_number" },
-    { "block": "p6_b16", "reason": "page_number" },
-    { "block": "p7_b03", "reason": "rendered_as_table_image" },
-    { "block": "p7_b04", "reason": "rendered_as_table_image" },
-    { "block": "p7_b05", "reason": "rendered_as_table_image" },
-    { "block": "p7_b06", "reason": "rendered_as_table_image" },
-    { "block": "p7_b07", "reason": "rendered_as_table_image" },
-    { "block": "p7_b08", "reason": "rendered_as_table_image" },
-    { "block": "p7_b09", "reason": "rendered_as_table_image" },
-    { "block": "p7_b10", "reason": "rendered_as_table_image" },
-    { "block": "p7_b11", "reason": "rendered_as_table_image" },
-    { "block": "p7_b12", "reason": "rendered_as_table_image" },
-    { "block": "p7_b13", "reason": "rendered_as_table_image" },
-    { "block": "p7_b14", "reason": "rendered_as_table_image" },
-    { "block": "p7_b15", "reason": "rendered_as_table_image" },
-    { "block": "p7_b16", "reason": "rendered_as_table_image" },
-    { "block": "p7_b17", "reason": "rendered_as_table_image" },
-    { "block": "p7_b18", "reason": "rendered_as_table_image" },
-    { "block": "p7_b19", "reason": "rendered_as_table_image" },
-    { "block": "p7_b20", "reason": "page_number" },
-    { "block": "p8_b01", "reason": "back_cover_promo_offset_duplicate" },
-    { "block": "p8_b02", "reason": "back_cover_mailer" },
-    { "block": "p8_b03", "reason": "back_cover_mailer" },
-    { "block": "p8_b04", "reason": "back_cover_promo_offset_duplicate" },
-    { "block": "p8_b05", "reason": "back_cover_mailer" },
-    { "block": "p8_b06", "reason": "back_cover_mailer" },
-    { "block": "p8_b07", "reason": "back_cover_promo_offset_duplicate" },
-    { "block": "p8_b08", "reason": "back_cover_promo_offset_duplicate" },
-    { "block": "p8_b09", "reason": "back_cover_promo" },
-    { "block": "p8_b10", "reason": "back_cover_promo" },
-    { "block": "p8_b11", "reason": "back_cover_promo" },
-    { "block": "p8_b12", "reason": "back_cover_promo" },
-    { "block": "p8_b13", "reason": "page_number" }
+    {
+      "block": "p1_b01",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b02",
+      "reason": "issue_date"
+    },
+    {
+      "block": "p1_b03",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b04",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b08",
+      "reason": "motto"
+    },
+    {
+      "block": "p1_b15",
+      "reason": "ats_badge"
+    },
+    {
+      "block": "p1_b18",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b21",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b22",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b23",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b24",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b25",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b27",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b28",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b30",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b32",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b33",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b34",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b35",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b36",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b37",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b38",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b39",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b40",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b42",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b43",
+      "reason": "continuation_marker"
+    },
+    {
+      "block": "p2_b15",
+      "reason": "page_number"
+    },
+    {
+      "block": "p3_b16",
+      "reason": "page_number"
+    },
+    {
+      "block": "p4_b20",
+      "reason": "page_number"
+    },
+    {
+      "block": "p5_b22",
+      "reason": "page_number"
+    },
+    {
+      "block": "p6_b16",
+      "reason": "page_number"
+    },
+    {
+      "block": "p7_b03",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p7_b04",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p7_b05",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p7_b06",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p7_b07",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p7_b08",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p7_b09",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p7_b10",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p7_b11",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p7_b12",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p7_b13",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p7_b14",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p7_b15",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p7_b16",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p7_b17",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p7_b18",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p7_b19",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p7_b20",
+      "reason": "page_number"
+    },
+    {
+      "block": "p8_b01",
+      "reason": "back_cover_promo_offset_duplicate"
+    },
+    {
+      "block": "p8_b02",
+      "reason": "back_cover_mailer"
+    },
+    {
+      "block": "p8_b03",
+      "reason": "back_cover_mailer"
+    },
+    {
+      "block": "p8_b04",
+      "reason": "back_cover_promo_offset_duplicate"
+    },
+    {
+      "block": "p8_b05",
+      "reason": "back_cover_mailer"
+    },
+    {
+      "block": "p8_b06",
+      "reason": "back_cover_mailer"
+    },
+    {
+      "block": "p8_b07",
+      "reason": "back_cover_promo_offset_duplicate"
+    },
+    {
+      "block": "p8_b08",
+      "reason": "back_cover_promo_offset_duplicate"
+    },
+    {
+      "block": "p8_b09",
+      "reason": "back_cover_promo"
+    },
+    {
+      "block": "p8_b10",
+      "reason": "back_cover_promo"
+    },
+    {
+      "block": "p8_b11",
+      "reason": "back_cover_promo"
+    },
+    {
+      "block": "p8_b12",
+      "reason": "back_cover_promo"
+    },
+    {
+      "block": "p8_b13",
+      "reason": "page_number"
+    }
   ]
 }

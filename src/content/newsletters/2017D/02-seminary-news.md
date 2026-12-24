@@ -3,7 +3,7 @@ title: 學院消息
 issue: 2017D
 order: 2
 category: 學院消息
-type: news
+type: announcement
 pages:
 - 2
 ---

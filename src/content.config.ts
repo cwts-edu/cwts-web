@@ -1,4 +1,4 @@
-import { defineCollection, z } from "astro:content";
+import { defineCollection, reference, z } from "astro:content";
 import { glob, file } from 'astro/loaders';
 
 const pages = defineCollection({
@@ -136,6 +136,61 @@ const menu = defineCollection({
   schema: z.array(menuItemSchema),
 });
 
+const contributorSchema = z.object({
+  name: z.string(),
+  title: z.string().optional(),
+  affiliation: z.string().optional(),
+  role: z.string().optional(),
+});
+
+const newsletterIssues = defineCollection({
+  loader: glob({
+    pattern: ['*/issue.yml'],
+    base: 'src/content/newsletters',
+    generateId: ({ entry }) => entry.replace(/\/issue\.yml$/, ''),
+  }),
+  schema: z.object({
+    issueId: z.string(),
+    year: z.number().int(),
+    issueNumber: z.number().int(),
+    publishDate: z.string(),
+    chineseDate: z.string(),
+    title: z.string(),
+    pdf: z.string(),
+    coverImage: z.string(),
+  }),
+});
+
+const newsletterArticles = defineCollection({
+  loader: glob({
+    pattern: ['*/*.md'],
+    base: 'src/content/newsletters',
+    generateId: ({ entry }) => entry.replace(/\.md$/, ''),
+  }),
+  schema: z.object({
+    title: z.string(),
+    subtitle: z.string().optional(),
+    issue: reference('newsletter-issues'),
+    order: z.number().int(),
+    category: z.string(),
+    type: z.enum(['article', 'gallery', 'announcement', 'courses']),
+    authors: z.array(contributorSchema).optional(),
+    speakers: z.array(contributorSchema).optional(),
+    translators: z.array(contributorSchema).optional(),
+    editors: z.array(contributorSchema).optional(),
+    authorBio: z.string().optional(),
+    pages: z.array(z.number().int()),
+    heroImage: z.string().optional(),
+    heroAlt: z.string().optional(),
+    excerpt: z.string().optional(),
+    gallery: z.array(z.object({
+      src: z.string(),
+      alt: z.string(),
+      caption: z.string().optional(),
+    })).optional(),
+  }),
+});
+
 export const collections = {
   pages,
   news,
@@ -149,4 +204,6 @@ export const collections = {
   shortcuts,
   translation,
   menu,
+  "newsletter-issues": newsletterIssues,
+  "newsletter-articles": newsletterArticles,
 };

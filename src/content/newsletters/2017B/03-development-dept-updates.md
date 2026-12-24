@@ -5,7 +5,7 @@ order: 3
 category: 拓展部動態
 type: article
 authors:
-- name: 鄒森發
+- name: 鄒發森
   title: 拓展部副主任
 pages:
 - 3
