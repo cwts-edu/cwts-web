@@ -201,15 +201,15 @@ const tocItems = issueArticles.map((item) => ({
                 {primaryAuthors.map((author) => {
                   const { before, name, after } = splitAuthorLinkParts(author);
                   return (
-                    <span class="inline-flex flex-wrap items-baseline">
-                      {before && <span class="whitespace-pre">{before}</span>}
+                    <span>
+                      {before && <span class="whitespace-pre-wrap">{before}</span>}
                       <a
                         href={author.url}
                         class="underline decoration-maxpurple/40 underline-offset-4 transition hover:text-darkviolet hover:decoration-darkviolet"
                       >
                         {name}
                       </a>
-                      {after && <span class="whitespace-pre">{after}</span>}
+                      {after && <span class="whitespace-pre-wrap">{after}</span>}
                     </span>
                   );
                 })}
