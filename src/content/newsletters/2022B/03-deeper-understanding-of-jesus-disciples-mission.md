@@ -7,6 +7,7 @@ category: 基督徒教育大會專題
 type: article
 speakers:
 - name: Ted Hahs
+  displayName: Ted Hahs, Strategic Indigenous Missions
   affiliation: Strategic Indigenous Missions
 pages:
 - 5

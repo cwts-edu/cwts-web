@@ -108,6 +108,11 @@ export function formatAuthorText(entry: {
   const custom = entry.displayName?.trim();
   if (custom) return custom;
   const { prefix, suffix } = splitAuthorTitle(entry.title);
+  const isCjk = /[\u4e00-\u9fff]/.test(entry.name);
+  if (!isCjk) {
+    const core = [prefix, entry.name, suffix].filter(Boolean).join(" ");
+    return entry.affiliation ? `${core}, ${entry.affiliation}` : core;
+  }
   const lead = [entry.affiliation, prefix].filter(Boolean).join(" ");
   return [lead, entry.name, suffix].filter(Boolean).join(" ");
 }
