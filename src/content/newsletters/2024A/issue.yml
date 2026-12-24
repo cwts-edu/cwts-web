@@ -1,0 +1,38 @@
+issueId: 2024A
+year: 2024
+issueNumber: 1
+publishDate: 2024-01
+chineseDate: 二○二四年一月
+title: 持守異象使命 挑旺委身熱誠
+pdf: /docs/newsletter/newsletter-2024A.pdf
+coverImage: /docs/newsletter/newsletter-2024A.pdf.cover.png
+financialReport:
+  title: 財務報告
+  annualBudgetLabel: 2023年年度總預算
+  annualBudget: $2,285,298
+  period: 2023年財務報告
+  items:
+  - label: 收入
+    amount: $1,873,172
+  - label: 支出
+    amount: $1,702,894
+  - label: 結餘
+    amount: $170,278
+boardOfDirectors:
+  year: 2024
+  officers:
+  - role: 主席
+    name: 孫雅各牧師
+  - role: 榮譽主席
+    name: 陳道明牧師
+  - role: 文書
+    name: 黃呈松博士
+  - role: 財政
+    name: 趙連春博士
+  members:
+  - 呂紹昌牧師
+  - 陳鎮和弟兄
+  - 李光陵牧師
+  - 宋曹琍璇姐妹
+  - 陳海峰博士
+  - 蔡明謀牧師

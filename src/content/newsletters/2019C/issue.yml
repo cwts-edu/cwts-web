@@ -1,0 +1,38 @@
+issueId: 2019C
+year: 2019
+issueNumber: 3
+publishDate: 2019-07
+chineseDate: 二○一九年七月
+title: 畢業典禮上的勸勉：傳道者的品格
+pdf: /docs/newsletter/newsletter-2019C.pdf
+coverImage: /docs/newsletter/newsletter-2019C.pdf.cover.png
+financialReport:
+  title: 2019年財務報告
+  annualBudgetLabel: 2019年年度總預算
+  annualBudget: $1,595,325
+  period: 2019年1至2月財務報告
+  items:
+  - label: 收入
+    amount: $593,633
+  - label: 支出
+    amount: $683,058
+  - label: 結餘
+    amount: -$89,425
+boardOfDirectors:
+  year: 2019
+  officers:
+  - role: 主席
+    name: 孫雅各牧師
+  - role: 榮譽主席
+    name: 陳道明牧師
+  - role: 副主席
+    name: 鄭欽炎牧師
+  - role: 文書
+    name: 宋仲虎先生
+  - role: 財政
+    name: 方潤生先生
+  members:
+  - 黃呈松博士
+  - 饒孝柏博士
+  - 趙連春博士
+  - 呂紹昌牧師
