@@ -15,7 +15,7 @@ translators:
 pages:
 - 4
 - 5
-heroImage: /images/newsletters/2026C/03-hero.png
+heroImage: /images/newsletters/2026C/03-hero.jpg
 heroAlt: 跨世代的家庭系統
 ---
 

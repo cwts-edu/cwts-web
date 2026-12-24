@@ -13,7 +13,7 @@ translators:
   role: 翻譯
 pages:
 - 11
-heroImage: /images/newsletters/2025A/10-hero.png
+heroImage: /images/newsletters/2025A/10-hero.jpg
 heroAlt: 2025首屆僕人領袖研討會海報
 ---
 

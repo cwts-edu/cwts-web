@@ -6,7 +6,7 @@ category: 畢業典禮與奉獻
 type: announcement
 pages:
 - 8
-heroImage: /images/newsletters/2018B/11-hero.png
+heroImage: /images/newsletters/2018B/11-hero.jpg
 heroAlt: 畢業典禮邀請
 ---
 

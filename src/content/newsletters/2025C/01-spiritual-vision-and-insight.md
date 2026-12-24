@@ -53,4 +53,4 @@ heroAlt: 屬靈的遠見卓識
 
 敬請在禱告中記念和支持學院事工，求神繼續賜予學院教職團隊屬靈的眼光，培育明日教會需要的工人。
 
-![2025 Double Matching Fund](/images/newsletters/2025C/01-fig-01.png)
+![2025 Double Matching Fund](/images/newsletters/2025C/01-fig-01.jpg)

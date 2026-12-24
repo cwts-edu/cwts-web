@@ -11,7 +11,7 @@ authors:
 pages:
 - 1
 - 2
-heroImage: /images/newsletters/2026A/01-hero.png
+heroImage: /images/newsletters/2026A/01-hero.jpg
 heroAlt: 家庭中的僕人領袖
 ---
 

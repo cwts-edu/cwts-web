@@ -6,7 +6,7 @@ category: 基督徒教育大會
 type: article
 pages:
 - 7
-heroImage: /images/newsletters/2023B/05-hero.png
+heroImage: /images/newsletters/2023B/05-hero.jpg
 heroAlt: 2023 BABC 灣區華人基督徒教育大會
 ---
 

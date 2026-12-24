@@ -12,7 +12,7 @@ authorBio: 講員係亞特蘭大華人基督教會主任牧師，基督工人神
 pages:
 - 3
 - 4
-heroImage: /images/newsletters/2026A/02-hero.png
+heroImage: /images/newsletters/2026A/02-hero.jpg
 heroAlt: 僕人領袖與疫後教會
 ---
 

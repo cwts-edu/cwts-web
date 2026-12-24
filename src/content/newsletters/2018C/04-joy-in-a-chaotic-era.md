@@ -10,7 +10,7 @@ authors:
   title: 牧師
 pages:
 - 3
-heroImage: /images/newsletters/2018C/04-hero.png
+heroImage: /images/newsletters/2018C/04-hero.jpg
 heroAlt: 賴可中牧師
 ---
 
