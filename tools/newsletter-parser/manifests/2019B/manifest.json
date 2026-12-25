@@ -651,7 +651,7 @@
     {
       "order": 7,
       "slug": "latest-news",
-      "type": "article",
+      "type": "announcement",
       "category": "最新消息",
       "title": "最新消息",
       "authors": [],
@@ -678,7 +678,7 @@
     {
       "order": 8,
       "slug": "offering-and-finance",
-      "type": "article",
+      "type": "announcement",
       "category": "奉獻支持",
       "title": "奉獻支持",
       "authors": [],

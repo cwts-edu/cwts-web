@@ -3,7 +3,7 @@ title: 奉獻支持
 issue: 2017C
 order: 10
 category: 奉獻支持
-type: article
+type: announcement
 pages:
 - 8
 ---

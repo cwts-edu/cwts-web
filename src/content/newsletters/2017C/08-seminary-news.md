@@ -3,7 +3,7 @@ title: 學院消息
 issue: 2017C
 order: 8
 category: 學院消息
-type: article
+type: announcement
 pages:
 - 7
 ---

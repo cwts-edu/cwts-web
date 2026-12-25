@@ -207,7 +207,7 @@
     {
       "order": 3,
       "slug": "faculty-updates",
-      "type": "article",
+      "type": "announcement",
       "category": "教授動態",
       "title": "教授動態",
       "authors": [],
@@ -552,7 +552,7 @@
     {
       "order": 6,
       "slug": "campus-news",
-      "type": "article",
+      "type": "announcement",
       "category": "學院動態",
       "title": "學院動態",
       "authors": [],
@@ -720,7 +720,7 @@
     {
       "order": 8,
       "slug": "giving-and-financial-report",
-      "type": "article",
+      "type": "announcement",
       "category": "奉獻支持",
       "title": "奉獻支持與財務報告",
       "authors": [],

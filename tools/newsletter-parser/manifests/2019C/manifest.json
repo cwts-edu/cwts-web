@@ -715,7 +715,7 @@
     {
       "order": 6,
       "slug": "seminary-news-2019c",
-      "type": "article",
+      "type": "announcement",
       "category": "學院動態",
       "title": "學院動態",
       "authors": [],
@@ -751,7 +751,7 @@
     {
       "order": 7,
       "slug": "support-offering",
-      "type": "article",
+      "type": "announcement",
       "category": "奉獻支持",
       "title": "奉獻支持",
       "authors": [],

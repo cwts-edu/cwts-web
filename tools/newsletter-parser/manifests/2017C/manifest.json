@@ -278,7 +278,7 @@
     {
       "order": 3,
       "slug": "alumni-news",
-      "type": "article",
+      "type": "announcement",
       "category": "校友消息",
       "title": "校友消息",
       "authors": [],
@@ -686,7 +686,7 @@
     {
       "order": 7,
       "slug": "faculty-updates",
-      "type": "article",
+      "type": "announcement",
       "category": "教授動態",
       "title": "教授動態",
       "authors": [],
@@ -771,7 +771,7 @@
     {
       "order": 8,
       "slug": "seminary-news",
-      "type": "article",
+      "type": "announcement",
       "category": "學院消息",
       "title": "學院消息",
       "authors": [],
@@ -839,7 +839,7 @@
     {
       "order": 10,
       "slug": "giving-support",
-      "type": "article",
+      "type": "announcement",
       "category": "奉獻支持",
       "title": "奉獻支持",
       "authors": [],

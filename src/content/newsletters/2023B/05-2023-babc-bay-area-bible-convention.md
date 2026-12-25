@@ -3,7 +3,7 @@ title: 2023 BABC 灣區基督徒教育大會 Bay Area Bible Convention
 issue: 2023B
 order: 5
 category: 基督徒教育大會
-type: article
+type: announcement
 pages:
 - 7
 heroImage: /images/newsletters/2023B/05-hero.jpg

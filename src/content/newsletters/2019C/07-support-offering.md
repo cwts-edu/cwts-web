@@ -3,7 +3,7 @@ title: 奉獻支持
 issue: 2019C
 order: 7
 category: 奉獻支持
-type: article
+type: announcement
 pages:
 - 7
 ---

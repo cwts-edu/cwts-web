@@ -3,7 +3,7 @@ title: 學院動態
 issue: 2022D
 order: 7
 category: 學院動態
-type: article
+type: announcement
 pages:
 - 7
 ---

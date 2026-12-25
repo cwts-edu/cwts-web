@@ -3,7 +3,7 @@ title: 奉獻支持
 issue: 2022B
 order: 6
 category: 奉獻支持
-type: article
+type: announcement
 pages:
 - 7
 ---

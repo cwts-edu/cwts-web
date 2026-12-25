@@ -552,7 +552,7 @@
     {
       "order": 5,
       "slug": "seminary-news",
-      "type": "article",
+      "type": "announcement",
       "category": "學院動態",
       "title": "學院動態",
       "pages": [
@@ -594,7 +594,7 @@
     {
       "order": 6,
       "slug": "offering-support",
-      "type": "article",
+      "type": "announcement",
       "category": "奉獻支持",
       "title": "奉獻支持",
       "pages": [

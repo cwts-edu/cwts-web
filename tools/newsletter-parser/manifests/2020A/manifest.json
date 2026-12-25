@@ -505,7 +505,7 @@
     {
       "order": 6,
       "slug": "campus-news",
-      "type": "article",
+      "type": "announcement",
       "category": "學院動態",
       "title": "學院動態",
       "authors": [],
@@ -536,7 +536,7 @@
     {
       "order": 7,
       "slug": "2020-babc",
-      "type": "article",
+      "type": "announcement",
       "category": "教育大會",
       "title": "第七屆灣區華人基督徒教育大會",
       "subtitle": "Bay Area Bible Convention 2020",

@@ -3,7 +3,7 @@ title: 學院動態
 issue: 2022C
 order: 4
 category: 學院動態
-type: article
+type: announcement
 pages:
 - 7
 heroImage: /images/newsletters/2022C/04-hero.jpg

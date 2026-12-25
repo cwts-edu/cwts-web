@@ -13,7 +13,7 @@ heroAlt: 畢業典禮
 
 ![冉茂圻](/images/newsletters/2026B/04-fig-01.jpg)
 
-### 冉茂圻
+## 冉茂圻
 
 **教牧博士**
 
@@ -21,7 +21,7 @@ heroAlt: 畢業典禮
 
 ![張志奇](/images/newsletters/2026B/04-fig-02.jpg)
 
-### 張志奇
+## 張志奇
 
 **神學碩士**
 
@@ -29,7 +29,7 @@ heroAlt: 畢業典禮
 
 ![倪國旭](/images/newsletters/2026B/04-fig-03.jpg)
 
-### 倪國旭
+## 倪國旭
 
 **神學碩士**
 
@@ -37,7 +37,7 @@ heroAlt: 畢業典禮
 
 ![魏山山](/images/newsletters/2026B/04-fig-04.jpg)
 
-### 魏山山
+## 魏山山
 
 **道學碩士**
 
@@ -45,7 +45,7 @@ heroAlt: 畢業典禮
 
 ![馮金林](/images/newsletters/2026B/04-fig-05.jpg)
 
-### 馮金林
+## 馮金林
 
 **道學碩士**
 
@@ -53,7 +53,7 @@ heroAlt: 畢業典禮
 
 ![鄭海秋](/images/newsletters/2026B/04-fig-06.jpg)
 
-### 鄭海秋
+## 鄭海秋
 
 **道學碩士**
 
@@ -61,7 +61,7 @@ heroAlt: 畢業典禮
 
 ![趙守永](/images/newsletters/2026B/04-fig-07.jpg)
 
-### 趙守永
+## 趙守永
 
 **道學碩士**
 
@@ -69,7 +69,7 @@ heroAlt: 畢業典禮
 
 ![趙剛](/images/newsletters/2026B/04-fig-08.jpg)
 
-### 趙   剛
+## 趙   剛
 
 **道學碩士**
 
@@ -77,7 +77,7 @@ heroAlt: 畢業典禮
 
 ![溫保勝](/images/newsletters/2026B/04-fig-09.jpg)
 
-### 溫保勝
+## 溫保勝
 
 **道學碩士**
 
@@ -85,7 +85,7 @@ heroAlt: 畢業典禮
 
 ![楊竹安](/images/newsletters/2026B/04-fig-10.jpg)
 
-### 楊竹安
+## 楊竹安
 
 **道學碩士**
 
@@ -93,7 +93,7 @@ heroAlt: 畢業典禮
 
 ![張余](/images/newsletters/2026B/04-fig-11.jpg)
 
-### 張   余
+## 張   余
 
 **道學碩士**
 
@@ -101,7 +101,7 @@ heroAlt: 畢業典禮
 
 ![嚴宇](/images/newsletters/2026B/04-fig-12.jpg)
 
-### 嚴   宇
+## 嚴   宇
 
 **道學碩士**
 
@@ -109,7 +109,7 @@ heroAlt: 畢業典禮
 
 ![韓郁琪](/images/newsletters/2026B/04-fig-13.jpg)
 
-### 韓郁琪
+## 韓郁琪
 
 **聖經研究碩士**
 
@@ -117,7 +117,7 @@ heroAlt: 畢業典禮
 
 ![繆存浩](/images/newsletters/2026B/04-fig-14.jpg)
 
-### 繆存浩
+## 繆存浩
 
 **基督教聖工碩士**
 
@@ -125,7 +125,7 @@ heroAlt: 畢業典禮
 
 ![王利武](/images/newsletters/2026B/04-fig-15.jpg)
 
-### 王利武
+## 王利武
 
 **基督教聖工碩士**
 
@@ -133,7 +133,7 @@ heroAlt: 畢業典禮
 
 ![楊莉](/images/newsletters/2026B/04-fig-16.jpg)
 
-### 楊   莉
+## 楊   莉
 
 **基督教聖工碩士**
 
@@ -143,7 +143,7 @@ heroAlt: 畢業典禮
 
 ![梁麗嬌](/images/newsletters/2026B/04-fig-17.jpg)
 
-### 梁麗嬌
+## 梁麗嬌
 
 **基督教聖工碩士**
 
@@ -151,7 +151,7 @@ heroAlt: 畢業典禮
 
 ![李欣](/images/newsletters/2026B/04-fig-18.jpg)
 
-### 李   欣
+## 李   欣
 
 **基督教聖工碩士**
 
@@ -159,7 +159,7 @@ heroAlt: 畢業典禮
 
 ![何淑儀](/images/newsletters/2026B/04-fig-19.jpg)
 
-### 何淑儀
+## 何淑儀
 
 **基督教聖工碩士**
 
@@ -167,7 +167,7 @@ heroAlt: 畢業典禮
 
 ![鄧克安](/images/newsletters/2026B/04-fig-20.jpg)
 
-### 鄧克安
+## 鄧克安
 
 **神學精要碩士**
 

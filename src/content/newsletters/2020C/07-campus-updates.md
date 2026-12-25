@@ -3,7 +3,7 @@ title: 學院動態
 issue: 2020C
 order: 7
 category: 學院動態
-type: article
+type: announcement
 pages:
 - 11
 heroImage: /images/newsletters/2020C/07-hero.jpg

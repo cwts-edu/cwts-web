@@ -3,7 +3,7 @@ title: 來自基神學生的感謝
 issue: 2020C
 order: 5
 category: 感謝奉獻
-type: article
+type: announcement
 pages:
 - 10
 ---

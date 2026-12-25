@@ -3,7 +3,7 @@ title: 教授動態
 issue: 2018C
 order: 3
 category: 教授動態
-type: article
+type: announcement
 pages:
 - 2
 ---

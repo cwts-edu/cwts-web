@@ -3,7 +3,7 @@ title: 校友消息
 issue: 2017C
 order: 3
 category: 校友消息
-type: article
+type: announcement
 pages:
 - 3
 ---

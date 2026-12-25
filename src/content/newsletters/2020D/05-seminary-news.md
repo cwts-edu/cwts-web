@@ -3,7 +3,7 @@ title: 學院動態
 issue: 2020D
 order: 5
 category: 學院動態
-type: article
+type: announcement
 pages:
 - 9
 ---

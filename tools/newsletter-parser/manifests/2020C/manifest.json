@@ -614,7 +614,7 @@
     {
       "order": 5,
       "slug": "gratitude-from-cwts-students",
-      "type": "article",
+      "type": "announcement",
       "category": "感謝奉獻",
       "title": "來自基神學生的感謝",
       "authors": [],
@@ -715,7 +715,7 @@
     {
       "order": 7,
       "slug": "campus-updates",
-      "type": "article",
+      "type": "announcement",
       "category": "學院動態",
       "title": "學院動態",
       "authors": [],

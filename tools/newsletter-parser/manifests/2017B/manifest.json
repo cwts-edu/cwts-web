@@ -336,7 +336,7 @@
     {
       "order": 4,
       "slug": "alumni-news",
-      "type": "article",
+      "type": "announcement",
       "category": "校友消息",
       "title": "校友消息",
       "pages": [
@@ -483,7 +483,7 @@
     {
       "order": 6,
       "slug": "faculty-updates",
-      "type": "article",
+      "type": "announcement",
       "category": "教授動態",
       "title": "教授動態",
       "pages": [
@@ -574,7 +574,7 @@
     {
       "order": 7,
       "slug": "seminary-news",
-      "type": "article",
+      "type": "announcement",
       "category": "學院消息",
       "title": "學院消息",
       "pages": [

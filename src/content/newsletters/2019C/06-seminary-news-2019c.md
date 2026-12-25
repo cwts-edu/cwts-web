@@ -3,7 +3,7 @@ title: 學院動態
 issue: 2019C
 order: 6
 category: 學院動態
-type: article
+type: announcement
 pages:
 - 7
 ---

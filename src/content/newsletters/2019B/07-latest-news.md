@@ -3,7 +3,7 @@ title: 最新消息
 issue: 2019B
 order: 7
 category: 最新消息
-type: article
+type: announcement
 pages:
 - 7
 ---
