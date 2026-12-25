@@ -1,0 +1,73 @@
+{
+  "issue": "2017B",
+  "operations": [
+    { "op": "set_heading", "article": "strengthen-education-stakes", "line_id": "p2_b11_l00", "level": 2 },
+    { "op": "set_heading", "article": "strengthen-education-stakes", "line_id": "p3_b02_l00", "level": 2 },
+    { "op": "set_heading", "article": "strengthen-education-stakes", "line_id": "p3_b20_l00", "level": 2 },
+
+    { "op": "split_paragraph", "article": "alumni-news", "boundary_id": "p3_b19_l04->p3_b19_l05" },
+    { "op": "merge_paragraph", "article": "alumni-news", "boundary_id": "p3_b19_l00->p3_b19_l01" },
+    { "op": "merge_paragraph", "article": "alumni-news", "boundary_id": "p3_b19_l01->p3_b19_l02" },
+    { "op": "merge_paragraph", "article": "alumni-news", "boundary_id": "p3_b19_l02->p3_b19_l03" },
+    { "op": "merge_paragraph", "article": "alumni-news", "boundary_id": "p3_b19_l03->p3_b19_l04" },
+    { "op": "merge_paragraph", "article": "alumni-news", "boundary_id": "p3_b19_l05->p3_b19_l06" },
+    { "op": "merge_paragraph", "article": "alumni-news", "boundary_id": "p3_b19_l07->p3_b19_l08" },
+    { "op": "set_list_item", "article": "alumni-news", "line_id": "p3_b19_l00", "list_type": "unordered" },
+    { "op": "set_list_item", "article": "alumni-news", "line_id": "p3_b19_l05", "list_type": "unordered" },
+    { "op": "set_list_item", "article": "alumni-news", "line_id": "p3_b19_l07", "list_type": "unordered" },
+
+    { "op": "join_hyphen", "article": "why-young-people-leave-church", "boundary_id": "p4_b23_l00->p4_b23_l01", "keep_hyphen": true },
+    { "op": "join_hyphen", "article": "why-young-people-leave-church", "boundary_id": "p4_b23_l01->p4_b23_l02", "keep_hyphen": true },
+
+    { "op": "merge_paragraph", "article": "faculty-updates", "boundary_id": "p5_b03_l02->p5_b03_l03" },
+    { "op": "split_paragraph", "article": "faculty-updates", "boundary_id": "p5_b03_l04->p5_b03_l05" },
+    { "op": "split_paragraph", "article": "faculty-updates", "boundary_id": "p5_b03_l05->p5_b03_l06" },
+    { "op": "merge_paragraph", "article": "faculty-updates", "boundary_id": "p5_b03_l06->p5_b03_l07" },
+    { "op": "set_list_item", "article": "faculty-updates", "line_id": "p5_b03_l02", "list_type": "unordered" },
+    { "op": "set_list_item", "article": "faculty-updates", "line_id": "p5_b03_l04", "list_type": "unordered" },
+    { "op": "set_list_item", "article": "faculty-updates", "line_id": "p5_b03_l05", "list_type": "unordered" },
+    { "op": "set_list_item", "article": "faculty-updates", "line_id": "p5_b03_l06", "list_type": "unordered" },
+
+    { "op": "merge_paragraph", "article": "faculty-updates", "boundary_id": "p5_b08_l00->p5_b08_l01" },
+    { "op": "merge_paragraph", "article": "faculty-updates", "boundary_id": "p5_b08_l02->p5_b06_l00" },
+    { "op": "merge_paragraph", "article": "faculty-updates", "boundary_id": "p5_b06_l00->p5_b06_l01" },
+    { "op": "merge_paragraph", "article": "faculty-updates", "boundary_id": "p5_b06_l02->p5_b06_l03" },
+    { "op": "merge_paragraph", "article": "faculty-updates", "boundary_id": "p5_b06_l04->p5_b06_l05" },
+    { "op": "merge_paragraph", "article": "faculty-updates", "boundary_id": "p5_b06_l06->p5_b06_l07" },
+    { "op": "set_list_item", "article": "faculty-updates", "line_id": "p5_b08_l00", "list_type": "unordered" },
+    { "op": "set_list_item", "article": "faculty-updates", "line_id": "p5_b08_l02", "list_type": "unordered" },
+    { "op": "set_list_item", "article": "faculty-updates", "line_id": "p5_b06_l02", "list_type": "unordered" },
+    { "op": "set_list_item", "article": "faculty-updates", "line_id": "p5_b06_l04", "list_type": "unordered" },
+    { "op": "set_list_item", "article": "faculty-updates", "line_id": "p5_b06_l06", "list_type": "unordered" },
+
+    { "op": "set_list_item", "article": "faculty-updates", "line_id": "p5_b14_l00", "list_type": "unordered" },
+
+    { "op": "merge_paragraph", "article": "faculty-updates", "boundary_id": "p5_b18_l00->p5_b07_l00" },
+    { "op": "set_list_item", "article": "faculty-updates", "line_id": "p5_b18_l00", "list_type": "unordered" },
+
+    { "op": "merge_paragraph", "article": "faculty-updates", "boundary_id": "p5_b10_l00->p5_b10_l01" },
+    { "op": "set_list_item", "article": "faculty-updates", "line_id": "p5_b10_l00", "list_type": "unordered" },
+
+    { "op": "merge_paragraph", "article": "faculty-updates", "boundary_id": "p5_b15_l00->p5_b15_l01" },
+    { "op": "merge_paragraph", "article": "faculty-updates", "boundary_id": "p5_b15_l02->p5_b15_l03" },
+    { "op": "set_list_item", "article": "faculty-updates", "line_id": "p5_b15_l00", "list_type": "unordered" },
+    { "op": "set_list_item", "article": "faculty-updates", "line_id": "p5_b15_l02", "list_type": "unordered" },
+
+    { "op": "split_paragraph", "article": "seminary-news", "boundary_id": "p5_b20_l11->p5_b20_l12" },
+    { "op": "join_hyphen", "article": "seminary-news", "boundary_id": "p5_b21_l05->p5_b21_l06", "keep_hyphen": false },
+    { "op": "merge_paragraph", "article": "seminary-news", "boundary_id": "p5_b20_l00->p5_b20_l01" },
+    { "op": "merge_paragraph", "article": "seminary-news", "boundary_id": "p5_b20_l06->p5_b20_l07" },
+    { "op": "merge_paragraph", "article": "seminary-news", "boundary_id": "p5_b20_l12->p5_b20_l13" },
+    { "op": "merge_paragraph", "article": "seminary-news", "boundary_id": "p5_b21_l01->p5_b21_l02" },
+    { "op": "merge_paragraph", "article": "seminary-news", "boundary_id": "p5_b21_l03->p5_b21_l04" },
+    { "op": "merge_paragraph", "article": "seminary-news", "boundary_id": "p5_b21_l12->p5_b21_l13" },
+    { "op": "merge_paragraph", "article": "seminary-news", "boundary_id": "p5_b21_l15->p5_b21_l16" },
+    { "op": "set_list_item", "article": "seminary-news", "line_id": "p5_b20_l00", "list_type": "unordered" },
+    { "op": "set_list_item", "article": "seminary-news", "line_id": "p5_b20_l06", "list_type": "unordered" },
+    { "op": "set_list_item", "article": "seminary-news", "line_id": "p5_b20_l12", "list_type": "unordered" },
+    { "op": "set_list_item", "article": "seminary-news", "line_id": "p5_b21_l01", "list_type": "unordered" },
+    { "op": "set_list_item", "article": "seminary-news", "line_id": "p5_b21_l03", "list_type": "unordered" },
+    { "op": "set_list_item", "article": "seminary-news", "line_id": "p5_b21_l12", "list_type": "unordered" },
+    { "op": "set_list_item", "article": "seminary-news", "line_id": "p5_b21_l15", "list_type": "unordered" }
+  ]
+}

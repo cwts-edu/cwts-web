@@ -1,0 +1,39 @@
+issueId: 2024B
+year: 2024
+issueNumber: 2
+publishDate: 2024-06
+chineseDate: 二○二四年六月
+title: 打發工人收莊稼
+pdf: /docs/newsletter/newsletter-2024B.pdf
+coverImage: /docs/newsletter/newsletter-2024B.pdf.cover.png
+financialReport:
+  title: 財務報告
+  annualBudgetLabel: 2024年年度總預算
+  annualBudget: $2,495,699
+  period: 2024年1至4月報告
+  items:
+  - label: 收入
+    amount: $496,594
+  - label: 支出
+    amount: $670,200
+  - label: 結餘
+    amount: -$173,606
+boardOfDirectors:
+  year: 2024
+  officers:
+  - role: 榮譽主席
+    name: 陳道明牧師/博士
+  - role: 主席
+    name: 呂紹昌牧師/博士
+  - role: 副主席
+    name: 陳鎮和弟兄
+  - role: 文書
+    name: 李光陵牧師/博士
+  - role: 財務
+    name: 趙連春博士
+  members:
+  - 宋曹琍璇姐妹
+  - 陳海峰博士
+  - 歐陽貫宗牧師
+  - 單儉長老
+  - 蔡明謀牧師/博士

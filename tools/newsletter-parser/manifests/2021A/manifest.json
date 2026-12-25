@@ -1,0 +1,589 @@
+{
+  "issueId": "2021A",
+  "year": 2021,
+  "issueNumber": 1,
+  "publishDate": "2021-01",
+  "chineseDate": "二○二一年一月",
+  "title": "盼望可誇耀 惟在基督裡",
+  "pdf": "/docs/newsletter/newsletter-2021A.pdf",
+  "coverImage": "/docs/newsletter/newsletter-2021A.pdf.cover.png",
+  "financialReport": {
+    "title": "財務報告",
+    "annualBudgetLabel": "2020年年度總預算",
+    "annualBudget": "$1,759,192",
+    "period": "2020年1至12月財務報告",
+    "items": [
+      {
+        "label": "收入",
+        "amount": "$1,962,695"
+      },
+      {
+        "label": "支出",
+        "amount": "$1,427,597"
+      },
+      {
+        "label": "結餘",
+        "amount": "$535,098"
+      }
+    ],
+    "sourceBlocks": [
+      "p6_b07",
+      "p6_b10"
+    ]
+  },
+  "boardOfDirectors": {
+    "year": 2021,
+    "officers": [
+      {
+        "role": "主席",
+        "name": "孫雅各牧師"
+      },
+      {
+        "role": "榮譽主席",
+        "name": "陳道明牧師"
+      },
+      {
+        "role": "文書",
+        "name": "黃呈松博士"
+      },
+      {
+        "role": "財政",
+        "name": "趙連春博士"
+      }
+    ],
+    "members": [
+      "饒孝柏博士",
+      "陳鎮和先生",
+      "宋仲虎弟兄",
+      "李光陵牧師",
+      "呂紹昌牧師"
+    ]
+  },
+  "articles": [
+    {
+      "order": 1,
+      "slug": "boasting-in-hope-only-in-christ",
+      "type": "article",
+      "category": "院長的話",
+      "title": "盼望可誇耀 惟在基督裡",
+      "authors": [
+        {
+          "name": "呂紹昌",
+          "displayName": "呂紹昌院長"
+        }
+      ],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [
+        1,
+        2
+      ],
+      "heroImage": {
+        "image": "p1_img01",
+        "alt": "盼望可誇耀 惟在基督裡"
+      },
+      "metadataBlocks": [
+        "p1_b05",
+        "p1_b06",
+        "p1_b07"
+      ],
+      "flow": [
+        {
+          "block": "p1_b09",
+          "role": "dropcap"
+        },
+        {
+          "block": "p1_b10",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b11",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b12",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b13",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b15",
+          "role": "lead"
+        },
+        {
+          "image": "p1_img03",
+          "alt": "呂紹昌院長"
+        },
+        {
+          "block": "p1_b17",
+          "role": "body"
+        },
+        {
+          "block": "p1_b19",
+          "role": "body"
+        },
+        {
+          "block": "p1_b27",
+          "role": "body"
+        },
+        {
+          "block": "p1_b32",
+          "role": "body"
+        },
+        {
+          "block": "p2_b01",
+          "role": "body"
+        },
+        {
+          "block": "p2_b03",
+          "role": "body"
+        },
+        {
+          "block": "p2_b04",
+          "role": "body"
+        },
+        {
+          "block": "p2_b07",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p2_b08",
+          "role": "body"
+        },
+        {
+          "block": "p2_b12",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p2_b13",
+          "role": "body"
+        },
+        {
+          "block": "p2_b02",
+          "role": "body"
+        },
+        {
+          "block": "p2_b05",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p2_b06",
+          "role": "body"
+        },
+        {
+          "block": "p2_b09",
+          "role": "body"
+        },
+        {
+          "block": "p2_b10",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p2_b11",
+          "role": "body"
+        },
+        {
+          "block": "p2_b14",
+          "role": "body"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "slug": "is-just-loving-jesus-enough",
+      "type": "article",
+      "category": "神學論壇",
+      "title": "僅僅愛耶穌就足夠了嗎？",
+      "subtitle": "神學的反思",
+      "authors": [
+        {
+          "name": "池峈鋒",
+          "displayName": "池峈鋒博士"
+        }
+      ],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [
+        3,
+        4
+      ],
+      "heroImage": {
+        "image": "p3_img01",
+        "alt": "僅僅愛耶穌就足夠了嗎？"
+      },
+      "metadataBlocks": [
+        "p3_b01",
+        "p3_b02",
+        "p3_b03",
+        "p3_b04"
+      ],
+      "flow": [
+        {
+          "block": "p3_b05",
+          "role": "dropcap"
+        },
+        {
+          "block": "p3_b06",
+          "role": "lead"
+        },
+        {
+          "block": "p3_b08",
+          "role": "lead"
+        },
+        {
+          "block": "p3_b09",
+          "role": "lead"
+        },
+        {
+          "block": "p3_b11",
+          "role": "lead"
+        },
+        {
+          "block": "p3_b12",
+          "role": "lead"
+        },
+        {
+          "block": "p3_b13",
+          "role": "lead"
+        },
+        {
+          "block": "p3_b14",
+          "role": "lead"
+        },
+        {
+          "block": "p3_b15",
+          "role": "body"
+        },
+        {
+          "block": "p3_b07",
+          "role": "body"
+        },
+        {
+          "block": "p3_b10",
+          "role": "body"
+        },
+        {
+          "block": "p3_b16",
+          "role": "body"
+        },
+        {
+          "block": "p4_b01",
+          "role": "body"
+        },
+        {
+          "block": "p4_b03",
+          "role": "body"
+        },
+        {
+          "block": "p4_b04",
+          "role": "body"
+        },
+        {
+          "block": "p4_b06",
+          "role": "body"
+        },
+        {
+          "block": "p4_b02",
+          "role": "body"
+        },
+        {
+          "block": "p4_b05",
+          "role": "footnote"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "slug": "seminary-news",
+      "type": "announcement",
+      "category": "學院動態",
+      "title": "學院動態",
+      "authors": [],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [
+        5,
+        6
+      ],
+      "heroImage": {
+        "image": "p5_img01",
+        "alt": "基督工人論壇2021最新系列：順從聖靈"
+      },
+      "metadataBlocks": [
+        "p5_b01",
+        "p6_b01"
+      ],
+      "flow": [
+        {
+          "block": "p5_b02",
+          "role": "body"
+        },
+        {
+          "block": "p5_b03",
+          "role": "body"
+        },
+        {
+          "block": "p6_b02",
+          "role": "body"
+        },
+        {
+          "block": "p6_b03",
+          "role": "body"
+        },
+        {
+          "image": "p6_img01",
+          "alt": "Spirit Wind: The Doctrine of the Holy Spirit in Global Theology"
+        },
+        {
+          "block": "p6_b04",
+          "role": "body"
+        },
+        {
+          "block": "p6_b05",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p6_b08",
+          "role": "body"
+        },
+        {
+          "block": "p6_b06",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p6_b09",
+          "role": "body"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "slug": "2021-spring-courses",
+      "type": "courses",
+      "category": "課程安排",
+      "title": "2021年春季學期課程安排",
+      "authors": [],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [
+        7
+      ],
+      "metadataBlocks": [
+        "p7_b01",
+        "p7_b02"
+      ],
+      "flow": [
+        {
+          "page_crop": {
+            "page": 7,
+            "rect": [
+              30,
+              175,
+              740,
+              470
+            ],
+            "dpi": 200
+          },
+          "filename": "04-spring-degree-courses.png",
+          "alt": "2021年春季學期博士及碩士學位課程安排"
+        },
+        {
+          "page_crop": {
+            "page": 7,
+            "rect": [
+              30,
+              505,
+              580,
+              715
+            ],
+            "dpi": 200
+          },
+          "filename": "04-spring-certificate-courses.png",
+          "alt": "2021年春季學期培育中心證書課程安排"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "slug": "2021-babc",
+      "type": "announcement",
+      "category": "活動預告",
+      "title": "第七屆灣區華人基督徒教育大會（BABC 2021）",
+      "authors": [],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [
+        8
+      ],
+      "heroImage": {
+        "image": "p8_img01",
+        "alt": "第七屆灣區華人基督徒教育大會 展望疫情後重建與復興 2021年4月17日"
+      },
+      "metadataBlocks": [],
+      "flow": []
+    }
+  ],
+  "excluded_blocks": [
+    {
+      "block": "p1_b01",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b02",
+      "reason": "issue_date"
+    },
+    {
+      "block": "p1_b03",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b04",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b08",
+      "reason": "motto"
+    },
+    {
+      "block": "p1_b14",
+      "reason": "ats_badge"
+    },
+    {
+      "block": "p1_b16",
+      "reason": "ats_badge"
+    },
+    {
+      "block": "p1_b18",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b20",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b21",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b22",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b23",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b24",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b25",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b26",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b28",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b29",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b30",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b31",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b33",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p7_b03",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p7_b04",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p7_b05",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p7_b06",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p7_b07",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p7_b08",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p7_b09",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p7_b10",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p7_b11",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p7_b12",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p7_b13",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p7_b14",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p7_b15",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p7_b16",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p7_b17",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p7_b18",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p7_b19",
+      "reason": "rendered_as_table_image"
+    }
+  ]
+}

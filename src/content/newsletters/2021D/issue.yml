@@ -1,0 +1,38 @@
+issueId: 2021D
+year: 2021
+issueNumber: 4
+publishDate: 2021-10
+chineseDate: 二○二一年十月
+title: 2020時代的基督工人
+pdf: /docs/newsletter/newsletter-2021D.pdf
+coverImage: /docs/newsletter/newsletter-2021D.pdf.cover.png
+financialReport:
+  title: 財務報告
+  annualBudgetLabel: 2021年年度總預算
+  annualBudget: $1,890,362
+  period: 2021年1至9月財務報告
+  items:
+  - label: 收入
+    amount: $833,722
+  - label: 支出
+    amount: $1,131,751
+  - label: 結餘
+    amount: -$298,030
+  - label: 對等奉獻種子基金
+    amount: $220,000
+boardOfDirectors:
+  year: 2021
+  officers:
+  - role: 主席
+    name: 孫雅各牧師
+  - role: 榮譽主席
+    name: 陳道明牧師
+  - role: 文書
+    name: 黃呈松博士
+  - role: 財政
+    name: 趙連春博士
+  members:
+  - 陳鎮和先生
+  - 李光陵牧師
+  - 呂紹昌牧師
+  - 蔡明謀牧師

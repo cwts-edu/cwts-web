@@ -1,0 +1,812 @@
+{
+  "issueId": "2023C",
+  "year": 2023,
+  "issueNumber": 3,
+  "publishDate": "2023-07",
+  "chineseDate": "二○二三年七月",
+  "title": "成長中的工人",
+  "pdf": "/docs/newsletter/newsletter-2023C.pdf",
+  "coverImage": "/docs/newsletter/newsletter-2023C.pdf.cover.png",
+  "financialReport": {
+    "title": "財務報告",
+    "annualBudgetLabel": "2023年年度總預算",
+    "annualBudget": "$2,285,298",
+    "period": "2023年1至6月財務報告",
+    "items": [
+      {
+        "label": "收入",
+        "amount": "$686,878"
+      },
+      {
+        "label": "支出",
+        "amount": "$864,072"
+      },
+      {
+        "label": "結餘",
+        "amount": "-$177,194"
+      }
+    ],
+    "sourceBlocks": [
+      "p7_b13",
+      "p7_b14"
+    ]
+  },
+  "boardOfDirectors": {
+    "year": 2023,
+    "officers": [
+      {
+        "role": "主席",
+        "name": "孫雅各牧師"
+      },
+      {
+        "role": "榮譽主席",
+        "name": "陳道明牧師"
+      },
+      {
+        "role": "文書",
+        "name": "黃呈松博士"
+      },
+      {
+        "role": "財政",
+        "name": "趙連春博士"
+      }
+    ],
+    "members": [
+      "呂紹昌牧師",
+      "陳鎮和弟兄",
+      "李光陵牧師",
+      "宋曹琍璇姐妹",
+      "陳海峰博士",
+      "蔡明謀牧師"
+    ]
+  },
+  "articles": [
+    {
+      "order": 1,
+      "slug": "growing-workers",
+      "type": "article",
+      "category": "院長的話",
+      "title": "成長中的工人",
+      "authors": [
+        {
+          "name": "蔡明謀",
+          "displayName": "院長蔡明謀牧師"
+        }
+      ],
+      "speakers": [],
+      "translators": [
+        {
+          "name": "金甌"
+        }
+      ],
+      "editors": [],
+      "pages": [
+        1,
+        2
+      ],
+      "heroImage": {
+        "image": "p1_img01",
+        "alt": "成長中的工人"
+      },
+      "metadataBlocks": [
+        "p1_b05",
+        "p1_b10",
+        "p2_b01"
+      ],
+      "flow": [
+        {
+          "block": "p1_b06",
+          "role": "dropcap"
+        },
+        {
+          "block": "p1_b07",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b11",
+          "role": "body"
+        },
+        {
+          "block": "p1_b12",
+          "role": "body"
+        },
+        {
+          "block": "p1_b08",
+          "role": "body"
+        },
+        {
+          "block": "p1_b09",
+          "role": "body"
+        },
+        {
+          "block": "p2_b02",
+          "role": "body"
+        },
+        {
+          "block": "p2_b07",
+          "role": "body"
+        },
+        {
+          "block": "p2_b10",
+          "role": "body"
+        },
+        {
+          "block": "p2_b11",
+          "role": "body"
+        },
+        {
+          "block": "p2_b03",
+          "role": "body"
+        },
+        {
+          "block": "p2_b06",
+          "role": "body"
+        },
+        {
+          "block": "p2_b09",
+          "role": "body"
+        },
+        {
+          "block": "p2_b04",
+          "role": "body"
+        },
+        {
+          "block": "p2_b05",
+          "role": "body"
+        },
+        {
+          "block": "p2_b08",
+          "role": "body"
+        },
+        {
+          "image": "p2_img02",
+          "alt": "蔡明謀院長"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "slug": "no-longer-fighting-alone",
+      "type": "article",
+      "category": "校友會",
+      "title": "不再是孤軍奮戰",
+      "authors": [
+        {
+          "name": "鄭春煥",
+          "displayName": "鄭春煥牧師"
+        }
+      ],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [
+        3
+      ],
+      "heroImage": {
+        "image": "p3_img03",
+        "alt": "不再是孤軍奮戰"
+      },
+      "metadataBlocks": [
+        "p3_b01",
+        "p3_b02",
+        "p3_b03"
+      ],
+      "flow": [
+        {
+          "block": "p3_b08",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p3_b10",
+          "role": "body"
+        },
+        {
+          "block": "p3_b14",
+          "role": "body"
+        },
+        {
+          "block": "p3_b18",
+          "role": "body"
+        },
+        {
+          "block": "p3_b04",
+          "role": "body"
+        },
+        {
+          "block": "p3_b05",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p3_b06",
+          "role": "body"
+        },
+        {
+          "block": "p3_b07",
+          "role": "body"
+        },
+        {
+          "block": "p3_b09",
+          "role": "body"
+        },
+        {
+          "block": "p3_b11",
+          "role": "body"
+        },
+        {
+          "block": "p3_b12",
+          "role": "body"
+        },
+        {
+          "block": "p3_b13",
+          "role": "body"
+        },
+        {
+          "block": "p3_b15",
+          "role": "body"
+        },
+        {
+          "block": "p3_b16",
+          "role": "body"
+        },
+        {
+          "block": "p3_b17",
+          "role": "body"
+        },
+        {
+          "block": "p3_b19",
+          "role": "body"
+        },
+        {
+          "block": "p3_b20",
+          "role": "bio"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "slug": "three-generations-of-cwts-alumni",
+      "type": "article",
+      "category": "校友訪談",
+      "title": "三代基神人 一路事主心",
+      "subtitle": "基神三代校友專訪",
+      "authors": [],
+      "speakers": [],
+      "translators": [],
+      "editors": [
+        {
+          "name": "金甌"
+        }
+      ],
+      "pages": [
+        4,
+        5
+      ],
+      "heroImage": {
+        "image": "p4_img02",
+        "alt": "基神三代校友合影"
+      },
+      "metadataBlocks": [
+        "p4_b01",
+        "p4_b21",
+        "p4_b22"
+      ],
+      "flow": [
+        {
+          "block": "p4_b04",
+          "role": "dropcap"
+        },
+        {
+          "block": "p4_b05",
+          "role": "lead"
+        },
+        {
+          "block": "p4_b09",
+          "role": "lead"
+        },
+        {
+          "block": "p4_b11",
+          "role": "lead"
+        },
+        {
+          "block": "p4_b12",
+          "role": "lead"
+        },
+        {
+          "block": "p4_b13",
+          "role": "lead"
+        },
+        {
+          "block": "p4_b14",
+          "role": "lead"
+        },
+        {
+          "block": "p4_b16",
+          "role": "lead"
+        },
+        {
+          "block": "p4_b17",
+          "role": "lead"
+        },
+        {
+          "block": "p4_b18",
+          "role": "lead"
+        },
+        {
+          "block": "p4_b19",
+          "role": "lead"
+        },
+        {
+          "block": "p4_b20",
+          "role": "lead"
+        },
+        {
+          "block": "p4_b03",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p4_b02",
+          "role": "callout"
+        },
+        {
+          "image": "p5_img02",
+          "alt": "金鉞傳道"
+        },
+        {
+          "block": "p4_b06",
+          "role": "dropcap"
+        },
+        {
+          "block": "p4_b07",
+          "role": "body"
+        },
+        {
+          "block": "p4_b15",
+          "role": "body"
+        },
+        {
+          "block": "p4_b08",
+          "role": "body"
+        },
+        {
+          "block": "p4_b10",
+          "role": "body"
+        },
+        {
+          "block": "p5_b01",
+          "role": "body"
+        },
+        {
+          "block": "p5_b03",
+          "role": "body"
+        },
+        {
+          "block": "p5_b02",
+          "role": "body"
+        },
+        {
+          "block": "p5_b05",
+          "role": "body"
+        },
+        {
+          "block": "p5_b04",
+          "role": "body"
+        },
+        {
+          "block": "p4_b25",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p4_b23",
+          "role": "callout"
+        },
+        {
+          "block": "p4_b24",
+          "role": "callout"
+        },
+        {
+          "block": "p4_b26",
+          "role": "dropcap"
+        },
+        {
+          "block": "p4_b27",
+          "role": "body"
+        },
+        {
+          "block": "p4_b30",
+          "role": "body"
+        },
+        {
+          "block": "p4_b28",
+          "role": "body"
+        },
+        {
+          "block": "p4_b32",
+          "role": "body"
+        },
+        {
+          "block": "p4_b29",
+          "role": "body"
+        },
+        {
+          "block": "p4_b31",
+          "role": "body"
+        },
+        {
+          "block": "p5_b08",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p5_b06",
+          "role": "callout"
+        },
+        {
+          "image": "p5_img03",
+          "alt": "張丹娃傳道"
+        },
+        {
+          "block": "p5_b09",
+          "role": "dropcap"
+        },
+        {
+          "block": "p5_b10",
+          "role": "body"
+        },
+        {
+          "block": "p5_b12",
+          "role": "body"
+        },
+        {
+          "block": "p5_b11",
+          "role": "body"
+        },
+        {
+          "block": "p5_b13",
+          "role": "body"
+        },
+        {
+          "block": "p5_b07",
+          "role": "body"
+        },
+        {
+          "block": "p5_b14",
+          "role": "body"
+        },
+        {
+          "block": "p5_b15",
+          "role": "lead"
+        },
+        {
+          "block": "p5_b16",
+          "role": "lead"
+        },
+        {
+          "block": "p5_b17",
+          "role": "lead"
+        },
+        {
+          "block": "p5_b18",
+          "role": "lead"
+        },
+        {
+          "block": "p5_b19",
+          "role": "lead"
+        },
+        {
+          "block": "p5_b20",
+          "role": "lead"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "slug": "2023-commencement",
+      "type": "article",
+      "category": "畢業典禮",
+      "title": "2023年畢業典禮",
+      "authors": [],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [
+        6,
+        7
+      ],
+      "heroImage": {
+        "image": "p6_img01",
+        "alt": "典禮當日合影"
+      },
+      "metadataBlocks": [
+        "p6_b01",
+        "p6_b02"
+      ],
+      "flow": [
+        {
+          "block": "p6_b03",
+          "role": "dropcap"
+        },
+        {
+          "block": "p6_b04",
+          "role": "lead"
+        },
+        {
+          "block": "p6_b07",
+          "role": "lead"
+        },
+        {
+          "block": "p6_b08",
+          "role": "lead"
+        },
+        {
+          "block": "p6_b09",
+          "role": "lead"
+        },
+        {
+          "block": "p6_b10",
+          "role": "lead"
+        },
+        {
+          "block": "p6_b11",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "image": "p6_img04",
+          "alt": "柯惠珍 MCM"
+        },
+        {
+          "block": "p6_b12",
+          "role": "body"
+        },
+        {
+          "block": "p6_b15",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "image": "p6_img03",
+          "alt": "李景文 MBS"
+        },
+        {
+          "block": "p6_b16",
+          "role": "body"
+        },
+        {
+          "block": "p6_b19",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "image": "p6_img06",
+          "alt": "毛小苓 MCM"
+        },
+        {
+          "block": "p6_b20",
+          "role": "body"
+        },
+        {
+          "block": "p6_b05",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "image": "p6_img07",
+          "alt": "金甌 MDiv"
+        },
+        {
+          "block": "p6_b06",
+          "role": "body"
+        },
+        {
+          "block": "p6_b13",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "image": "p6_img02",
+          "alt": "張韻 MCM"
+        },
+        {
+          "block": "p6_b14",
+          "role": "body"
+        },
+        {
+          "block": "p6_b17",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "image": "p6_img05",
+          "alt": "梁汝峰 MBS"
+        },
+        {
+          "block": "p6_b18",
+          "role": "body"
+        },
+        {
+          "block": "p7_b01",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "image": "p7_img05",
+          "alt": "林俊安 Dmin"
+        },
+        {
+          "block": "p7_b02",
+          "role": "body"
+        },
+        {
+          "block": "p7_b07",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "image": "p7_img03",
+          "alt": "曾傑昇 MDiv"
+        },
+        {
+          "block": "p7_b08",
+          "role": "body"
+        },
+        {
+          "block": "p7_b09",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "image": "p7_img01",
+          "alt": "冼嘉琪 MDiv"
+        },
+        {
+          "block": "p7_b10",
+          "role": "body"
+        },
+        {
+          "block": "p7_b03",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "image": "p7_img04",
+          "alt": "李正强 MCM"
+        },
+        {
+          "block": "p7_b04",
+          "role": "body"
+        },
+        {
+          "block": "p7_b05",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "image": "p7_img06",
+          "alt": "胡哲瀚 MCM"
+        },
+        {
+          "block": "p7_b06",
+          "role": "body"
+        },
+        {
+          "block": "p7_b11",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "image": "p7_img02",
+          "alt": "劉帥仁 Diploma"
+        },
+        {
+          "block": "p7_b12",
+          "role": "body"
+        },
+        {
+          "image": "p7_img09",
+          "caption_block": "p7_b15",
+          "alt": "畢業生與家人"
+        },
+        {
+          "image": "p7_img08",
+          "caption_block": "p7_b17",
+          "alt": "獲獎同學"
+        },
+        {
+          "image": "p7_img07",
+          "caption_block": "p7_b16",
+          "alt": "差遣按手"
+        }
+      ]
+    }
+  ],
+  "excluded_blocks": [
+    {
+      "block": "p1_b01",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b02",
+      "reason": "date"
+    },
+    {
+      "block": "p1_b03",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b04",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b13",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b14",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b15",
+      "reason": "motto"
+    },
+    {
+      "block": "p1_b16",
+      "reason": "ats_badge"
+    },
+    {
+      "block": "p1_b17",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p2_b12",
+      "reason": "mission_statement"
+    },
+    {
+      "block": "p2_b13",
+      "reason": "mission_statement"
+    },
+    {
+      "block": "p2_b14",
+      "reason": "page_number"
+    },
+    {
+      "block": "p3_b21",
+      "reason": "page_number"
+    },
+    {
+      "block": "p4_b33",
+      "reason": "page_number"
+    },
+    {
+      "block": "p5_b21",
+      "reason": "page_number"
+    },
+    {
+      "block": "p6_b21",
+      "reason": "page_number"
+    },
+    {
+      "block": "p7_b18",
+      "reason": "page_number"
+    },
+    {
+      "block": "p8_b01",
+      "reason": "back_cover_mailer"
+    },
+    {
+      "block": "p8_b02",
+      "reason": "back_cover_mailer"
+    },
+    {
+      "block": "p8_b03",
+      "reason": "back_cover_mailer"
+    },
+    {
+      "block": "p8_b04",
+      "reason": "back_cover_mailer"
+    }
+  ]
+}

@@ -1,0 +1,1175 @@
+{
+  "issueId": "2020A",
+  "year": 2020,
+  "issueNumber": 1,
+  "publishDate": "2020-01",
+  "chineseDate": "二○二○年一月",
+  "title": "預備主道路",
+  "pdf": "/docs/newsletter/newsletter-2020A.pdf",
+  "coverImage": "/docs/newsletter/newsletter-2020A.pdf.cover.png",
+  "financialReport": {
+    "title": "財務報告",
+    "annualBudgetLabel": "2019年年度總預算",
+    "annualBudget": "$1,595,325",
+    "period": "2019年1至12月財務報告",
+    "items": [
+      {
+        "label": "收入",
+        "amount": "$1,474,718"
+      },
+      {
+        "label": "支出",
+        "amount": "$1,404,990"
+      },
+      {
+        "label": "結餘",
+        "amount": "$69,728"
+      }
+    ],
+    "sourceBlocks": [
+      "p6_b18"
+    ]
+  },
+  "boardOfDirectors": {
+    "year": 2020,
+    "officers": [
+      {
+        "role": "主席",
+        "name": "孫雅各牧師"
+      },
+      {
+        "role": "榮譽主席",
+        "name": "陳道明牧師"
+      },
+      {
+        "role": "文書",
+        "name": "黃呈松博士"
+      },
+      {
+        "role": "財政",
+        "name": "趙連春博士"
+      }
+    ],
+    "members": [
+      "饒孝柏博士",
+      "陳鎮和先生",
+      "呂紹昌牧師"
+    ]
+  },
+  "articles": [
+    {
+      "order": 1,
+      "slug": "prepare-the-way-of-the-lord",
+      "type": "article",
+      "category": "院長的話",
+      "title": "預備主道路",
+      "authors": [
+        {
+          "name": "呂紹昌",
+          "displayName": "呂紹昌院長"
+        }
+      ],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [
+        1,
+        2
+      ],
+      "heroImage": {
+        "image": "p1_img02",
+        "alt": "預備主道路"
+      },
+      "metadataBlocks": [
+        "p1_b05",
+        "p1_b06",
+        "p1_b42",
+        "p2_b01",
+        "p2_b02"
+      ],
+      "flow": [
+        {
+          "block": "p1_b08",
+          "role": "dropcap"
+        },
+        {
+          "block": "p1_b09",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b10",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b11",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b12",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b14",
+          "role": "lead"
+        },
+        {
+          "image": "p1_img03",
+          "alt": "呂紹昌院長"
+        },
+        {
+          "block": "p1_b15",
+          "role": "body"
+        },
+        {
+          "block": "p1_b23",
+          "role": "body"
+        },
+        {
+          "block": "p1_b33",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p1_b37",
+          "role": "body"
+        },
+        {
+          "block": "p1_b16",
+          "role": "body"
+        },
+        {
+          "block": "p1_b22",
+          "role": "body"
+        },
+        {
+          "block": "p1_b34",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p1_b38",
+          "role": "body"
+        },
+        {
+          "block": "p2_b05",
+          "role": "body"
+        },
+        {
+          "block": "p2_b06",
+          "role": "body"
+        },
+        {
+          "block": "p2_b09",
+          "role": "body"
+        },
+        {
+          "block": "p2_b10",
+          "role": "body"
+        },
+        {
+          "block": "p2_b12",
+          "role": "body"
+        },
+        {
+          "block": "p2_b03",
+          "role": "body"
+        },
+        {
+          "block": "p2_b07",
+          "role": "body"
+        },
+        {
+          "block": "p2_b08",
+          "role": "body"
+        },
+        {
+          "block": "p2_b11",
+          "role": "body"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "slug": "do-not-let-anyone-look-down-on-you",
+      "type": "article",
+      "category": "牧者文苑",
+      "title": "不可叫人小看你年輕",
+      "authors": [
+        {
+          "name": "焦惠東",
+          "displayName": "聖荷西基督徒會堂 焦惠東 長老"
+        }
+      ],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [
+        3
+      ],
+      "metadataBlocks": [
+        "p3_b01",
+        "p3_b02",
+        "p3_b04",
+        "p3_b07"
+      ],
+      "flow": [
+        {
+          "block": "p3_b03",
+          "role": "dropcap"
+        },
+        {
+          "block": "p3_b05",
+          "role": "lead"
+        },
+        {
+          "block": "p3_b06",
+          "role": "lead"
+        },
+        {
+          "block": "p3_b08",
+          "role": "lead"
+        },
+        {
+          "block": "p3_b10",
+          "role": "body"
+        },
+        {
+          "block": "p3_b13",
+          "role": "body"
+        },
+        {
+          "block": "p3_b15",
+          "role": "body"
+        },
+        {
+          "block": "p3_b18",
+          "role": "body"
+        },
+        {
+          "block": "p3_b11",
+          "role": "body"
+        },
+        {
+          "block": "p3_b14",
+          "role": "body"
+        },
+        {
+          "block": "p3_b17",
+          "role": "body"
+        },
+        {
+          "block": "p3_b09",
+          "role": "body"
+        },
+        {
+          "block": "p3_b12",
+          "role": "body"
+        },
+        {
+          "block": "p3_b16",
+          "role": "body"
+        },
+        {
+          "block": "p3_b19",
+          "role": "body"
+        },
+        {
+          "image": "p3_img02",
+          "caption_block": "p3_b20",
+          "alt": "焦惠東長老全家合影"
+        },
+        {
+          "block": "p3_b21",
+          "role": "bio"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "slug": "2020-mcm-launch",
+      "type": "article",
+      "category": "專業動態",
+      "title": "2020基督教聖工碩士全新啟動",
+      "authors": [
+        {
+          "name": "蔡明謀",
+          "displayName": "基神教務主任蔡明謀牧師"
+        }
+      ],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [
+        4
+      ],
+      "heroImage": {
+        "image": "p4_img01",
+        "alt": "2020基督教聖工碩士全新啟動"
+      },
+      "metadataBlocks": [
+        "p4_b01",
+        "p4_b02",
+        "p4_b03",
+        "p4_b04"
+      ],
+      "flow": [
+        {
+          "block": "p4_b05",
+          "role": "dropcap"
+        },
+        {
+          "block": "p4_b06",
+          "role": "body"
+        },
+        {
+          "block": "p4_b07",
+          "role": "body"
+        },
+        {
+          "block": "p4_b10",
+          "role": "body"
+        },
+        {
+          "block": "p4_b08",
+          "role": "body"
+        },
+        {
+          "block": "p4_b09",
+          "role": "body"
+        },
+        {
+          "block": "p4_b11",
+          "role": "body"
+        },
+        {
+          "page_crop": {
+            "page": 4,
+            "rect": [
+              22,
+              511,
+              634,
+              767
+            ],
+            "dpi": 200
+          },
+          "filename": "03-mcm-four-majors.jpg",
+          "alt": "基督教聖工碩士（原教牧碩士）最新推出4個主修專業：兒童事工、家庭事工、宣教事工、教牧事工"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "slug": "2020-spring-courses",
+      "type": "courses",
+      "category": "課程信息",
+      "title": "2020春季學期課程安排",
+      "authors": [],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [
+        5
+      ],
+      "heroImage": {
+        "image": "p5_img01",
+        "alt": "2020春季學期課程安排"
+      },
+      "metadataBlocks": [
+        "p5_b01",
+        "p5_b02"
+      ],
+      "flow": [
+        {
+          "page_crop": {
+            "page": 5,
+            "rect": [
+              60,
+              42,
+              600,
+              640
+            ],
+            "dpi": 200
+          },
+          "filename": "04-spring-courses-table.jpg",
+          "alt": "2020春季學期課程安排"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "slug": "2019-matching-gift-thanksgiving",
+      "type": "article",
+      "category": "感恩見證",
+      "title": "2019年基神對等奉獻之感恩",
+      "authors": [
+        {
+          "name": "鄧芳屏",
+          "displayName": "基神拓展部鄧芳屏副主任"
+        }
+      ],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [
+        6
+      ],
+      "metadataBlocks": [
+        "p6_b01",
+        "p6_b02",
+        "p6_b03"
+      ],
+      "flow": [
+        {
+          "block": "p6_b04",
+          "role": "dropcap"
+        },
+        {
+          "block": "p6_b05",
+          "role": "body"
+        },
+        {
+          "block": "p6_b09",
+          "role": "body"
+        },
+        {
+          "block": "p6_b12",
+          "role": "body"
+        },
+        {
+          "block": "p6_b06",
+          "role": "callout"
+        },
+        {
+          "block": "p6_b07",
+          "role": "callout"
+        },
+        {
+          "block": "p6_b08",
+          "role": "callout"
+        },
+        {
+          "block": "p6_b10",
+          "role": "callout"
+        },
+        {
+          "block": "p6_b11",
+          "role": "callout"
+        },
+        {
+          "block": "p6_b13",
+          "role": "callout"
+        },
+        {
+          "block": "p6_b14",
+          "role": "callout"
+        },
+        {
+          "block": "p6_b15",
+          "role": "callout"
+        },
+        {
+          "block": "p6_b16",
+          "role": "callout"
+        },
+        {
+          "block": "p6_b19",
+          "role": "callout"
+        },
+        {
+          "block": "p6_b21",
+          "role": "callout"
+        },
+        {
+          "block": "p6_b22",
+          "role": "callout"
+        },
+        {
+          "block": "p6_b23",
+          "role": "callout"
+        },
+        {
+          "block": "p6_b24",
+          "role": "callout"
+        },
+        {
+          "block": "p6_b17",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p6_b20",
+          "role": "body"
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "slug": "campus-news",
+      "type": "announcement",
+      "category": "學院動態",
+      "title": "學院動態",
+      "authors": [],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [
+        6
+      ],
+      "metadataBlocks": [
+        "p6_b25"
+      ],
+      "flow": [
+        {
+          "block": "p6_b26",
+          "role": "body"
+        },
+        {
+          "block": "p6_b27",
+          "role": "body"
+        },
+        {
+          "block": "p6_b28",
+          "role": "body"
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "slug": "2020-babc",
+      "type": "announcement",
+      "category": "教育大會",
+      "title": "第七屆灣區華人基督徒教育大會",
+      "subtitle": "Bay Area Bible Convention 2020",
+      "authors": [],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [
+        7,
+        8
+      ],
+      "heroImage": {
+        "image": "p8_img02",
+        "alt": "第七屆灣區華人基督徒教育大會 — 萬變的世界 不變的基督"
+      },
+      "metadataBlocks": [
+        "p7_b01",
+        "p7_b02"
+      ],
+      "flow": [
+        {
+          "block": "p7_b03",
+          "role": "dropcap"
+        },
+        {
+          "block": "p7_b04",
+          "role": "body"
+        },
+        {
+          "block": "p7_b10",
+          "role": "body"
+        },
+        {
+          "block": "p7_b05",
+          "role": "body"
+        },
+        {
+          "block": "p7_b07",
+          "role": "body"
+        },
+        {
+          "block": "p7_b08",
+          "role": "body"
+        },
+        {
+          "block": "p7_b12",
+          "role": "body"
+        },
+        {
+          "block": "p7_b06",
+          "role": "body"
+        },
+        {
+          "block": "p7_b09",
+          "role": "body"
+        },
+        {
+          "block": "p7_b11",
+          "role": "body"
+        },
+        {
+          "page_crop": {
+            "page": 7,
+            "rect": [
+              38,
+              381,
+              597,
+              765
+            ],
+            "dpi": 200
+          },
+          "filename": "07-babc-workshops.jpg",
+          "alt": "2020 BABC工作坊安排（2月22日星期六）"
+        }
+      ]
+    }
+  ],
+  "excluded_blocks": [
+    {
+      "block": "p1_b01",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b02",
+      "reason": "issue_date"
+    },
+    {
+      "block": "p1_b03",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b04",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b07",
+      "reason": "motto"
+    },
+    {
+      "block": "p1_b13",
+      "reason": "ats_badge"
+    },
+    {
+      "block": "p1_b17",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b18",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b19",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b20",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b21",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b24",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b25",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b26",
+      "reason": "printed_toc"
+    },
+    {
+      "block": "p1_b27",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b28",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b29",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b30",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b31",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b32",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b35",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b36",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b39",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b40",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b41",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p2_b04",
+      "reason": "off_page_artifact"
+    },
+    {
+      "block": "p2_b13",
+      "reason": "page_number"
+    },
+    {
+      "block": "p3_b22",
+      "reason": "page_number"
+    },
+    {
+      "block": "p4_b12",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p4_b13",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p4_b14",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p4_b15",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p4_b16",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p4_b17",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p4_b18",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p4_b19",
+      "reason": "page_number"
+    },
+    {
+      "block": "p5_b03",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b04",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b05",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b06",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b07",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b08",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b09",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b10",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b11",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b12",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b13",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b14",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b15",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b16",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b17",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b18",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b19",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b20",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b21",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b22",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b23",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b24",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b25",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b26",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b27",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b28",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b29",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b30",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b31",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b32",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b33",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b34",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b35",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b36",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b37",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b38",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b39",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b40",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b41",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b42",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b43",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b44",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b45",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b46",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b47",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b48",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b49",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b50",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b51",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b52",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b53",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b54",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b55",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b56",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b57",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b58",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b59",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b60",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b61",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b62",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b63",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b64",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b65",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b66",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b67",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b68",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b69",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b70",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b71",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b72",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b73",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b74",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b75",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b76",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b77",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b78",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b79",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b80",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b81",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b82",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b83",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b84",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b85",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b86",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b87",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b88",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b89",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b90",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b91",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b92",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b93",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b94",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p5_b95",
+      "reason": "page_number"
+    },
+    {
+      "block": "p6_b29",
+      "reason": "page_number"
+    },
+    {
+      "block": "p7_b13",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p7_b14",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p7_b15",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p7_b16",
+      "reason": "rendered_as_table_image"
+    },
+    {
+      "block": "p7_b17",
+      "reason": "page_number"
+    },
+    {
+      "block": "p8_b01",
+      "reason": "back_cover_mailer"
+    },
+    {
+      "block": "p8_b02",
+      "reason": "back_cover_mailer"
+    },
+    {
+      "block": "p8_b03",
+      "reason": "back_cover_mailer"
+    },
+    {
+      "block": "p8_b04",
+      "reason": "back_cover_mailer"
+    }
+  ]
+}

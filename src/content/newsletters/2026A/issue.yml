@@ -1,0 +1,42 @@
+issueId: 2026A
+year: 2026
+issueNumber: 1
+publishDate: 2026-04
+chineseDate: 二○二六年四月
+title: 家庭中的僕人領袖
+pdf: /docs/newsletter/newsletter-2026A.pdf
+coverImage: /docs/newsletter/newsletter-2026A.pdf.cover.png
+financialReport:
+  title: 財務報告
+  annualBudgetLabel: 2026年年度總預算
+  annualBudget: $2,600,042
+  period: 2026年1至3月報告
+  items:
+  - label: 收入
+    amount: $426,028.54
+  - label: 支出
+    amount: $465,495.95
+  - label: 結欠
+    amount: ($39,467.41)
+boardOfDirectors:
+  year: 2026
+  officers:
+  - role: 榮譽主席
+    name: 陳道明牧師/博士
+  - role: 主席
+    name: 呂紹昌牧師/博士
+  - role: 副主席
+    name: 孫雅各牧師/博士
+  - role: 文書
+    name: 李光陵牧師/博士
+  - role: 財務
+    name: 陳海峰博士
+  members:
+  - 宋曹琍璇姐妹
+  - 歐陽貫宗牧師/博士
+  - 單儉長老
+  - 黃呈松長老/博士
+  - 林恆志牧師/博士
+  - 趙連春博士
+  - 陳光牧師/博士
+  - 蔡明謀牧師/博士

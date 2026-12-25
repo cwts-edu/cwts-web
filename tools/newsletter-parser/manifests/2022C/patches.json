@@ -1,0 +1,21 @@
+{
+  "issue": "2022C",
+  "operations": [
+    { "op": "set_heading", "article": "new-opportunities-in-new-normal", "line_id": "p2_b11_l00", "level": 2 },
+    { "op": "set_heading", "article": "new-opportunities-in-new-normal", "line_id": "p2_b07_l00", "level": 2 },
+    { "op": "set_heading", "article": "new-opportunities-in-new-normal", "line_id": "p2_b09_l00", "level": 2 },
+    { "op": "set_heading", "article": "new-opportunities-in-new-normal", "line_id": "p2_b05_l00", "level": 2 },
+
+    { "op": "split_paragraph", "article": "seminary-news", "boundary_id": "p7_b04_l17->p7_b04_l18" },
+
+    { "op": "split_paragraph", "article": "seminary-news", "boundary_id": "p7_b10_l00->p7_b10_l01" },
+    { "op": "split_paragraph", "article": "seminary-news", "boundary_id": "p7_b10_l01->p7_b10_l02" },
+    { "op": "split_paragraph", "article": "seminary-news", "boundary_id": "p7_b10_l02->p7_b10_l03" },
+    { "op": "set_list_item", "article": "seminary-news", "line_id": "p7_b10_l00", "list_type": "ordered" },
+    { "op": "set_list_item", "article": "seminary-news", "line_id": "p7_b10_l01", "list_type": "ordered" },
+    { "op": "set_list_item", "article": "seminary-news", "line_id": "p7_b10_l02", "list_type": "ordered" },
+    { "op": "set_list_item", "article": "seminary-news", "line_id": "p7_b10_l03", "list_type": "ordered" },
+
+    { "op": "split_paragraph", "article": "seminary-news", "boundary_id": "p7_b12_l00->p7_b13_l00" }
+  ]
+}

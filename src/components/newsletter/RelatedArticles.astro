@@ -1,0 +1,21 @@
+---
+import { type RecommendedArticle } from "@libs/newsletters";
+import ArticleCard from "./ArticleCard.astro";
+
+export interface Props {
+  articles: RecommendedArticle[];
+}
+
+const { articles } = Astro.props;
+
+if (articles.length === 0) return null;
+---
+
+<section class="not-prose mt-12 border-t border-gray-200 pt-8">
+  <h2 class="mb-5 text-2xl font-bold text-darkviolet">延伸閱讀</h2>
+  <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+    {articles.map((item) => (
+      <ArticleCard article={item} showAuthor={true} />
+    ))}
+  </div>
+</section>

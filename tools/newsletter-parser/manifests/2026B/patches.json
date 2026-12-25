@@ -1,0 +1,62 @@
+{
+  "issue": "2026B",
+  "operations": [
+    {
+      "op": "split_paragraph",
+      "article": "2026-graduation-testimonials",
+      "boundary_id": "p5_b33_l00->p5_b35_l00"
+    },
+    {
+      "op": "join_hyphen",
+      "article": "daniel-chan-lectureship-2026-thrive",
+      "boundary_id": "p6_b08_l06->p6_b08_l07",
+      "keep_hyphen": false
+    },
+    {
+      "op": "join_hyphen",
+      "article": "daniel-chan-lectureship-2026-thrive",
+      "boundary_id": "p6_b13_l15->p6_b13_l16",
+      "keep_hyphen": false
+    },
+    {
+      "op": "join_hyphen",
+      "article": "daniel-chan-lectureship-2026-thrive",
+      "boundary_id": "p6_b14_l00->p6_b14_l01",
+      "keep_hyphen": false
+    },
+    {
+      "op": "join_hyphen",
+      "article": "daniel-chan-lectureship-2026-thrive",
+      "boundary_id": "p7_b06_l00->p7_b06_l01",
+      "keep_hyphen": false
+    },
+    {
+      "op": "join_hyphen",
+      "article": "daniel-chan-lectureship-2026-thrive",
+      "boundary_id": "p7_b14_l00->p7_b14_l01",
+      "keep_hyphen": false
+    },
+    {
+      "op": "join_hyphen",
+      "article": "daniel-chan-lectureship-2026-thrive",
+      "boundary_id": "p7_b20_l00->p7_b20_l01",
+      "keep_hyphen": false
+    },
+    {
+      "op": "join_hyphen",
+      "article": "daniel-chan-lectureship-2026-thrive",
+      "boundary_id": "p7_b05_l02->p7_b05_l03",
+      "keep_hyphen": true
+    },
+    {
+      "op": "split_paragraph",
+      "article": "daniel-chan-lectureship-2026-thrive",
+      "boundary_id": "p7_b10_l01->p7_b10_l02"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "daniel-chan-lectureship-2026-thrive",
+      "boundary_id": "p7_b17_l00->p7_b17_l01"
+    }
+  ]
+}

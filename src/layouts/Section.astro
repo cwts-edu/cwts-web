@@ -14,6 +14,7 @@ export interface Props {
   mainImage?: string;
   proseClassList?: string[];
   showChildren?: boolean;
+  hideChatbot?: boolean;
 }
 
 const {
@@ -23,6 +24,7 @@ const {
   mainImage,
   proseClassList = [],
   showChildren = true,
+  hideChatbot = false,
 } = Astro.props;
 
 const { language } = getLanguageBySlug(slug);
@@ -39,6 +41,7 @@ const coverImageUrl = `url('${coverImage}')`;
   title={`${title} - ${site.shortTitle(language)}`}
   language={language}
   image={mainImage}
+  hideChatbot={hideChatbot}
 >
   <Fragment slot="head">
     <BreadcrumbsJsonLd slug={slug} />

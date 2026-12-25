@@ -1,0 +1,104 @@
+---
+import Base from "@layouts/Base.astro";
+import Breadcrumbs from "@components/section/Breadcrumbs.astro";
+import Container from "@components/common/Container.astro";
+import IssueShowcase from "@components/newsletter/IssueShowcase.astro";
+import SubscribeWidget from "@components/newsletter/SubscribeWidget.astro";
+import SubscribeFloatingButton from "@components/newsletter/SubscribeFloatingButton.astro";
+import site from "@libs/site";
+import {
+  type NewsletterIssue,
+  getAllNewsletterIssues,
+  getNewsletterArticlesByIssue,
+  getAdjacentIssues,
+  formatIssueLabel,
+  getIssueUrl,
+} from "@libs/newsletters";
+
+export async function getStaticPaths() {
+  const issues = await getAllNewsletterIssues();
+  return issues.map((issue) => ({
+    params: { issueId: issue.id },
+    props: { issue },
+  }));
+}
+
+export interface Props {
+  issue: NewsletterIssue;
+}
+
+const { issue } = Astro.props;
+const issueLabel = formatIssueLabel(issue.data.year, issue.data.issueNumber);
+const coverImage = "/images/covers/news-events/newsletter.cover.jpg";
+const coverImageUrl = `url('${coverImage}')`;
+
+const [articles, { prev, next }] = await Promise.all([
+  getNewsletterArticlesByIssue(issue.id),
+  getAdjacentIssues(issue.id),
+]);
+---
+
+<style define:vars={{ coverImageUrl }}>
+  .title-cover {
+    background-image: var(--coverImageUrl);
+  }
+</style>
+
+<Base
+  title={`${issueLabel} - 基神院訊 - ${site.shortTitle("zh")}`}
+  language="zh"
+  image={issue.data.coverImage}
+  hideChatbot={true}
+>
+  <Breadcrumbs slug="zh/news-events/newsletter" showCurrent={true} />
+  <div class="bg-beige">
+    <div class="title-cover bg-cover bg-center">
+      <Container classList={["h-56 md:h-72"]}>
+        <div class="flex h-full w-full items-end py-6">
+          <h1 class="text-3xl font-semibold text-white md:text-4xl">
+            {issueLabel}
+          </h1>
+        </div>
+      </Container>
+    </div>
+
+    <Container classList={["pt-6 pb-12"]}>
+      <nav
+        class="mb-8 flex flex-wrap items-center gap-6 text-xl font-semibold md:text-2xl"
+        aria-label="期數導覽"
+      >
+        <a
+          href="/zh/news-events/newsletter/"
+          class="text-gray-500 transition hover:text-darkviolet"
+        >
+          返回
+        </a>
+        {prev ? (
+          <a
+            href={getIssueUrl(prev.id)}
+            class="text-darkviolet transition hover:text-maxpurple"
+          >
+            上一期
+          </a>
+        ) : (
+          <span aria-disabled="true" class="cursor-not-allowed text-gray-300">上一期</span>
+        )}
+        {next ? (
+          <a
+            href={getIssueUrl(next.id)}
+            class="text-darkviolet transition hover:text-maxpurple"
+          >
+            下一期
+          </a>
+        ) : (
+          <span aria-disabled="true" class="cursor-not-allowed text-gray-300">下一期</span>
+        )}
+      </nav>
+
+      <IssueShowcase issue={issue} articles={articles} />
+
+      <SubscribeWidget />
+    </Container>
+  </div>
+  <SubscribeFloatingButton />
+</Base>

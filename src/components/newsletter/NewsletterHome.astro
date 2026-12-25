@@ -1,0 +1,83 @@
+---
+import {
+  getNewsletterIssuesByYear,
+  getNewsletterArticlesByIssue,
+  formatIssueLabel,
+  formatIssuePeriod,
+  getIssueUrl,
+} from "@libs/newsletters";
+import IssueShowcase from "./IssueShowcase.astro";
+import NewsletterArchive from "./NewsletterArchive";
+import SubscribeWidget from "./SubscribeWidget.astro";
+import SubscribeFloatingButton from "./SubscribeFloatingButton.astro";
+
+const yearGroups = await getNewsletterIssuesByYear();
+
+// Latest year is index 0 (years descending). Within each year, issues are ascending (A -> B -> C -> D).
+const latestYearGroup = yearGroups[0];
+const latestYearIssues = latestYearGroup?.issues ?? [];
+const latestIssue =
+  latestYearIssues.length > 0
+    ? latestYearIssues[latestYearIssues.length - 1]
+    : undefined;
+const earlierCurrentYearIssues =
+  latestYearIssues.length > 1 ? latestYearIssues.slice(0, -1) : [];
+
+const latestArticles = latestIssue
+  ? await getNewsletterArticlesByIssue(latestIssue.id)
+  : [];
+
+const pastYearGroups = yearGroups.slice(1).map((group) => ({
+  year: group.year,
+  issues: group.issues.map((issue) => ({
+    issueId: issue.id,
+    issueNumber: issue.data.issueNumber,
+    periodLabel: formatIssuePeriod(issue.data.issueNumber),
+    coverImage: issue.data.coverImage,
+    url: getIssueUrl(issue.id),
+  })),
+}));
+---
+
+{latestIssue && (
+  <section class="not-prose mt-4">
+    <h2 class="mb-6 text-2xl font-bold text-darkviolet md:text-3xl">
+      最新院訊：{formatIssueLabel(latestIssue.data.year, latestIssue.data.issueNumber)}
+    </h2>
+    <IssueShowcase issue={latestIssue} articles={latestArticles} />
+  </section>
+)}
+
+{latestYearGroup && earlierCurrentYearIssues.length > 0 && (
+  <section class="not-prose mt-12">
+    <h2 class="mb-4 text-2xl font-bold text-darkviolet">
+      {latestYearGroup.year}
+    </h2>
+    <div class="grid grid-cols-2 gap-4 sm:grid-cols-3 md:gap-6 lg:grid-cols-4">
+      {earlierCurrentYearIssues.map((issue) => {
+        const periodLabel = formatIssuePeriod(issue.data.issueNumber);
+        return (
+          <a href={getIssueUrl(issue.id)} class="group block">
+            <div class="mb-2 text-base font-bold text-darkblue group-hover:text-darkviolet">
+              {periodLabel}
+            </div>
+            <div class="overflow-hidden rounded border border-gray-200 bg-white shadow-sm transition group-hover:shadow-md">
+              <img
+                src={issue.data.coverImage}
+                alt={`${issue.data.year} ${periodLabel} 封面`}
+                class="aspect-[3/4] w-full object-cover"
+              />
+            </div>
+          </a>
+        );
+      })}
+    </div>
+  </section>
+)}
+
+{pastYearGroups.length > 0 && (
+  <NewsletterArchive yearGroups={pastYearGroups} client:visible />
+)}
+
+<SubscribeWidget />
+<SubscribeFloatingButton />

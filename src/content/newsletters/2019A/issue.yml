@@ -1,0 +1,38 @@
+issueId: 2019A
+year: 2019
+issueNumber: 1
+publishDate: 2019-01
+chineseDate: 二○一九年一月
+title: 神正在攪動鷹巢
+pdf: /docs/newsletter/newsletter-2019A.pdf
+coverImage: /docs/newsletter/newsletter-2019A.pdf.cover.png
+financialReport:
+  title: 財務報告
+  annualBudgetLabel: 2018年年度總預算
+  annualBudget: $1,487,836
+  period: 2018年1至11月財務報告
+  items:
+  - label: 收入
+    amount: $1,305,301.00
+  - label: 支出
+    amount: $1,212,651.00
+  - label: 結餘
+    amount: $92,650.00
+boardOfDirectors:
+  year: 2019
+  officers:
+  - role: 主席
+    name: 孫雅各牧師
+  - role: 榮譽主席
+    name: 陳道明牧師
+  - role: 副主席
+    name: 鄭欽炎牧師
+  - role: 文書
+    name: 宋仲虎先生
+  - role: 財政
+    name: 方潤生先生
+  members:
+  - 黃呈松博士
+  - 饒孝柏博士
+  - 趙連春博士
+  - 呂紹昌牧師

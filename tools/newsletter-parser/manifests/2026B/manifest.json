@@ -1,0 +1,971 @@
+{
+  "issueId": "2026B",
+  "year": 2026,
+  "issueNumber": 2,
+  "publishDate": "2026-07",
+  "chineseDate": "二○二六年七月",
+  "title": "25年間的進步",
+  "pdf": "/docs/newsletter/newsletter-2026B.pdf",
+  "coverImage": "/docs/newsletter/newsletter-2026B.pdf.cover.png",
+  "financialReport": {
+    "title": "2026年財務報告",
+    "annualBudgetLabel": "2026年年度總預算",
+    "annualBudget": "$2,600,042",
+    "period": "2026年4至6月報告",
+    "items": [
+      {
+        "label": "收入",
+        "amount": "$453,444.06"
+      },
+      {
+        "label": "支出",
+        "amount": "$492,597.90"
+      },
+      {
+        "label": "結餘",
+        "amount": "($39,153.84)"
+      }
+    ],
+    "sourceBlocks": []
+  },
+  "boardOfDirectors": {
+    "year": 2026,
+    "officers": [
+      {
+        "role": "榮譽主席",
+        "name": "陳道明牧師/博士"
+      },
+      {
+        "role": "主席",
+        "name": "呂紹昌牧師/博士"
+      },
+      {
+        "role": "副主席",
+        "name": "孫雅各牧師/博士"
+      },
+      {
+        "role": "文書",
+        "name": "黃呈松長老/博士"
+      },
+      {
+        "role": "財務",
+        "name": "陳海峰博士"
+      }
+    ],
+    "members": [
+      "宋曹琍璇姐妹",
+      "歐陽貫宗牧師",
+      "單儉長老",
+      "林恆志牧師/博士",
+      "趙連春博士",
+      "陳光牧師/博士",
+      "蔡明謀牧師/博士"
+    ]
+  },
+  "articles": [
+    {
+      "order": 1,
+      "slug": "25-years-of-progress",
+      "type": "article",
+      "category": "院長的話",
+      "title": "25年間的進步",
+      "authors": [
+        {
+          "name": "蔡明謀",
+          "displayName": "院長蔡明謀牧師/博士"
+        }
+      ],
+      "pages": [
+        1,
+        2
+      ],
+      "heroImage": {
+        "image": "p1_img01",
+        "alt": "25年間的進步"
+      },
+      "metadataBlocks": [
+        "p1_b05",
+        "p1_b08",
+        "p2_b01"
+      ],
+      "flow": [
+        {
+          "block": "p1_b06",
+          "role": "dropcap"
+        },
+        {
+          "block": "p1_b07",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b09",
+          "role": "body"
+        },
+        {
+          "block": "p1_b10",
+          "role": "body"
+        },
+        {
+          "block": "p1_b12",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p1_b13",
+          "role": "body"
+        },
+        {
+          "block": "p1_b11",
+          "role": "body"
+        },
+        {
+          "block": "p2_b02",
+          "role": "body"
+        },
+        {
+          "block": "p2_b03",
+          "role": "body"
+        },
+        {
+          "block": "p2_b06",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p2_b07",
+          "role": "body"
+        },
+        {
+          "block": "p2_b11",
+          "role": "body"
+        },
+        {
+          "block": "p2_b16",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p2_b17",
+          "role": "body"
+        },
+        {
+          "block": "p2_b04",
+          "role": "body"
+        },
+        {
+          "block": "p2_b09",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p2_b10",
+          "role": "body"
+        },
+        {
+          "block": "p2_b14",
+          "role": "body"
+        },
+        {
+          "block": "p2_b19",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p2_b20",
+          "role": "body"
+        },
+        {
+          "block": "p2_b05",
+          "role": "body"
+        },
+        {
+          "block": "p2_b08",
+          "role": "footnote"
+        },
+        {
+          "block": "p2_b12",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p2_b13",
+          "role": "body"
+        },
+        {
+          "block": "p2_b15",
+          "role": "body"
+        },
+        {
+          "block": "p2_b18",
+          "role": "body"
+        },
+        {
+          "block": "p2_b21",
+          "role": "body"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "slug": "biblical-affections-course",
+      "type": "article",
+      "category": "訓練與課程",
+      "title": "學習以基督的心為心",
+      "subtitle": "「聖經情感學」課程",
+      "authors": [
+        {
+          "name": "歐雨虹",
+          "displayName": "新約助理教授歐雨虹博士"
+        }
+      ],
+      "pages": [
+        3
+      ],
+      "heroImage": {
+        "image": "p3_img01",
+        "alt": "學習以基督的心為心——聖經情感學課程"
+      },
+      "metadataBlocks": [
+        "p3_b01",
+        "p3_b02",
+        "p3_b03"
+      ],
+      "flow": [
+        {
+          "block": "p3_b04",
+          "role": "body"
+        },
+        {
+          "block": "p3_b07",
+          "role": "body"
+        },
+        {
+          "block": "p3_b09",
+          "role": "body"
+        },
+        {
+          "block": "p3_b10",
+          "role": "body"
+        },
+        {
+          "block": "p3_b05",
+          "role": "body"
+        },
+        {
+          "block": "p3_b06",
+          "role": "body"
+        },
+        {
+          "block": "p3_b08",
+          "role": "body"
+        },
+        {
+          "block": "p3_b11",
+          "role": "body"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "slug": "master-of-theological-essentials-breakthrough",
+      "type": "article",
+      "category": "訓練與課程",
+      "title": "「神學精要碩士」學習帶來的突破與收穫",
+      "authors": [
+        {
+          "name": "尤天祥",
+          "displayName": "聖經研究碩士學位尤天祥"
+        }
+      ],
+      "pages": [
+        3
+      ],
+      "metadataBlocks": [
+        "p3_b12",
+        "p3_b13"
+      ],
+      "flow": [
+        {
+          "block": "p3_b14",
+          "role": "body"
+        },
+        {
+          "block": "p3_b18",
+          "role": "body"
+        },
+        {
+          "block": "p3_b15",
+          "role": "body"
+        },
+        {
+          "block": "p3_b16",
+          "role": "body"
+        },
+        {
+          "block": "p3_b17",
+          "role": "body"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "slug": "2026-graduation-testimonials",
+      "type": "article",
+      "category": "畢業典禮",
+      "title": "畢業典禮：畢業生感言",
+      "pages": [
+        4,
+        5
+      ],
+      "heroImage": {
+        "image": "p4_img02",
+        "alt": "畢業典禮"
+      },
+      "metadataBlocks": [
+        "p4_b01"
+      ],
+      "flow": [
+        {
+          "image": "p4_img12",
+          "alt": "冉茂圻"
+        },
+        {
+          "block": "p4_b12",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p4_b10",
+          "role": "body"
+        },
+        {
+          "block": "p4_b14",
+          "role": "body"
+        },
+        {
+          "image": "p4_img10",
+          "alt": "張志奇"
+        },
+        {
+          "block": "p4_b25",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p4_b23",
+          "role": "body"
+        },
+        {
+          "block": "p4_b26",
+          "role": "body"
+        },
+        {
+          "image": "p4_img11",
+          "alt": "倪國旭"
+        },
+        {
+          "block": "p4_b05",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p4_b03",
+          "role": "body"
+        },
+        {
+          "block": "p4_b07",
+          "role": "body"
+        },
+        {
+          "image": "p4_img03",
+          "alt": "魏山山"
+        },
+        {
+          "block": "p4_b17",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p4_b15",
+          "role": "body"
+        },
+        {
+          "block": "p4_b19",
+          "role": "body"
+        },
+        {
+          "image": "p4_img04",
+          "alt": "馮金林"
+        },
+        {
+          "block": "p4_b31",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p4_b29",
+          "role": "body"
+        },
+        {
+          "block": "p4_b32",
+          "role": "body"
+        },
+        {
+          "block": "p4_b02",
+          "role": "body"
+        },
+        {
+          "image": "p4_img05",
+          "alt": "鄭海秋"
+        },
+        {
+          "block": "p4_b11",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p4_b09",
+          "role": "body"
+        },
+        {
+          "block": "p4_b13",
+          "role": "body"
+        },
+        {
+          "image": "p4_img06",
+          "alt": "趙守永"
+        },
+        {
+          "block": "p4_b22",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p4_b21",
+          "role": "body"
+        },
+        {
+          "block": "p4_b24",
+          "role": "body"
+        },
+        {
+          "image": "p4_img07",
+          "alt": "趙剛"
+        },
+        {
+          "block": "p4_b06",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p4_b04",
+          "role": "body"
+        },
+        {
+          "block": "p4_b08",
+          "role": "body"
+        },
+        {
+          "image": "p4_img08",
+          "alt": "溫保勝"
+        },
+        {
+          "block": "p4_b18",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p4_b16",
+          "role": "body"
+        },
+        {
+          "block": "p4_b20",
+          "role": "body"
+        },
+        {
+          "image": "p4_img09",
+          "alt": "楊竹安"
+        },
+        {
+          "block": "p4_b28",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p4_b27",
+          "role": "body"
+        },
+        {
+          "block": "p4_b30",
+          "role": "body"
+        },
+        {
+          "block": "p5_b01",
+          "role": "body"
+        },
+        {
+          "image": "p5_img02",
+          "alt": "張余"
+        },
+        {
+          "block": "p5_b09",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p5_b08",
+          "role": "body"
+        },
+        {
+          "block": "p5_b11",
+          "role": "body"
+        },
+        {
+          "image": "p5_img03",
+          "alt": "嚴宇"
+        },
+        {
+          "block": "p5_b22",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p5_b21",
+          "role": "body"
+        },
+        {
+          "block": "p5_b23",
+          "role": "body"
+        },
+        {
+          "image": "p5_img04",
+          "alt": "韓郁琪"
+        },
+        {
+          "block": "p5_b34",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p5_b33",
+          "role": "body"
+        },
+        {
+          "block": "p5_b35",
+          "role": "body"
+        },
+        {
+          "block": "p5_b02",
+          "role": "body"
+        },
+        {
+          "image": "p5_img06",
+          "alt": "繆存浩"
+        },
+        {
+          "block": "p5_b15",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p5_b14",
+          "role": "body"
+        },
+        {
+          "block": "p5_b16",
+          "role": "body"
+        },
+        {
+          "image": "p5_img07",
+          "alt": "王利武"
+        },
+        {
+          "block": "p5_b28",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p5_b27",
+          "role": "body"
+        },
+        {
+          "block": "p5_b29",
+          "role": "body"
+        },
+        {
+          "block": "p5_b03",
+          "role": "body"
+        },
+        {
+          "image": "p5_img08",
+          "alt": "楊莉"
+        },
+        {
+          "block": "p5_b06",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p5_b05",
+          "role": "body"
+        },
+        {
+          "block": "p5_b07",
+          "role": "body"
+        },
+        {
+          "block": "p5_b17",
+          "role": "body"
+        },
+        {
+          "image": "p5_img09",
+          "alt": "梁麗嬌"
+        },
+        {
+          "block": "p5_b19",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p5_b18",
+          "role": "body"
+        },
+        {
+          "block": "p5_b20",
+          "role": "body"
+        },
+        {
+          "image": "p5_img11",
+          "alt": "李欣"
+        },
+        {
+          "block": "p5_b31",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p5_b30",
+          "role": "body"
+        },
+        {
+          "block": "p5_b32",
+          "role": "body"
+        },
+        {
+          "block": "p5_b04",
+          "role": "body"
+        },
+        {
+          "image": "p5_img10",
+          "alt": "何淑儀"
+        },
+        {
+          "block": "p5_b12",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p5_b10",
+          "role": "body"
+        },
+        {
+          "block": "p5_b13",
+          "role": "body"
+        },
+        {
+          "image": "p5_img05",
+          "alt": "鄧克安"
+        },
+        {
+          "block": "p5_b25",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p5_b24",
+          "role": "body"
+        },
+        {
+          "block": "p5_b26",
+          "role": "body"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "slug": "daniel-chan-lectureship-2026-thrive",
+      "type": "article",
+      "category": "活動推廣",
+      "title": "陳道明牧師神學講堂：「Thrive!」系列啟航",
+      "authors": [
+        {
+          "name": "劉浩宇",
+          "displayName": "實踐神學副教授劉浩宇博士"
+        }
+      ],
+      "pages": [
+        6,
+        7
+      ],
+      "heroImage": {
+        "image": "p7_img01",
+        "alt": "陳道明牧師神學講堂 2026 IN TOGETHERNESS"
+      },
+      "metadataBlocks": [
+        "p6_b01",
+        "p6_b04",
+        "p6_b05"
+      ],
+      "flow": [
+        {
+          "block": "p6_b07",
+          "role": "dropcap"
+        },
+        {
+          "block": "p6_b08",
+          "role": "body"
+        },
+        {
+          "block": "p6_b12",
+          "role": "body"
+        },
+        {
+          "block": "p6_b15",
+          "role": "body"
+        },
+        {
+          "block": "p6_b09",
+          "role": "body"
+        },
+        {
+          "block": "p6_b10",
+          "role": "body"
+        },
+        {
+          "block": "p6_b13",
+          "role": "body"
+        },
+        {
+          "block": "p6_b17",
+          "role": "body"
+        },
+        {
+          "block": "p6_b02",
+          "role": "body"
+        },
+        {
+          "block": "p6_b03",
+          "role": "body"
+        },
+        {
+          "block": "p6_b06",
+          "role": "body"
+        },
+        {
+          "block": "p6_b11",
+          "role": "body"
+        },
+        {
+          "block": "p6_b14",
+          "role": "body"
+        },
+        {
+          "block": "p6_b16",
+          "role": "body"
+        },
+        {
+          "block": "p6_b18",
+          "role": "body"
+        },
+        {
+          "block": "p6_b19",
+          "role": "body"
+        },
+        {
+          "image": "p7_img02",
+          "caption_block": "p7_b01",
+          "alt": "Dr. Joey Fung"
+        },
+        {
+          "block": "p7_b02",
+          "role": "dropcap"
+        },
+        {
+          "block": "p7_b03",
+          "role": "body"
+        },
+        {
+          "block": "p7_b07",
+          "role": "body"
+        },
+        {
+          "block": "p7_b12",
+          "role": "body"
+        },
+        {
+          "block": "p7_b04",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p7_b06",
+          "role": "body"
+        },
+        {
+          "block": "p7_b08",
+          "role": "body"
+        },
+        {
+          "block": "p7_b13",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p7_b14",
+          "role": "body"
+        },
+        {
+          "block": "p7_b16",
+          "role": "body"
+        },
+        {
+          "block": "p7_b19",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p7_b20",
+          "role": "body"
+        },
+        {
+          "block": "p7_b22",
+          "role": "body"
+        },
+        {
+          "block": "p7_b05",
+          "role": "body"
+        },
+        {
+          "block": "p7_b09",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p7_b10",
+          "role": "body"
+        },
+        {
+          "block": "p7_b11",
+          "role": "body"
+        },
+        {
+          "block": "p7_b15",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p7_b17",
+          "role": "body"
+        },
+        {
+          "block": "p7_b18",
+          "role": "body"
+        }
+      ]
+    }
+  ],
+  "excluded_blocks": [
+    {
+      "block": "p1_b01",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b02",
+      "reason": "masthead_date"
+    },
+    {
+      "block": "p1_b03",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b04",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b14",
+      "reason": "board_list"
+    },
+    {
+      "block": "p1_b15",
+      "reason": "board_list"
+    },
+    {
+      "block": "p1_b16",
+      "reason": "motto"
+    },
+    {
+      "block": "p1_b17",
+      "reason": "ats_badge"
+    },
+    {
+      "block": "p1_b18",
+      "reason": "board_list"
+    },
+    {
+      "block": "p1_b19",
+      "reason": "ats_badge"
+    },
+    {
+      "block": "p2_b22",
+      "reason": "page_number"
+    },
+    {
+      "block": "p2_b23",
+      "reason": "page_number"
+    },
+    {
+      "block": "p3_b19",
+      "reason": "page_number"
+    },
+    {
+      "block": "p4_b33",
+      "reason": "page_number"
+    },
+    {
+      "block": "p5_b36",
+      "reason": "page_number"
+    },
+    {
+      "block": "p6_b20",
+      "reason": "page_number"
+    },
+    {
+      "block": "p7_b21",
+      "reason": "subscription_qr"
+    },
+    {
+      "block": "p7_b23",
+      "reason": "page_number"
+    },
+    {
+      "block": "p8_b01",
+      "reason": "back_cover_mailer"
+    },
+    {
+      "block": "p8_b02",
+      "reason": "back_cover_mailer"
+    },
+    {
+      "block": "p8_b03",
+      "reason": "back_cover_mailer"
+    },
+    {
+      "block": "p8_b04",
+      "reason": "back_cover_mailer"
+    },
+    {
+      "block": "p8_b05",
+      "reason": "page_number"
+    }
+  ]
+}

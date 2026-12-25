@@ -1,0 +1,285 @@
+{
+  "issue": "2017D",
+  "operations": [
+    {
+      "op": "join_hyphen",
+      "article": "rekindle-the-gospel-fire",
+      "boundary_id": "p2_b06_l15->p2_b06_l16",
+      "keep_hyphen": false
+    },
+    {
+      "op": "set_list_item",
+      "article": "seminary-news",
+      "line_id": "p2_b11_l00",
+      "list_type": "unordered"
+    },
+    {
+      "op": "merge_paragraph",
+      "article": "seminary-news",
+      "boundary_id": "p2_b11_l00->p2_b11_l01"
+    },
+    {
+      "op": "set_list_item",
+      "article": "seminary-news",
+      "line_id": "p2_b11_l05",
+      "list_type": "unordered"
+    },
+    {
+      "op": "merge_paragraph",
+      "article": "seminary-news",
+      "boundary_id": "p2_b11_l05->p2_b11_l06"
+    },
+    {
+      "op": "set_list_item",
+      "article": "seminary-news",
+      "line_id": "p2_b11_l10",
+      "list_type": "unordered"
+    },
+    {
+      "op": "merge_paragraph",
+      "article": "seminary-news",
+      "boundary_id": "p2_b11_l10->p2_b11_l11"
+    },
+    {
+      "op": "set_list_item",
+      "article": "seminary-news",
+      "line_id": "p2_b12_l00",
+      "list_type": "unordered"
+    },
+    {
+      "op": "merge_paragraph",
+      "article": "seminary-news",
+      "boundary_id": "p2_b12_l00->p2_b12_l01"
+    },
+    {
+      "op": "set_list_item",
+      "article": "seminary-news",
+      "line_id": "p2_b12_l07",
+      "list_type": "unordered"
+    },
+    {
+      "op": "merge_paragraph",
+      "article": "seminary-news",
+      "boundary_id": "p2_b12_l07->p2_b12_l08"
+    },
+    {
+      "op": "set_list_item",
+      "article": "seminary-news",
+      "line_id": "p2_b12_l13",
+      "list_type": "unordered"
+    },
+    {
+      "op": "merge_paragraph",
+      "article": "seminary-news",
+      "boundary_id": "p2_b12_l13->p2_b12_l14"
+    },
+    {
+      "op": "join_hyphen",
+      "article": "sola-scriptura-and-todays-church",
+      "boundary_id": "p4_b15_l09->p4_b15_l10",
+      "keep_hyphen": false
+    },
+    {
+      "op": "join_hyphen",
+      "article": "sola-scriptura-and-todays-church",
+      "boundary_id": "p4_b12_l00->p4_b12_l01",
+      "keep_hyphen": false
+    },
+    {
+      "op": "set_list_item",
+      "article": "faculty-news",
+      "line_id": "p7_b05_l00",
+      "list_type": "unordered"
+    },
+    {
+      "op": "merge_paragraph",
+      "article": "faculty-news",
+      "boundary_id": "p7_b05_l00->p7_b05_l01"
+    },
+    {
+      "op": "set_list_item",
+      "article": "faculty-news",
+      "line_id": "p7_b05_l04",
+      "list_type": "unordered"
+    },
+    {
+      "op": "merge_paragraph",
+      "article": "faculty-news",
+      "boundary_id": "p7_b05_l04->p7_b05_l05"
+    },
+    {
+      "op": "set_list_item",
+      "article": "faculty-news",
+      "line_id": "p7_b05_l06",
+      "list_type": "unordered"
+    },
+    {
+      "op": "merge_paragraph",
+      "article": "faculty-news",
+      "boundary_id": "p7_b05_l06->p7_b05_l07"
+    },
+    {
+      "op": "set_list_item",
+      "article": "faculty-news",
+      "line_id": "p7_b12_l00",
+      "list_type": "unordered"
+    },
+    {
+      "op": "merge_paragraph",
+      "article": "faculty-news",
+      "boundary_id": "p7_b12_l00->p7_b12_l01"
+    },
+    {
+      "op": "join_hyphen",
+      "article": "faculty-news",
+      "boundary_id": "p7_b12_l02->p7_b12_l03",
+      "keep_hyphen": false
+    },
+    {
+      "op": "set_list_item",
+      "article": "faculty-news",
+      "line_id": "p7_b14_l00",
+      "list_type": "unordered"
+    },
+    {
+      "op": "merge_paragraph",
+      "article": "faculty-news",
+      "boundary_id": "p7_b14_l00->p7_b14_l01"
+    },
+    {
+      "op": "set_list_item",
+      "article": "faculty-news",
+      "line_id": "p7_b07_l00",
+      "list_type": "unordered"
+    },
+    {
+      "op": "merge_paragraph",
+      "article": "faculty-news",
+      "boundary_id": "p7_b07_l00->p7_b07_l01"
+    },
+    {
+      "op": "set_list_item",
+      "article": "faculty-news",
+      "line_id": "p7_b07_l03",
+      "list_type": "unordered"
+    },
+    {
+      "op": "merge_paragraph",
+      "article": "faculty-news",
+      "boundary_id": "p7_b07_l03->p7_b07_l04"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "faculty-news",
+      "boundary_id": "p7_b11_l01->p7_b11_l02"
+    },
+    {
+      "op": "set_list_item",
+      "article": "faculty-news",
+      "line_id": "p7_b11_l00",
+      "list_type": "unordered"
+    },
+    {
+      "op": "merge_paragraph",
+      "article": "faculty-news",
+      "boundary_id": "p7_b11_l00->p7_b11_l01"
+    },
+    {
+      "op": "set_list_item",
+      "article": "faculty-news",
+      "line_id": "p7_b11_l02",
+      "list_type": "unordered"
+    },
+    {
+      "op": "merge_paragraph",
+      "article": "faculty-news",
+      "boundary_id": "p7_b11_l02->p7_b11_l03"
+    },
+    {
+      "op": "set_heading",
+      "article": "upcoming-courses",
+      "line_id": "p7_b18_l00",
+      "level": 3
+    },
+    {
+      "op": "set_heading",
+      "article": "upcoming-courses",
+      "line_id": "p7_b19_l00",
+      "level": 3
+    },
+    {
+      "op": "split_paragraph",
+      "article": "upcoming-courses",
+      "boundary_id": "p7_b19_l02->p7_b21_l00"
+    },
+    {
+      "op": "set_heading",
+      "article": "upcoming-courses",
+      "line_id": "p7_b21_l00",
+      "level": 3
+    },
+    {
+      "op": "set_heading",
+      "article": "upcoming-courses",
+      "line_id": "p7_b23_l00",
+      "level": 3
+    },
+    {
+      "op": "join_hyphen",
+      "article": "upcoming-courses",
+      "boundary_id": "p7_b24_l00->p7_b24_l01",
+      "keep_hyphen": true
+    },
+    {
+      "op": "split_paragraph",
+      "article": "support-cwts",
+      "boundary_id": "p7_b17_l00->p7_b17_l01"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "support-cwts",
+      "boundary_id": "p7_b17_l02->p7_b17_l03"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "support-cwts",
+      "boundary_id": "p7_b17_l04->p7_b17_l05"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "reformation-lecture-2017",
+      "boundary_id": "p8_b25_l00->p8_b25_l01"
+    },
+    {
+      "op": "set_heading",
+      "article": "reformation-lecture-2017",
+      "line_id": "p8_b20_l00",
+      "level": 3
+    },
+    {
+      "op": "split_paragraph",
+      "article": "reformation-lecture-2017",
+      "boundary_id": "p8_b20_l07->p8_b20_l08"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "reformation-lecture-2017",
+      "boundary_id": "p8_b20_l15->p8_b14_l00"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "reformation-lecture-2017",
+      "boundary_id": "p8_b17_l00->p8_b18_l00"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "reformation-lecture-2017",
+      "boundary_id": "p8_b21_l00->p8_b24_l00"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "reformation-lecture-2017",
+      "boundary_id": "p8_b29_l00->p8_b31_l00"
+    }
+  ]
+}

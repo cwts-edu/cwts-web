@@ -1,0 +1,724 @@
+{
+  "issueId": "2021B",
+  "year": 2021,
+  "issueNumber": 2,
+  "publishDate": "2021-04",
+  "chineseDate": "二○二一年四月",
+  "title": "神引領奔新路：承先啓後的託付",
+  "pdf": "/docs/newsletter/newsletter-2021B.pdf",
+  "coverImage": "/docs/newsletter/newsletter-2021B.pdf.cover.png",
+  "financialReport": {
+    "title": "財務報告",
+    "annualBudgetLabel": "2021年年度總預算",
+    "annualBudget": "$1,890,362",
+    "period": "2021年1至3月財務報告",
+    "items": [
+      {
+        "label": "收入",
+        "amount": "$338,300"
+      },
+      {
+        "label": "支出",
+        "amount": "$363,217"
+      },
+      {
+        "label": "結餘",
+        "amount": "-$24,917"
+      }
+    ],
+    "sourceBlocks": [
+      "p9_b21"
+    ]
+  },
+  "boardOfDirectors": {
+    "year": 2021,
+    "officers": [
+      {
+        "role": "主席",
+        "name": "孫雅各牧師"
+      },
+      {
+        "role": "榮譽主席",
+        "name": "陳道明牧師"
+      },
+      {
+        "role": "文書",
+        "name": "黃呈松博士"
+      },
+      {
+        "role": "財政",
+        "name": "趙連春博士"
+      }
+    ],
+    "members": [
+      "饒孝柏博士",
+      "陳鎮和先生",
+      "宋仲虎弟兄",
+      "李光陵牧師",
+      "呂紹昌牧師",
+      "蔡明謀牧師（候任院長）"
+    ]
+  },
+  "articles": [
+    {
+      "order": 1,
+      "slug": "god-leads-on-a-new-path",
+      "type": "article",
+      "category": "院長的話",
+      "title": "神引領奔新路：承先啓後的託付",
+      "authors": [
+        {
+          "name": "呂紹昌",
+          "displayName": "呂紹昌院長"
+        }
+      ],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [
+        1,
+        2
+      ],
+      "heroImage": {
+        "image": "p1_img02",
+        "alt": "神引領奔新路：承先啓後的託付"
+      },
+      "metadataBlocks": [
+        "p1_b05",
+        "p1_b06",
+        "p1_b07",
+        "p2_b01"
+      ],
+      "flow": [
+        {
+          "block": "p1_b09",
+          "role": "dropcap"
+        },
+        {
+          "block": "p1_b10",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b11",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b13",
+          "role": "lead"
+        },
+        {
+          "image": "p1_img03",
+          "alt": "呂紹昌院長",
+          "filename": "01-president-lu.jpg"
+        },
+        {
+          "block": "p1_b14",
+          "role": "body"
+        },
+        {
+          "block": "p1_b16",
+          "role": "body"
+        },
+        {
+          "block": "p1_b17",
+          "role": "body"
+        },
+        {
+          "block": "p2_b02",
+          "role": "body"
+        },
+        {
+          "block": "p2_b05",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p2_b06",
+          "role": "body"
+        },
+        {
+          "block": "p2_b10",
+          "role": "body"
+        },
+        {
+          "block": "p2_b11",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p2_b12",
+          "role": "body"
+        },
+        {
+          "block": "p2_b15",
+          "role": "body"
+        },
+        {
+          "block": "p2_b03",
+          "role": "body"
+        },
+        {
+          "block": "p2_b04",
+          "role": "body"
+        },
+        {
+          "block": "p2_b07",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p2_b08",
+          "role": "body"
+        },
+        {
+          "block": "p2_b09",
+          "role": "body"
+        },
+        {
+          "block": "p2_b13",
+          "role": "body"
+        },
+        {
+          "block": "p2_b14",
+          "role": "body"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "slug": "succession",
+      "type": "article",
+      "category": "候任院長的話",
+      "title": "傳承",
+      "authors": [
+        {
+          "name": "蔡明謀",
+          "displayName": "蔡明謀牧師/博士"
+        }
+      ],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [
+        3,
+        4
+      ],
+      "heroImage": {
+        "image": "p3_img01",
+        "alt": "蔡明謀牧師/博士"
+      },
+      "metadataBlocks": [
+        "p3_b01",
+        "p3_b02",
+        "p3_b03"
+      ],
+      "flow": [
+        {
+          "block": "p3_b04",
+          "role": "callout"
+        },
+        {
+          "block": "p3_b05",
+          "role": "body"
+        },
+        {
+          "block": "p3_b07",
+          "role": "body"
+        },
+        {
+          "block": "p3_b09",
+          "role": "body"
+        },
+        {
+          "block": "p3_b06",
+          "role": "body"
+        },
+        {
+          "block": "p3_b08",
+          "role": "body"
+        },
+        {
+          "block": "p3_b10",
+          "role": "body"
+        },
+        {
+          "block": "p4_b01",
+          "role": "body"
+        },
+        {
+          "block": "p4_b04",
+          "role": "body"
+        },
+        {
+          "block": "p4_b06",
+          "role": "body"
+        },
+        {
+          "block": "p4_b02",
+          "role": "body"
+        },
+        {
+          "block": "p4_b03",
+          "role": "body"
+        },
+        {
+          "block": "p4_b05",
+          "role": "body"
+        },
+        {
+          "image": "p4_img01",
+          "alt": "傳承交棒",
+          "filename": "02-passing-the-baton.jpg"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "slug": "new-stage-of-life-and-ministry",
+      "type": "article",
+      "category": "教授園地",
+      "title": "邁向人生與服事的新階段",
+      "authors": [
+        {
+          "name": "羅一強",
+          "displayName": "羅一強牧師"
+        }
+      ],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [
+        5,
+        6
+      ],
+      "heroImage": {
+        "image": "p5_img01",
+        "alt": "羅一強牧師與春美師母"
+      },
+      "metadataBlocks": [
+        "p5_b01",
+        "p5_b02",
+        "p5_b03"
+      ],
+      "flow": [
+        {
+          "block": "p5_b04",
+          "role": "dropcap"
+        },
+        {
+          "block": "p5_b05",
+          "role": "lead"
+        },
+        {
+          "block": "p5_b06",
+          "role": "lead"
+        },
+        {
+          "block": "p5_b07",
+          "role": "lead"
+        },
+        {
+          "block": "p5_b08",
+          "role": "lead"
+        },
+        {
+          "block": "p5_b09",
+          "role": "lead"
+        },
+        {
+          "block": "p5_b10",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p5_b12",
+          "role": "body"
+        },
+        {
+          "block": "p5_b15",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p5_b16",
+          "role": "body"
+        },
+        {
+          "block": "p5_b11",
+          "role": "body"
+        },
+        {
+          "block": "p5_b13",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p5_b14",
+          "role": "body"
+        },
+        {
+          "block": "p5_b17",
+          "role": "body"
+        },
+        {
+          "block": "p6_b01",
+          "role": "body"
+        },
+        {
+          "block": "p6_b04",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p6_b05",
+          "role": "body"
+        },
+        {
+          "block": "p6_b02",
+          "role": "body"
+        },
+        {
+          "block": "p6_b03",
+          "role": "body"
+        },
+        {
+          "block": "p6_b06",
+          "role": "body"
+        },
+        {
+          "block": "p6_b07",
+          "role": "bio"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "slug": "campus-updates",
+      "type": "announcement",
+      "category": "學院動態",
+      "title": "學院動態",
+      "authors": [],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [
+        6
+      ],
+      "heroImage": {
+        "image": "p6_img01",
+        "alt": "基督工人神學院校園"
+      },
+      "metadataBlocks": [
+        "p6_b08"
+      ],
+      "flow": [
+        {
+          "block": "p6_b09",
+          "role": "body"
+        },
+        {
+          "block": "p6_b11",
+          "role": "body"
+        },
+        {
+          "block": "p6_b10",
+          "role": "body"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "slug": "word-of-god-and-guidance-of-the-spirit",
+      "type": "article",
+      "category": "佳文精選",
+      "title": "神的話語與聖靈的引導",
+      "authors": [
+        {
+          "name": "賴可中",
+          "displayName": "賴可中牧師"
+        }
+      ],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [
+        7,
+        8,
+        9
+      ],
+      "heroImage": {
+        "image": "p7_img01",
+        "alt": "神的話語與聖靈的引導"
+      },
+      "metadataBlocks": [
+        "p7_b01",
+        "p7_b02",
+        "p7_b03"
+      ],
+      "flow": [
+        {
+          "block": "p7_b04",
+          "role": "dropcap"
+        },
+        {
+          "block": "p7_b05",
+          "role": "lead"
+        },
+        {
+          "block": "p7_b06",
+          "role": "lead"
+        },
+        {
+          "block": "p7_b07",
+          "role": "lead"
+        },
+        {
+          "block": "p7_b08",
+          "role": "lead"
+        },
+        {
+          "block": "p7_b09",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p7_b11",
+          "role": "body"
+        },
+        {
+          "block": "p7_b14",
+          "role": "body"
+        },
+        {
+          "block": "p7_b17",
+          "role": "body"
+        },
+        {
+          "block": "p7_b10",
+          "role": "body"
+        },
+        {
+          "block": "p7_b12",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p7_b13",
+          "role": "body"
+        },
+        {
+          "block": "p7_b15",
+          "role": "body"
+        },
+        {
+          "block": "p7_b16",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p7_b18",
+          "role": "body"
+        },
+        {
+          "block": "p8_b01",
+          "role": "body"
+        },
+        {
+          "block": "p8_b03",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p8_b04",
+          "role": "body"
+        },
+        {
+          "block": "p8_b07",
+          "role": "body"
+        },
+        {
+          "block": "p8_b08",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p8_b09",
+          "role": "body"
+        },
+        {
+          "block": "p8_b12",
+          "role": "body"
+        },
+        {
+          "block": "p8_b15",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p8_b16",
+          "role": "body"
+        },
+        {
+          "block": "p8_b19",
+          "role": "body"
+        },
+        {
+          "block": "p8_b02",
+          "role": "body"
+        },
+        {
+          "block": "p8_b05",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p8_b06",
+          "role": "body"
+        },
+        {
+          "block": "p8_b10",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p8_b11",
+          "role": "body"
+        },
+        {
+          "block": "p8_b13",
+          "role": "body"
+        },
+        {
+          "block": "p8_b14",
+          "role": "body"
+        },
+        {
+          "block": "p8_b17",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p8_b18",
+          "role": "body"
+        },
+        {
+          "block": "p8_b20",
+          "role": "body"
+        },
+        {
+          "block": "p9_b01",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p9_b03",
+          "role": "body"
+        },
+        {
+          "block": "p9_b05",
+          "role": "body"
+        },
+        {
+          "block": "p9_b08",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p9_b09",
+          "role": "body"
+        },
+        {
+          "block": "p9_b11",
+          "role": "body"
+        },
+        {
+          "block": "p9_b13",
+          "role": "body"
+        },
+        {
+          "block": "p9_b14",
+          "role": "body"
+        },
+        {
+          "block": "p9_b15",
+          "role": "body"
+        },
+        {
+          "block": "p9_b02",
+          "role": "body"
+        },
+        {
+          "block": "p9_b04",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p9_b06",
+          "role": "body"
+        },
+        {
+          "block": "p9_b07",
+          "role": "body"
+        },
+        {
+          "block": "p9_b10",
+          "role": "body"
+        },
+        {
+          "block": "p9_b12",
+          "role": "body"
+        }
+      ]
+    }
+  ],
+  "excluded_blocks": [
+    {
+      "block": "p1_b01",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b02",
+      "reason": "issue_date"
+    },
+    {
+      "block": "p1_b03",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b04",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b08",
+      "reason": "motto"
+    },
+    {
+      "block": "p1_b12",
+      "reason": "ats_badge"
+    },
+    {
+      "block": "p1_b15",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p9_b16",
+      "reason": "giving_info"
+    },
+    {
+      "block": "p9_b17",
+      "reason": "giving_info"
+    },
+    {
+      "block": "p9_b18",
+      "reason": "financial_report"
+    },
+    {
+      "block": "p9_b19",
+      "reason": "giving_info"
+    },
+    {
+      "block": "p9_b20",
+      "reason": "giving_info"
+    }
+  ]
+}

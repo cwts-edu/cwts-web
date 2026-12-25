@@ -1,0 +1,66 @@
+{
+  "operations": [
+    {
+      "op": "join_hyphen",
+      "article": "servant-leader-in-the-family",
+      "boundary_id": "p2_b19_l01->p2_b19_l02",
+      "keep_hyphen": false
+    },
+    {
+      "op": "join_hyphen",
+      "article": "servant-leader-in-the-family",
+      "boundary_id": "p2_b18_l01->p2_b18_l02",
+      "keep_hyphen": false
+    },
+    {
+      "op": "join_hyphen",
+      "article": "characteristics-and-practice-of-servant-leadership",
+      "boundary_id": "p4_b09_l01->p4_b09_l02",
+      "keep_hyphen": false
+    },
+    {
+      "op": "split_paragraph",
+      "article": "characteristics-and-practice-of-servant-leadership",
+      "boundary_id": "p4_b17_l07->p4_b21_l00"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "characteristics-and-practice-of-servant-leadership",
+      "boundary_id": "p4_b21_l00->p4_b21_l01"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "characteristics-and-practice-of-servant-leadership",
+      "boundary_id": "p4_b22_l00->p4_b22_l01"
+    },
+    {
+      "op": "merge_paragraph",
+      "article": "followership-in-polycentric-mission",
+      "boundary_id": "p6_b14_l12->p6_b14_l13"
+    },
+    {
+      "op": "join_hyphen",
+      "article": "followership-in-polycentric-mission",
+      "boundary_id": "p6_b10_l04->p6_b10_l05",
+      "keep_hyphen": true
+    },
+    {
+      "op": "join_hyphen",
+      "article": "chinese-theological-leadership-consortium-launch",
+      "boundary_id": "p9_b25_l00->p9_b25_l01",
+      "keep_hyphen": false
+    },
+    {
+      "op": "join_hyphen",
+      "article": "chinese-theological-leadership-consortium-launch",
+      "boundary_id": "p9_b25_l01->p9_b25_l02",
+      "keep_hyphen": false
+    },
+    {
+      "op": "join_hyphen",
+      "article": "cwts-dmin-program-invitation",
+      "boundary_id": "p10_b13_l01->p10_b13_l02",
+      "keep_hyphen": false
+    }
+  ]
+}

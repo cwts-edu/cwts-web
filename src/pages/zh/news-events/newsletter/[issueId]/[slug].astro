@@ -1,0 +1,310 @@
+---
+import { render } from "astro:content";
+import Base from "@layouts/Base.astro";
+import Breadcrumbs from "@components/section/Breadcrumbs.astro";
+import Container from "@components/common/Container.astro";
+import MobileTocDrawer from "@components/newsletter/MobileTocDrawer";
+import RelatedArticles from "@components/newsletter/RelatedArticles.astro";
+import SubscribeWidget from "@components/newsletter/SubscribeWidget.astro";
+import SubscribeFloatingButton from "@components/newsletter/SubscribeFloatingButton.astro";
+import site from "@libs/site";
+import {
+  type NewsletterArticleWithIssue,
+  getAllArticlesWithIssues,
+  getNewsletterArticlesByIssue,
+  getAdjacentIssues,
+  getArticlePrimaryAuthors,
+  getRecommendedArticles,
+  splitAuthorLinkParts,
+  formatAuthorText,
+  formatIssueLabel,
+  getIssueUrl,
+} from "@libs/newsletters";
+
+export async function getStaticPaths() {
+  const articles = await getAllArticlesWithIssues();
+  return articles.map((article) => ({
+    params: {
+      issueId: article.issue.id,
+      slug: article.slug,
+    },
+    props: { article },
+  }));
+}
+
+export interface Props {
+  article: NewsletterArticleWithIssue;
+}
+
+const { article } = Astro.props;
+const { issue } = article;
+const issueLabel = formatIssueLabel(issue.data.year, issue.data.issueNumber);
+const coverImage = "/images/covers/news-events/newsletter.cover.jpg";
+const coverImageUrl = `url('${coverImage}')`;
+
+const [{ Content }, issueArticles, { prev, next }, recommended] =
+  await Promise.all([
+    render(article),
+    getNewsletterArticlesByIssue(issue.id),
+    getAdjacentIssues(issue.id),
+    getRecommendedArticles(article, 6),
+  ]);
+
+const primaryAuthors = getArticlePrimaryAuthors(article);
+const translators = article.data.translators ?? [];
+const editors = article.data.editors ?? [];
+const bodyText = article.body ?? "";
+const gallery = (article.data.gallery ?? []).filter(
+  (photo) => !bodyText.includes(photo.src)
+);
+
+const tocItems = issueArticles.map((item) => ({
+  slug: item.slug,
+  title: item.data.title,
+  subtitle: item.data.subtitle,
+  url: item.url,
+}));
+---
+
+<style define:vars={{ coverImageUrl }}>
+  .title-cover {
+    background-image: var(--coverImageUrl);
+  }
+  .newsletter-gallery-body :global(p:has(img)) {
+    margin-top: 2.25rem;
+    margin-bottom: 0.375rem;
+  }
+  .newsletter-gallery-body :global(p:has(img):first-child) {
+    margin-top: 0;
+  }
+  .newsletter-gallery-body :global(p:has(img) + p:not(:has(img))) {
+    margin-top: 0;
+    margin-bottom: 2.25rem;
+    text-align: center;
+  }
+</style>
+
+<Base
+  title={`${article.data.title} - ${issueLabel} - 基神院訊 - ${site.shortTitle("zh")}`}
+  language="zh"
+  image={article.data.heroImage ?? issue.data.coverImage}
+  hideChatbot={true}
+>
+  <Breadcrumbs slug="zh/news-events/newsletter" showCurrent={true} />
+  <div class="bg-beige">
+    <div class="title-cover bg-cover bg-center">
+      <Container classList={["h-56 md:h-72"]}>
+        <div class="flex h-full w-full items-end py-6">
+          <div class="text-3xl font-semibold text-white md:text-4xl">
+            {issueLabel}
+          </div>
+        </div>
+      </Container>
+    </div>
+
+    <Container classList={["pt-6 pb-12"]}>
+      <nav
+        class="mb-8 flex items-center justify-between gap-4"
+        aria-label="文章導覽"
+      >
+        <div class="flex flex-wrap items-center gap-6 text-xl font-semibold md:text-2xl">
+          <a
+            href={getIssueUrl(issue.id)}
+            class="text-gray-500 transition hover:text-darkviolet"
+          >
+            返回
+          </a>
+          {prev ? (
+            <a
+              href={getIssueUrl(prev.id)}
+              class="text-darkviolet transition hover:text-maxpurple"
+            >
+              上一期
+            </a>
+          ) : (
+            <span aria-disabled="true" class="cursor-not-allowed text-gray-300">上一期</span>
+          )}
+          {next ? (
+            <a
+              href={getIssueUrl(next.id)}
+              class="text-darkviolet transition hover:text-maxpurple"
+            >
+              下一期
+            </a>
+          ) : (
+            <span aria-disabled="true" class="cursor-not-allowed text-gray-300">下一期</span>
+          )}
+        </div>
+
+        <MobileTocDrawer
+          issueLabel={issueLabel}
+          currentSlug={article.slug}
+          items={tocItems}
+          pdfUrl={issue.data.pdf}
+          client:media="(max-width: 1023px)"
+        />
+      </nav>
+
+      <div class="flex flex-col gap-10 lg:flex-row lg:items-start">
+        {/* Desktop left sidebar TOC */}
+        <aside class="hidden lg:sticky lg:top-6 lg:block lg:w-64 lg:shrink-0">
+          <nav class="space-y-3" aria-label="本期文章目錄">
+            {issueArticles.map((item) => {
+              const isCurrent = item.slug === article.slug;
+              return (
+                <a
+                  href={item.url}
+                  aria-current={isCurrent ? "page" : undefined}
+                  class={`block text-sm leading-snug transition ${
+                    isCurrent
+                      ? "font-bold text-darkblue"
+                      : "text-gray-500 hover:text-darkviolet"
+                  }`}
+                >
+                  <div>{item.data.title}</div>
+                  {item.data.subtitle && (
+                    <div class="mt-0.5 text-xs font-normal text-gray-400">
+                      {item.data.subtitle}
+                    </div>
+                  )}
+                </a>
+              );
+            })}
+          </nav>
+
+          <div class="mt-6 border-t border-gray-300 pt-4">
+            <a
+              href={issue.data.pdf}
+              target="_blank"
+              rel="noopener noreferrer"
+              title={`下載 ${issueLabel} 完整 PDF`}
+              class="group block"
+            >
+              <div class="overflow-hidden rounded border border-gray-200 bg-white shadow-sm transition group-hover:shadow-md">
+                <img
+                  src={issue.data.coverImage}
+                  alt={`${issueLabel} 封面`}
+                  class="h-auto w-full object-cover"
+                  loading="lazy"
+                />
+              </div>
+              <span class="mt-2 inline-flex items-center gap-1.5 text-sm font-semibold text-maxpurple transition group-hover:text-darkviolet">
+                下載本期 PDF ↗
+              </span>
+            </a>
+          </div>
+        </aside>
+
+        {/* Main article column */}
+        <article class="min-w-0 flex-1">
+          <header class="mb-6">
+            {article.data.category && (
+              <div class="mb-2 flex items-center">
+                <span class="rounded bg-gray-100 px-2.5 py-0.5 text-xs font-medium text-gray-600">
+                  {article.data.category}
+                </span>
+              </div>
+            )}
+            <h1 class="text-2xl font-bold leading-snug text-darkviolet md:text-3xl">
+              {article.data.title}
+            </h1>
+            {article.data.subtitle && (
+              <p class="mt-1 text-lg font-medium text-maxpurple">
+                {article.data.subtitle}
+              </p>
+            )}
+
+            {primaryAuthors.length > 0 && (
+              <div class="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-base font-semibold text-maxpurple">
+                {primaryAuthors.map((author) => {
+                  const { before, name, after } = splitAuthorLinkParts(author);
+                  return (
+                    <span>
+                      {before && <span class="whitespace-pre-wrap">{before}</span>}
+                      <a
+                        href={author.url}
+                        class="underline decoration-maxpurple/40 underline-offset-4 transition hover:text-darkviolet hover:decoration-darkviolet"
+                      >
+                        {name}
+                      </a>
+                      {after && <span class="whitespace-pre-wrap">{after}</span>}
+                    </span>
+                  );
+                })}
+              </div>
+            )}
+
+            {(translators.length > 0 || editors.length > 0) && (
+              <div class="mt-0.5 flex flex-wrap items-center gap-x-4 gap-y-0.5 text-base font-semibold text-maxpurple">
+                {translators.length > 0 && (
+                  <span>
+                    譯者：{translators.map(formatAuthorText).join("、")}
+                  </span>
+                )}
+                {editors.length > 0 && (
+                  <span>
+                    編輯：{editors.map(formatAuthorText).join("、")}
+                  </span>
+                )}
+              </div>
+            )}
+          </header>
+
+          {article.data.heroImage && article.data.type !== "gallery" && (
+            <figure class="mb-6">
+              <img
+                src={article.data.heroImage}
+                alt={article.data.heroAlt ?? article.data.title}
+                class="h-auto w-full rounded-lg object-cover shadow-sm"
+              />
+              {article.data.heroAlt && (
+                <figcaption class="mt-2 text-center text-sm text-gray-500">
+                  {article.data.heroAlt}
+                </figcaption>
+              )}
+            </figure>
+          )}
+
+          <div
+            class:list={[
+              "prose max-w-none",
+              article.data.type === "gallery" && "newsletter-gallery-body",
+            ]}
+          >
+            <Content />
+          </div>
+
+          {gallery.length > 0 && (
+            <section class="not-prose mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2">
+              {gallery.map((photo) => (
+                <figure class="overflow-hidden rounded-lg border border-gray-200 bg-white shadow-sm">
+                  <img
+                    src={photo.src}
+                    alt={photo.alt}
+                    class="aspect-[4/3] w-full object-cover"
+                    loading="lazy"
+                  />
+                  {(photo.caption || photo.alt) && (
+                    <figcaption class="px-3 py-2 text-center text-sm text-gray-600">
+                      {photo.caption ?? photo.alt}
+                    </figcaption>
+                  )}
+                </figure>
+              ))}
+            </section>
+          )}
+
+          {article.data.authorBio && (
+            <aside class="not-prose mt-8 rounded-lg border-l-4 border-maxpurple bg-white p-5 text-sm leading-relaxed text-gray-700 shadow-sm">
+              {article.data.authorBio}
+            </aside>
+          )}
+        </article>
+      </div>
+
+      <RelatedArticles articles={recommended} />
+      <SubscribeWidget />
+    </Container>
+  </div>
+  <SubscribeFloatingButton />
+</Base>
