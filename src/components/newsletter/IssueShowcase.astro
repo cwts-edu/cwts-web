@@ -17,10 +17,7 @@ const issueLabel = formatIssueLabel(issue.data.year, issue.data.issueNumber);
 
 function formatAuthorMeta(article: NewsletterArticleWithUrl): string {
   const primary = getArticlePrimaryAuthors(article);
-  if (primary.length > 0) {
-    return primary.map(formatAuthorText).join("、");
-  }
-  return article.data.category;
+  return primary.map(formatAuthorText).join("、");
 }
 ---
 
@@ -55,6 +52,13 @@ function formatAuthorMeta(article: NewsletterArticleWithUrl): string {
           class="group flex items-center justify-between gap-4 rounded-lg border border-gray-200 bg-white px-5 py-4 shadow-sm transition hover:border-maxpurple/40 hover:shadow-md"
         >
           <div class="min-w-0">
+            {article.data.category && (
+              <div class="mb-1.5 flex items-center text-xs">
+                <span class="rounded bg-gray-100 px-2 py-0.5 font-medium text-gray-600">
+                  {article.data.category}
+                </span>
+              </div>
+            )}
             <div class="text-base font-bold leading-snug text-darkblue group-hover:text-darkviolet md:text-lg">
               {article.data.title}
               {article.data.subtitle && (

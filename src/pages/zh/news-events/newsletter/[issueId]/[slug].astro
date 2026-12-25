@@ -187,6 +187,13 @@ const tocItems = issueArticles.map((item) => ({
         {/* Main article column */}
         <article class="min-w-0 flex-1">
           <header class="mb-6">
+            {article.data.category && (
+              <div class="mb-2 flex items-center">
+                <span class="rounded bg-gray-100 px-2.5 py-0.5 text-xs font-medium text-gray-600">
+                  {article.data.category}
+                </span>
+              </div>
+            )}
             <h1 class="text-2xl font-bold leading-snug text-darkviolet md:text-3xl">
               {article.data.title}
             </h1>

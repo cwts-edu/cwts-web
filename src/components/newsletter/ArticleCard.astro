@@ -23,10 +23,15 @@ const authors = showAuthor ? getArticlePrimaryAuthors(article) : [];
   href={article.url}
   class="group flex h-full flex-col rounded-lg border border-gray-200 bg-white p-5 shadow-sm transition hover:border-maxpurple/40 hover:shadow-md"
 >
-  <div class="mb-2 flex items-center text-xs">
+  <div class="mb-2 flex flex-wrap items-center gap-2 text-xs">
     <span class="rounded bg-maxpurple/10 px-2 py-0.5 font-medium text-maxpurple">
       {issueLabel}
     </span>
+    {article.data.category && (
+      <span class="rounded bg-gray-100 px-2 py-0.5 font-medium text-gray-600">
+        {article.data.category}
+      </span>
+    )}
   </div>
   <h3 class="text-lg font-bold leading-snug text-darkblue group-hover:text-darkviolet">
     {article.data.title}
