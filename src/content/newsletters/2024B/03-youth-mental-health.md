@@ -25,4 +25,9 @@ heroAlt: 錢澄博士
 
 教會還應當採取一些具有前瞻性的措施，如對教會領袖和青少年家長進行培訓，讓他們能夠分辨精神疾病的徵兆，並具備基本的知識來作出應對；教會還可以考慮標準化精神健康協助的流程，維護精神健康方面的專家列表以提供及時的轉介，並為有困難的青少年家長創立互助團體。當教會帶著關懷與理解去面對挑戰時，就能成為青少年得到支持和鼓勵的處所，在精神健康的旅程中陪伴同行。
 
-> **1.** Centers for Disease Control and Prevention. Youth Risk Behavior Surveillance System (YRBSS) (2021). https://www.cdc.gov/healthyyouth/data/yrbs/pdf/ YRBS_Data-Summary-Trends_Report2023_508.pdf **2.** Solmi, M., Radua, J., Olivola,  M., Croce, E., Soardo, L., Salazar de Pablo, G., ... & Fusar-Poli, P. (2022). Age at onset of mental disorders worldwide: large-scale meta-analysis of 192 epidemiological studies. Molecular psychiatry, 27(1), 281-295.
+---
+
+## 註釋
+
+1. Centers for Disease Control and Prevention. Youth Risk Behavior Surveillance System (YRBSS) (2021). https://www.cdc.gov/healthyyouth/data/yrbs/pdf/YRBS_Data-Summary-Trends_Report2023_508.pdf
+2. Solmi, M., Radua, J., Olivola,  M., Croce, E., Soardo, L., Salazar de Pablo, G., ... & Fusar-Poli, P. (2022). Age at onset of mental disorders worldwide: large-scale meta-analysis of 192 epidemiological studies. Molecular psychiatry, 27(1), 281-295.

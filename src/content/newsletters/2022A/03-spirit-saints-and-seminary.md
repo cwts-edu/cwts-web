@@ -42,4 +42,10 @@ pages:
 
 今日的神學院存在的目的，除了培植將來全職牧者，是幫助教會培養裝備同為祭司的信徒，甚至大部分包括職場事奉和雙職事奉的信徒。這使神學院不得不反思第三方面的重點：從目的到課程 (From Purpose to Programs)，即更具體的更新神學院的課程，使神學教育普及化，最終全球化。筆者會在不久的將來繼續探索和闡述此重點，使教會和神學院能更有效的彼此配搭，興起更多信徒祭司 (Christian priesthood)，成全基督對教會的呼召。
 
-> 2 Peter L. H. Tie, “Spirit, Scripture, Saints, and Seminary: Toward a Re-appropriation of ‘Spirit Illumination’ in ‘Scripture Interpretation’ for Seminarians,” in Spirit Wind: The Doctrine of the Holy Spirit in Global Theology—A Chinese Perspective, edited by Peter L. H. Tie and Justin T. T. Tan (Eugene, OR: Pickwick, 2020), 8. 3 George M. Marsden, The Soul of the American University Revisited: From Protestant to Postsecular (New York: Oxford University Press, 2021), 32. 4 Wayne Grudem, Systematic Theology: An Introduction to Biblical Doctrine, second edition (Grand Rapids: Zondervan, 2020), 1255.
+---
+
+## 註釋
+
+2. Peter L. H. Tie, “Spirit, Scripture, Saints, and Seminary: Toward a Re-appropriation of ‘Spirit Illumination’ in ‘Scripture Interpretation’ for Seminarians,” in Spirit Wind: The Doctrine of the Holy Spirit in Global Theology—A Chinese Perspective, edited by Peter L. H. Tie and Justin T. T. Tan (Eugene, OR: Pickwick, 2020), 8.
+3. George M. Marsden, The Soul of the American University Revisited: From Protestant to Postsecular (New York: Oxford University Press, 2021), 32.
+4. Wayne Grudem, Systematic Theology: An Introduction to Biblical Doctrine, second edition (Grand Rapids: Zondervan, 2020), 1255.

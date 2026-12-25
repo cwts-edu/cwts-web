@@ -32,4 +32,8 @@ pages:
 
 > Dr. David S. Dockery，著名神學家，曾任聯合大學和三一神學院院長，以及福音派神學協會會長，基神首屆“陳道明講堂”首席講員。本文是根據他講堂信息內容整理而成。
 
-> 1本文摘譯自Dockery博士編著的《神學，教會與服事：神學教育手冊》一書的第一章。（Theology, Church and Ministry: A Handbook for Theological Education, David S. Dockery, edited , B&H Academic, Nashville, Tennessee, 2017 ）原文腳註有刪減。
+---
+
+## 註釋
+
+1. 本文摘譯自Dockery博士編著的《神學，教會與服事：神學教育手冊》一書的第一章。（Theology, Church and Ministry: A Handbook for Theological Education, David S. Dockery, edited , B&H Academic, Nashville, Tennessee, 2017 ）原文腳註有刪減。

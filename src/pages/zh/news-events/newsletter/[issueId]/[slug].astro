@@ -177,9 +177,20 @@ const tocItems = issueArticles.map((item) => ({
               href={issue.data.pdf}
               target="_blank"
               rel="noopener noreferrer"
-              class="inline-flex items-center gap-1.5 text-sm font-semibold text-maxpurple transition hover:text-darkviolet"
+              title={`下載 ${issueLabel} 完整 PDF`}
+              class="group block"
             >
-              下載本期 PDF ↗
+              <div class="overflow-hidden rounded border border-gray-200 bg-white shadow-sm transition group-hover:shadow-md">
+                <img
+                  src={issue.data.coverImage}
+                  alt={`${issueLabel} 封面`}
+                  class="h-auto w-full object-cover"
+                  loading="lazy"
+                />
+              </div>
+              <span class="mt-2 inline-flex items-center gap-1.5 text-sm font-semibold text-maxpurple transition group-hover:text-darkviolet">
+                下載本期 PDF ↗
+              </span>
             </a>
           </div>
         </aside>

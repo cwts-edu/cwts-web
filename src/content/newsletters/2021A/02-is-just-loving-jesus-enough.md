@@ -27,20 +27,16 @@ heroAlt: 僅僅愛耶穌就足夠了嗎？
 
 「愛」巴哈伊信仰（The Bahá’í Faith）的耶穌與「愛」基督教的耶穌是同一回事嗎？他們是同一位主嗎？巴哈伊信仰教義宣信的耶穌是眾多「神聖教育者」的其中之一；其他包括：亞伯拉罕、克利須那、瑣羅亞斯德、摩西、佛陀、穆罕默德和巴哈歐拉。8 在這麼多「聖使」中，只愛耶穌，這似乎是偏愛。巴哈伊信仰的耶穌是復活了，但這是屬於靈性的復活。9所以，當我們留心去認識和比較「神學真理」（特別是有關耶穌的信仰）時，我們會體悟到我們不能只對他人說「僅僅愛耶穌就夠了！」；「愛耶穌」的前提是要真知道祂的身份和工作，並且當我們繼續更深認識這位耶穌時，我們才會更加愛祂（to know who he is and what he does, and to continue to know Jesus in order to love him more deeply）。認識「神學真理」促使我們要向他人傳講這位真實的耶穌，因知道「他們所愛的耶穌」和「我們所愛的耶穌」是徹底不同的！學習神學不但幫助我們真知道為何要「緊緊地愛耶穌」，而且更是理解為何要「單單地愛耶穌」！（Learning theology helps us know not only why we love Jesus dearly, but also why we love Jesus ALONE!）
 
-> 1. 參太 22:35-38; 10:37-39; 路 14:26-27, 33。
+---
 
-> 2. 參 https://www.bahai.org/zh/ 。
+## 註釋
 
-> 3. 「客觀的信仰」 (objective faith) 包括: “Sound doctrine”; NIV英文聖經都用“sound doctrine” (參1Tim 1:10-11; 6:3; 1:10-11, 13; Titus 1:9; 2:1)。中文和合本聖經將“sound doctrine”譯作：「正道的事」(提前 1:10)；「敬虔的道理」(提前 6:3)；「純正話語」(提後 1:13);「真實的道理」(提多 1:9)；「純正的道理」(提多 2:1)。基本上，“sound doctrine”是指先知/使徒從神領受的啟示，之後被保存和傳承的中心信仰教義。一個典型例子：《使徒信經》可視為從使徒們所領受和傳遞下來的神學教義。
-
-> 4. 筆者使用「神學真理」(theological truths) 一詞，相等於「神學命題」(theological propositions) 的定義：「簡潔表明實況（實情）的語句/陳述。」Concise and indicative theological statement(s) that represent(s) facts, realities, or truths, concerning all things theological, such as about God, Christ, Holy Spirit, salvation, etc. 舉例: 《尼西亞信經》是用「神學命題」的方式表達。「神學」（有關神、神和人的論述）可用敘述、預言、箴言、詩類、比喻等的方式表達； See “Lesson 3: Propositions in Systematics,” http://eplayer.thirdmill.org/player/lessons/BST3text.html.然而，從系統神學的角度，筆者認為以上所有方式始終也必須配合使用「神學命題」或「神學真理」的方式才能更明確傳達信仰的內容。
-
-> 5. 原文只有 πίγνωσις ἐ 「knowledge 知識」一字，沒有「真」字。
-
-> 6. 「口」和「心」(羅 10:9-10)指全人的委身於這位耶穌 (the whole person commits to Jesus)，就是「神學真理」所指「從死裡復活的主」。
-
-> 7.比較林前15:17：「基督若沒有復活，你們的信便是徒然，你們仍在罪裡」。
-
-> 8. 巴哈歐拉(Bahá’u’lláh)「是這些聖使中最新的一位，祂解釋說世上的宗教來自同一个源頭，各個時期的宗教本質上是從上帝而來的同一宗教的接續篇章」。 https://www.bahai.org/zh/。
-
-> 9. Bahá’u’lláh held to Jesus’ spiritual resurrection. J. Warner Wallace, “Who is Jesus, According to Other Religions?” (December 4, 2017); https://coldcasechristianity.com/writings/who-is-jesus-according-to-other-religions/。
+1. 參太 22:35-38; 10:37-39; 路 14:26-27, 33。
+2. 參 https://www.bahai.org/zh/ 。
+3. 「客觀的信仰」 (objective faith) 包括: “Sound doctrine”; NIV英文聖經都用“sound doctrine” (參1Tim 1:10-11; 6:3; 1:10-11, 13; Titus 1:9; 2:1)。中文和合本聖經將“sound doctrine”譯作：「正道的事」(提前 1:10)；「敬虔的道理」(提前 6:3)；「純正話語」(提後 1:13);「真實的道理」(提多 1:9)；「純正的道理」(提多 2:1)。基本上，“sound doctrine”是指先知/使徒從神領受的啟示，之後被保存和傳承的中心信仰教義。一個典型例子：《使徒信經》可視為從使徒們所領受和傳遞下來的神學教義。
+4. 筆者使用「神學真理」(theological truths) 一詞，相等於「神學命題」(theological propositions) 的定義：「簡潔表明實況（實情）的語句/陳述。」Concise and indicative theological statement(s) that represent(s) facts, realities, or truths, concerning all things theological, such as about God, Christ, Holy Spirit, salvation, etc. 舉例: 《尼西亞信經》是用「神學命題」的方式表達。「神學」（有關神、神和人的論述）可用敘述、預言、箴言、詩類、比喻等的方式表達； See “Lesson 3: Propositions in Systematics,” http://eplayer.thirdmill.org/player/lessons/BST3text.html.然而，從系統神學的角度，筆者認為以上所有方式始終也必須配合使用「神學命題」或「神學真理」的方式才能更明確傳達信仰的內容。
+5. 原文只有 πίγνωσις ἐ 「knowledge 知識」一字，沒有「真」字。
+6. 「口」和「心」(羅 10:9-10)指全人的委身於這位耶穌 (the whole person commits to Jesus)，就是「神學真理」所指「從死裡復活的主」。
+7. 比較林前15:17：「基督若沒有復活，你們的信便是徒然，你們仍在罪裡」。
+8. 巴哈歐拉(Bahá’u’lláh)「是這些聖使中最新的一位，祂解釋說世上的宗教來自同一个源頭，各個時期的宗教本質上是從上帝而來的同一宗教的接續篇章」。 https://www.bahai.org/zh/。
+9. Bahá’u’lláh held to Jesus’ spiritual resurrection. J. Warner Wallace, “Who is Jesus, According to Other Religions?” (December 4, 2017); https://coldcasechristianity.com/writings/who-is-jesus-according-to-other-religions/。

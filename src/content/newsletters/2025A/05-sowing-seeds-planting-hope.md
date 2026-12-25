@@ -38,4 +38,10 @@ heroAlt: Lawrence Ko牧師
 
 隨著2 1 世紀城市化的加速發展，城市教會有機會也有責任積極參與塑造城市與文化。「我們塑造城市，而城市也塑造我們。」作為信仰共同體，我們應當成為最具愛心與希望的群體。當我們依靠上帝的幫助，面對氣候危機，播撒愛與希望的種子時，我們便成為超越文化、引領轉型的使者。3
 
-> 1. Walter Bruggemann, Sabbath as Resistance: Saying No to the Culture of Now. Westminster John Know Press (2017) 2. See “Environmental Stewardship and Priesthood of Creation” in Lawrence Ko, From the Desert to the City: Christians in Creation Care. Ethos Institute, (2020). 3. See Emily Soh, “We shape our city, and our city shapes us” in Lawrence Ko, ed. Ethnic Rhythms: Life in the Global City. Singapore Centre for Global Mission, (2015).
+---
+
+## 註釋
+
+1. Walter Bruggemann, Sabbath as Resistance: Saying No to the Culture of Now. Westminster John Know Press (2017).
+2. See “Environmental Stewardship and Priesthood of Creation” in Lawrence Ko, From the Desert to the City: Christians in Creation Care. Ethos Institute, (2020).
+3. See Emily Soh, “We shape our city, and our city shapes us” in Lawrence Ko, ed. Ethnic Rhythms: Life in the Global City. Singapore Centre for Global Mission, (2015).
