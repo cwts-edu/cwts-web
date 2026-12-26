@@ -51,7 +51,11 @@ Produces under `tools/newsletter-parser/work/<ISSUE>/`:
 2. Inspect candidate photos in `images_raw/` as needed. Watch for rotated/cropped InDesign XObjects (compare raw pixel aspect ratio vs rendered bbox) — use `page_crop` when the raw XObject is rotated or clipped differently on the page.
 3. Write `tools/newsletter-parser/manifests/<ISSUE>/manifest.json`:
    - Issue metadata (`issueId`, `year`, `issueNumber`, `publishDate`, `chineseDate`, `title`, `pdf`, `coverImage`, optional `financialReport`, `boardOfDirectors`).
-   - Ordered `articles` array with cleaned `authors`/`speakers`/`translators`/`editors`, `metadataBlocks`, `heroImage`, and exact column-order `flow`.
+   - Ordered `articles` array with:
+     - `type` (`article` | `gallery` | `announcement` | `courses`) — see [manifest-schema.md](./references/manifest-schema.md#article-type--category). Only `type: "article"` appears in `延伸閱讀` recommendations.
+     - `category` — exact PDF section/column header (e.g. `院長的話`, `神學園地`, `學院動態`).
+     - Contributors (`authors`/`speakers`/`translators`/`editors`) as `{ name, displayName? }` — canonical short `name` for indexing/links and exact PDF byline `displayName` when it differs.
+     - `metadataBlocks`, `heroImage`, and exact column-order `flow`.
    - Complete `excluded_blocks` list (masthead, date, motto, ATS badge, board list, page numbers, off-page clipped artifacts, back-cover mailer, flyer overlays).
 
 ### Pass 3 — Deterministic Assembly & Draft Review
@@ -63,9 +67,11 @@ tools/newsletter-parser/.venv/bin/python tools/newsletter-parser/assemble.py \
 1. Read `tools/newsletter-parser/work/<ISSUE>/review_queue.json`.
 2. Skim the generated Markdown files in `src/content/newsletters/<ISSUE>/` for:
    - Unresolved hyphenated English wraps (`join_hyphen` with `keep_hyphen: true|false`).
-   - Inline subheadings needing `set_heading` (single `line_id` or multi-line `line_ids`).
+   - Heading hierarchy — top-level article subheadings should start at `##` (avoid `h1 → h3` jumps); use `set_heading` (single `line_id` or multi-line `line_ids`).
+   - Decorative bullets (`■`, `▓`, `•`, `●`) — promote bold lead-ins and standalone bold Q&A prompts to headings, and regular-font lists to tight Markdown bullet lists (`- `).
    - Wrong paragraph splits/merges (`split_paragraph` / `merge_paragraph`).
    - Any non-standard list items needing explicit `set_list_item` (`ordered` or `unordered`).
+   - Numbered footnotes — unify into a bottom `---` + `## 註釋` + tight ordered list (`1. ...`, `2. ...`).
    - Stray Private-Use-Area / Wingdings bullets (`strip_marker`).
 
 ### Pass 4 — Constrained Refinement & Zero-Hallucination Gate
@@ -80,4 +86,4 @@ tools/newsletter-parser/.venv/bin/python tools/newsletter-parser/assemble.py \
    - **Character Fidelity**: every article `exact_match: true`.
    - **Block Accounting**: `accounted_blocks == total_blocks`, empty `missing_blocks` / `unknown_blocks`.
    - **Image Integrity**: `missing_images: []`, `orphan_images: []`.
-4. Visually spot-check exported images in `public/images/newsletters/<ISSUE>/` (especially any `page_crop` renders or alpha PNGs).
+4. Visually spot-check exported JPEGs in `public/images/newsletters/<ISSUE>/` (especially any `page_crop` renders, flattened alpha images, and orientation).

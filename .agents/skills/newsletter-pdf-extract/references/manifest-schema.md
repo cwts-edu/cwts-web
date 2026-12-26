@@ -71,6 +71,14 @@
 }
 ```
 
+### Article `type` & `category`
+- `type` (required — controls rendering and `延伸閱讀` recommendation eligibility):
+  - `"article"` — authored essays, sermons, interviews, testimonies, and feature articles (**only `type: "article"` entries appear in `延伸閱讀` recommendations**).
+  - `"gallery"` — photo-spread pages (`MSTB集錦`, `活動剪影`, etc.); `heroImage` is hidden on the page and captions are centered under each photo.
+  - `"announcement"` — unauthored seminary/alumni/faculty updates, giving notices, and event flyers (e.g. `學院動態`, `教授動態`, `校友消息`, `奉獻支持`, `BABC` promos).
+  - `"courses"` — unauthored course schedules, certificate listings, and recruitment pages (e.g. `課程招生`, `課程安排`, `春季證書課程`).
+- `category` (required) — exact PDF section/column header (e.g. `"院長的話"`, `"神學園地"`, `"學院動態"`, `"新生見證"`), rendered as a gray pill tag above titles and next to the issue tag on cards.
+
 ### Contributor fields (`authors`, `speakers`, `translators`, `editors`)
 - `name` (required) — canonical short name used for author indexing, filtering, and link URLs (e.g. `"蔡明謀"`).
 - `displayName` (optional) — exact PDF byline long form (e.g. `"院長蔡明謀牧師/博士"`, `"Joey Fung PhD, Fuller Theological Seminary, School of Psychology & Marriage and Family Therapy"`). When present, templates display `displayName` verbatim and link only the `name` substring inside it; otherwise `name` is shown.
@@ -80,7 +88,7 @@
 - `lead` / `body` / `list_item` — assembled with CJK-aware line joining and geometric paragraph-break detection. Sequential Arabic-numbered `body` paragraphs (`1.`..`N.`, ≥2 items) are auto-converted into tight CommonMark ordered lists (`1. ...\n2. ...`).
 - `ordered_list_item` / `unordered_list_item` — explicitly emit tight Markdown ordered (`1. ...`) or unordered (`- ...`) list items.
 - `heading` / `subheading` — emits `#` headings (uses `level`, default `2` for `heading`, `3+` for `subheading`).
-- `callout` / `footnote` — emits Markdown blockquote (`>`).
+- `callout` / `footnote` — emits Markdown blockquote (`>`). For numbered footnotes at the end of an article, prefer unifying them into a bottom `---` separator followed by `## 註釋` and a tight Markdown ordered list (`1. ...`, `2. ...`); keep unnumbered editorial notes as `>` blockquotes.
 - `bio` — extracted deterministically into frontmatter `authorBio` (still checked by character-fidelity gate!).
 - `caption` — used internally for `caption_block` on images/gallery items; leading `■` bullet is logged and stripped cleanly.
 - Optional `lines: [0, 1, ...]` selects 0-based line indices when splitting a single block (also works on gallery image items alongside `caption_block` when one block holds captions for multiple photos).
@@ -88,8 +96,8 @@
 Inline **bold** formatting is automatically preserved for `body`, `callout`, `list_item`, `ordered_list_item`, `unordered_list_item`, and `footnote` roles whenever a span uses a bold CJK/Latin font distinct from the article's dominant body font (trailing `：:，、；` punctuation is trimmed outside closing `**`, and `<strong>...</strong>` is emitted if CommonMark flanking would fail).
 
 ### Image specs (`heroImage` or `flow` item)
-- `{"image": "pX_imgYY", "alt": "...", "filename": "optional"}` — optimizes extracted raw image from `images_raw/`.
-- `{"page_crop": {"page": N, "rect": [x0, y0, x1, y1], "dpi": 200}, "alt": "...", "filename": "optional"}` — renders cropped PDF region directly at target DPI (fixes rotated/clipped InDesign XObjects).
+- `{"image": "pX_imgYY", "alt": "...", "filename": "optional"}` — optimizes extracted raw image from `images_raw/`. Alpha-channel images (`RGBA`/`LA`/transparent `P`) are flattened onto a solid white background and saved as progressive JPEGs (`max_width=1400`).
+- `{"page_crop": {"page": N, "rect": [x0, y0, x1, y1], "dpi": 200}, "alt": "...", "filename": "optional"}` — renders cropped PDF region directly at target DPI as a progressive JPEG (fixes rotated/clipped InDesign XObjects).
 
 ## `patches.json` (`tools/newsletter-parser/manifests/<ISSUE>/patches.json`)
 

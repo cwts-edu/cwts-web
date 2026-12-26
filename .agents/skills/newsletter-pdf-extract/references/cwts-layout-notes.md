@@ -16,11 +16,11 @@
 - **RTL spans**: Occasional Hebrew/Greek words appear in theology/testimony articles (e.g. `2025C` p.6). `assemble.py` flags them in `review_queue.json` (`type: "rtl_span"`).
 
 ## Common Byline Patterns
-- `文/院長蔡明謀牧師/博士 翻譯整理/金 甌` → `authors: [{name: "蔡明謀", title: "院長/牧師/博士"}]`, `translators: [{name: "金甌", role: "翻譯整理"}]`
-- `Joey Fung PhD, Fuller Theological Seminary, ... 翻譯/金 甌` → `authors: [{name: "Joey Fung", title: "PhD", affiliation: "..."}]`, `translators: [{name: "金甌"}]`
-- `講員/呂紹昌牧師/博士/基神榮譽院長 整理 倪國旭` → `speakers: [...]`, `editors: [...]`
-- `講員/鄒永恆博士 文/金甌姐妹根據大會錄音整理` → `speakers: [...]`, `editors: [...]`
-- `文/實踐神學副教授 羅一強牧師/博士` → `authors: [{name: "羅一強", title: "實踐神學副教授/牧師/博士"}]`
+- `文/院長蔡明謀牧師/博士 翻譯整理/金 甌` → `authors: [{name: "蔡明謀", displayName: "院長蔡明謀牧師/博士"}]`, `translators: [{name: "金甌"}]`
+- `Joey Fung PhD, Fuller Theological Seminary, ... 翻譯/金 甌` → `authors: [{name: "Joey Fung", displayName: "Joey Fung PhD, Fuller Theological Seminary, ..."}]`, `translators: [{name: "金甌"}]`
+- `講員/呂紹昌牧師/博士/基神榮譽院長 整理 倪國旭` → `speakers: [{name: "呂紹昌", displayName: "呂紹昌牧師/博士/基神榮譽院長"}]`, `editors: [{name: "倪國旭"}]`
+- `講員/鄒永恆博士 文/金甌姐妹根據大會錄音整理` → `speakers: [{name: "鄒永恆", displayName: "鄒永恆博士"}]`, `editors: [{name: "金甌", displayName: "金甌姐妹"}]`
+- `文/實踐神學副教授 羅一強牧師/博士` → `authors: [{name: "羅一強", displayName: "實踐神學副教授 羅一強牧師/博士"}]`
 
 ## Special Content Types
 - **Photo galleries (`MSTB集錦`, etc.)**: Use `"type": "gallery"`. Pair each image/crop with its `caption_block`. Leading `■` bullets in captions are stripped and logged automatically.

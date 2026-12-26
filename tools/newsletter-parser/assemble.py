@@ -121,13 +121,14 @@ def _export_optimized_image(
             new_h = int(round(im.height * (max_width / im.width)))
             im = im.resize((max_width, new_h), Image.Resampling.LANCZOS)
         if has_alpha:
-            final_path = dest_path.with_suffix(".png")
-            im.save(final_path, format="PNG", optimize=True)
-        else:
-            final_path = dest_path.with_suffix(".jpg")
-            if im.mode != "RGB":
-                im = im.convert("RGB")
-            im.save(final_path, format="JPEG", quality=jpeg_quality, optimize=True)
+            rgba = im.convert("RGBA")
+            bg = Image.new("RGB", rgba.size, (255, 255, 255))
+            bg.paste(rgba, mask=rgba.split()[3])
+            im = bg
+        elif im.mode != "RGB":
+            im = im.convert("RGB")
+        final_path = dest_path.with_suffix(".jpg")
+        im.save(final_path, format="JPEG", quality=jpeg_quality, optimize=True, progressive=True)
     return final_path.name
 
 
@@ -149,7 +150,7 @@ def _render_page_crop(
         new_h = int(round(img.height * (max_width / img.width)))
         img = img.resize((max_width, new_h), Image.Resampling.LANCZOS)
     final_path = dest_path.with_suffix(".jpg")
-    img.save(final_path, format="JPEG", quality=jpeg_quality, optimize=True)
+    img.save(final_path, format="JPEG", quality=jpeg_quality, optimize=True, progressive=True)
     return final_path.name
 
 
