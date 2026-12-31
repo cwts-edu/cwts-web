@@ -1,0 +1,79 @@
+---
+import Base from "@layouts/Base.astro";
+import Breadcrumbs from "@components/section/Breadcrumbs.astro";
+import Container from "@components/common/Container.astro";
+import ArticleCard from "@components/newsletter/ArticleCard.astro";
+import SubscribeWidget from "@components/newsletter/SubscribeWidget.astro";
+import SubscribeFloatingButton from "@components/newsletter/SubscribeFloatingButton.astro";
+import site from "@libs/site";
+import {
+  type NewsletterAuthorSummary,
+  getAllNewsletterAuthors,
+  getNewsletterArticlesByAuthor,
+} from "@libs/newsletters";
+
+export async function getStaticPaths() {
+  const authors = await getAllNewsletterAuthors();
+  return authors.map((summary) => ({
+    params: { author: summary.slug },
+    props: { summary },
+  }));
+}
+
+export interface Props {
+  summary: NewsletterAuthorSummary;
+}
+
+const { summary } = Astro.props;
+const articles = await getNewsletterArticlesByAuthor(summary.slug);
+const coverImage = "/images/covers/news-events/newsletter.cover.jpg";
+const coverImageUrl = `url('${coverImage}')`;
+---
+
+<style define:vars={{ coverImageUrl }}>
+  .title-cover {
+    background-image: var(--coverImageUrl);
+  }
+</style>
+
+<Base
+  title={`${summary.name} - 基神院訊 - ${site.shortTitle("zh")}`}
+  language="zh"
+  hideChatbot={true}
+>
+  <Breadcrumbs slug="zh/news-events/newsletter" showCurrent={true} />
+  <div class="bg-beige">
+    <div class="title-cover bg-cover bg-center">
+      <Container classList={["h-56 md:h-72"]}>
+        <div class="flex h-full w-full items-end py-6">
+          <h1 class="text-3xl font-semibold text-white md:text-4xl">
+            {summary.name}
+          </h1>
+        </div>
+      </Container>
+    </div>
+
+    <Container classList={["pt-6 pb-12"]}>
+      <div class="mb-8 flex flex-wrap items-center justify-between gap-4">
+        <a
+          href="/zh/news-events/newsletter/"
+          class="text-xl font-semibold text-gray-500 transition hover:text-darkviolet"
+        >
+          ← 返回基神院訊
+        </a>
+        <div class="text-sm font-medium text-gray-600">
+          共 {articles.length} 篇文章
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-4">
+        {articles.map((article) => (
+          <ArticleCard article={article} />
+        ))}
+      </div>
+
+      <SubscribeWidget />
+    </Container>
+  </div>
+  <SubscribeFloatingButton />
+</Base>

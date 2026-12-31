@@ -1,0 +1,136 @@
+{
+  "issue": "2020A",
+  "operations": [
+    {
+      "op": "join_hyphen",
+      "article": "2020-mcm-launch",
+      "boundary_id": "p4_b08_l01->p4_b08_l02",
+      "keep_hyphen": false
+    },
+    {
+      "op": "join_hyphen",
+      "article": "2020-babc",
+      "boundary_id": "p7_b04_l01->p7_b04_l02",
+      "keep_hyphen": false
+    },
+    {
+      "op": "split_paragraph",
+      "article": "2019-matching-gift-thanksgiving",
+      "boundary_id": "p6_b20_l00->p6_b20_l01"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "2019-matching-gift-thanksgiving",
+      "boundary_id": "p6_b20_l02->p6_b20_l03"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "2019-matching-gift-thanksgiving",
+      "boundary_id": "p6_b20_l04->p6_b20_l05"
+    },
+    {
+      "op": "merge_paragraph",
+      "article": "campus-news",
+      "boundary_id": "p6_b26_l11->p6_b27_l00"
+    },
+    {
+      "op": "merge_paragraph",
+      "article": "campus-news",
+      "boundary_id": "p6_b27_l11->p6_b28_l00"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "campus-news",
+      "boundary_id": "p6_b26_l03->p6_b26_l04"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "campus-news",
+      "boundary_id": "p6_b26_l08->p6_b26_l09"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "campus-news",
+      "boundary_id": "p6_b27_l00->p6_b27_l01"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "campus-news",
+      "boundary_id": "p6_b27_l03->p6_b27_l04"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "campus-news",
+      "boundary_id": "p6_b27_l09->p6_b27_l10"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "campus-news",
+      "boundary_id": "p6_b28_l00->p6_b28_l01"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "campus-news",
+      "boundary_id": "p6_b28_l06->p6_b28_l07"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "campus-news",
+      "boundary_id": "p6_b28_l08->p6_b28_l09"
+    },
+    {
+      "op": "strip_marker",
+      "article": "campus-news",
+      "line_id": "p6_b26_l00",
+      "marker": "■"
+    },
+    {
+      "op": "strip_marker",
+      "article": "campus-news",
+      "line_id": "p6_b26_l04",
+      "marker": "■"
+    },
+    {
+      "op": "strip_marker",
+      "article": "campus-news",
+      "line_id": "p6_b26_l09",
+      "marker": "■"
+    },
+    {
+      "op": "strip_marker",
+      "article": "campus-news",
+      "line_id": "p6_b27_l01",
+      "marker": "■"
+    },
+    {
+      "op": "strip_marker",
+      "article": "campus-news",
+      "line_id": "p6_b27_l04",
+      "marker": "■"
+    },
+    {
+      "op": "strip_marker",
+      "article": "campus-news",
+      "line_id": "p6_b27_l10",
+      "marker": "■"
+    },
+    {
+      "op": "strip_marker",
+      "article": "campus-news",
+      "line_id": "p6_b28_l01",
+      "marker": "■"
+    },
+    {
+      "op": "strip_marker",
+      "article": "campus-news",
+      "line_id": "p6_b28_l07",
+      "marker": "■"
+    },
+    {
+      "op": "strip_marker",
+      "article": "campus-news",
+      "line_id": "p6_b28_l09",
+      "marker": "■"
+    }
+  ]
+}

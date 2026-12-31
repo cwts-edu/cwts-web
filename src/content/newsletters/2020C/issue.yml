@@ -1,0 +1,37 @@
+issueId: 2020C
+year: 2020
+issueNumber: 3
+publishDate: 2020-07
+chineseDate: 二○二○年七月
+title: 畢業：非常的典禮 非凡的委身
+pdf: /docs/newsletter/newsletter-2020C.pdf
+coverImage: /docs/newsletter/newsletter-2020C.pdf.cover.png
+financialReport:
+  title: 財務報告
+  annualBudgetLabel: 2020年年度總預算
+  annualBudget: $1,759,192
+  period: 2020年1至6月財務報告
+  items:
+  - label: 收入
+    amount: $642,960.66
+  - label: 支出
+    amount: $660,238.97
+  - label: 結餘
+    amount: -$17,278.31
+boardOfDirectors:
+  year: 2020
+  officers:
+  - role: 主席
+    name: 孫雅各牧師
+  - role: 榮譽主席
+    name: 陳道明牧師
+  - role: 文書
+    name: 黃呈松博士
+  - role: 財政
+    name: 趙連春博士
+  members:
+  - 饒孝柏博士
+  - 陳鎮和先生
+  - 宋仲虎弟兄
+  - 李光陵牧師
+  - 呂紹昌牧師

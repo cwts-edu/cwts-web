@@ -1,0 +1,23 @@
+{
+  "issue": "2024A",
+  "operations": [
+    {
+      "op": "join_hyphen",
+      "article": "hold-vision-ignite-commitment",
+      "boundary_id": "p2_b05_l05->p2_b05_l06",
+      "keep_hyphen": false
+    },
+    {
+      "op": "join_hyphen",
+      "article": "beautiful-feet",
+      "boundary_id": "p3_b10_l08->p3_b10_l09",
+      "keep_hyphen": false
+    },
+    {
+      "op": "join_hyphen",
+      "article": "beautiful-feet",
+      "boundary_id": "p3_b09_l01->p3_b09_l02",
+      "keep_hyphen": false
+    }
+  ]
+}

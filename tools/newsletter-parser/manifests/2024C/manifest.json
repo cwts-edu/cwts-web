@@ -1,0 +1,1065 @@
+{
+  "issueId": "2024C",
+  "year": 2024,
+  "issueNumber": 3,
+  "publishDate": "2024-12",
+  "chineseDate": "二○二四年十二月",
+  "title": "培育僕人領袖",
+  "pdf": "/docs/newsletter/newsletter-2024C.pdf",
+  "coverImage": "/docs/newsletter/newsletter-2024C.pdf.cover.png",
+  "financialReport": {
+    "title": "2024年財務報告",
+    "annualBudgetLabel": "2024年年度總預算",
+    "annualBudget": "$2,495,699",
+    "period": "2024年1至11月報告",
+    "items": [
+      {
+        "label": "收入",
+        "amount": "$1,806,611.81"
+      },
+      {
+        "label": "支出",
+        "amount": "$1,641,497.79"
+      },
+      {
+        "label": "結餘",
+        "amount": "$165,114.02"
+      }
+    ],
+    "sourceBlocks": [
+      "p11_b14",
+      "p11_b18",
+      "p11_b19",
+      "p11_b21",
+      "p11_b22",
+      "p11_b23",
+      "p11_b24"
+    ]
+  },
+  "boardOfDirectors": {
+    "year": 2024,
+    "officers": [
+      {
+        "role": "榮譽主席",
+        "name": "陳道明牧師/博士"
+      },
+      {
+        "role": "主席",
+        "name": "呂紹昌牧師/博士"
+      },
+      {
+        "role": "副主席",
+        "name": "陳鎮和弟兄"
+      },
+      {
+        "role": "文書",
+        "name": "李光陵牧師/博士"
+      },
+      {
+        "role": "財政",
+        "name": "趙連春博士"
+      }
+    ],
+    "members": [
+      "宋曹琍璇姐妹",
+      "陳海峰博士",
+      "歐陽貫宗牧師",
+      "單儉長老",
+      "蔡明謀牧師/博士"
+    ]
+  },
+  "articles": [
+    {
+      "order": 1,
+      "slug": "developing-servant-leaders",
+      "type": "article",
+      "category": "院長的話",
+      "title": "培育僕人領袖",
+      "authors": [
+        {
+          "name": "蔡明謀",
+          "displayName": "院長蔡明謀牧師/博士"
+        }
+      ],
+      "speakers": [],
+      "translators": [
+        {
+          "name": "金甌"
+        }
+      ],
+      "editors": [],
+      "pages": [
+        1,
+        2
+      ],
+      "heroImage": {
+        "image": "p1_img01",
+        "alt": "培育僕人領袖"
+      },
+      "metadataBlocks": [
+        "p1_b05",
+        "p1_b08",
+        "p2_b01"
+      ],
+      "flow": [
+        {
+          "block": "p1_b06",
+          "role": "dropcap"
+        },
+        {
+          "block": "p1_b07",
+          "role": "lead"
+        },
+        {
+          "image": "p1_img02",
+          "alt": "蔡明謀院長"
+        },
+        {
+          "block": "p1_b09",
+          "role": "body"
+        },
+        {
+          "block": "p1_b13",
+          "role": "body"
+        },
+        {
+          "block": "p1_b10",
+          "role": "body"
+        },
+        {
+          "block": "p1_b11",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p1_b12",
+          "role": "body"
+        },
+        {
+          "block": "p2_b03",
+          "role": "body"
+        },
+        {
+          "block": "p2_b08",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p2_b09",
+          "role": "body"
+        },
+        {
+          "block": "p2_b04",
+          "role": "body"
+        },
+        {
+          "block": "p2_b06",
+          "role": "body"
+        },
+        {
+          "block": "p2_b02",
+          "role": "body"
+        },
+        {
+          "block": "p2_b05",
+          "role": "body"
+        },
+        {
+          "block": "p2_b07",
+          "role": "body"
+        },
+        {
+          "block": "p2_b10",
+          "role": "body"
+        },
+        {
+          "block": "p2_b11",
+          "role": "footnote"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "slug": "become-cwts-alumni",
+      "type": "article",
+      "category": "校友動態",
+      "title": "您願意成為基神的校友嗎？",
+      "authors": [
+        {
+          "name": "曾逸川",
+          "displayName": "曾逸川牧師 校友及教會關係主任/院牧"
+        }
+      ],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [
+        3
+      ],
+      "heroImage": {
+        "image": "p3_img01",
+        "alt": "您願意成為基神的校友嗎？"
+      },
+      "metadataBlocks": [
+        "p3_b01",
+        "p3_b02",
+        "p3_b03"
+      ],
+      "flow": [
+        {
+          "block": "p3_b04",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p3_b05",
+          "role": "body"
+        },
+        {
+          "block": "p3_b07",
+          "role": "body"
+        },
+        {
+          "block": "p3_b11",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p3_b12",
+          "role": "body"
+        },
+        {
+          "block": "p3_b06",
+          "role": "body"
+        },
+        {
+          "image": "p3_img02",
+          "alt": "基神畢業生2013～2024教會服事分佈地圖"
+        },
+        {
+          "image": "p3_img03",
+          "alt": "1976～2024畢業學生人數統計"
+        },
+        {
+          "block": "p3_b08",
+          "role": "body"
+        },
+        {
+          "block": "p3_b09",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p3_b10",
+          "role": "body"
+        },
+        {
+          "block": "p3_b13",
+          "role": "body"
+        },
+        {
+          "block": "p3_b14",
+          "role": "body"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "slug": "pastor-shepherd-reflection",
+      "type": "article",
+      "category": "神學園地",
+      "title": "牧者之本：以基督之愛看守每個靈魂",
+      "subtitle": "陳道明牧師神學講堂感想",
+      "authors": [
+        {
+          "name": "曹馨竹",
+          "displayName": "曹馨竹 道學碩士在讀生"
+        }
+      ],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [
+        4
+      ],
+      "heroImage": {
+        "image": "p4_img04",
+        "alt": "牧者之本：以基督之愛看守每個靈魂"
+      },
+      "metadataBlocks": [
+        "p4_b01",
+        "p4_b02",
+        "p4_b03",
+        "p4_b09"
+      ],
+      "flow": [
+        {
+          "block": "p4_b04",
+          "role": "dropcap"
+        },
+        {
+          "block": "p4_b05",
+          "role": "lead"
+        },
+        {
+          "block": "p4_b06",
+          "role": "lead"
+        },
+        {
+          "block": "p4_b07",
+          "role": "lead"
+        },
+        {
+          "block": "p4_b08",
+          "role": "lead"
+        },
+        {
+          "block": "p4_b10",
+          "role": "body"
+        },
+        {
+          "block": "p4_b13",
+          "role": "body"
+        },
+        {
+          "block": "p4_b11",
+          "role": "body"
+        },
+        {
+          "block": "p4_b12",
+          "role": "body"
+        },
+        {
+          "block": "p4_b14",
+          "role": "body"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "slug": "2024-rev-chen-theology-lecture-gallery",
+      "type": "gallery",
+      "category": "活動花絮",
+      "title": "2024 陳道明神學講堂",
+      "authors": [],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [
+        5
+      ],
+      "metadataBlocks": [
+        "p5_b01"
+      ],
+      "flow": [
+        {
+          "image": "p5_img06",
+          "caption_block": "p5_b02",
+          "alt": "神學講堂會場"
+        },
+        {
+          "image": "p5_img02",
+          "caption_block": "p5_b04",
+          "alt": "工作坊講員Joey Wang牧師"
+        },
+        {
+          "image": "p5_img03",
+          "caption_block": "p5_b03",
+          "alt": "工作坊講員池峈鋒博士"
+        },
+        {
+          "image": "p5_img07",
+          "caption_block": "p5_b06",
+          "alt": "工作坊講員歐雨虹博士"
+        },
+        {
+          "image": "p5_img05",
+          "caption_block": "p5_b05",
+          "lines": [
+            0
+          ],
+          "alt": "主題講員Van Neste博士"
+        },
+        {
+          "image": "p5_img08",
+          "caption_block": "p5_b05",
+          "lines": [
+            1
+          ],
+          "alt": "Van Neste博士與學生交談"
+        },
+        {
+          "image": "p5_img04",
+          "caption_block": "p5_b07",
+          "alt": "神學講堂會場"
+        },
+        {
+          "image": "p5_img01",
+          "alt": "聖經研讀"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "slug": "seeking-gods-guidance",
+      "type": "article",
+      "category": "新生見證",
+      "title": "尋求神的指引",
+      "authors": [
+        {
+          "name": "邱維貞",
+          "displayName": "邱維貞姐妹"
+        }
+      ],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [
+        6
+      ],
+      "heroImage": {
+        "image": "p6_img03",
+        "alt": "邱維貞姐妹"
+      },
+      "metadataBlocks": [
+        "p6_b01",
+        "p6_b06",
+        "p6_b07"
+      ],
+      "flow": [
+        {
+          "block": "p6_b02",
+          "role": "dropcap"
+        },
+        {
+          "block": "p6_b03",
+          "role": "lead"
+        },
+        {
+          "block": "p6_b04",
+          "role": "lead"
+        },
+        {
+          "block": "p6_b05",
+          "role": "lead"
+        },
+        {
+          "block": "p6_b08",
+          "role": "body"
+        },
+        {
+          "block": "p6_b12",
+          "role": "body"
+        },
+        {
+          "block": "p6_b15",
+          "role": "body"
+        },
+        {
+          "block": "p6_b09",
+          "role": "body"
+        },
+        {
+          "block": "p6_b11",
+          "role": "body"
+        },
+        {
+          "block": "p6_b16",
+          "role": "body"
+        },
+        {
+          "block": "p6_b10",
+          "role": "body"
+        },
+        {
+          "block": "p6_b13",
+          "role": "body"
+        },
+        {
+          "block": "p6_b14",
+          "role": "body"
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "slug": "thousands-of-miles-seeking-you",
+      "type": "article",
+      "category": "新生見證",
+      "title": "千萬里我追尋著你",
+      "authors": [
+        {
+          "name": "倪國旭",
+          "displayName": "倪國旭 神學碩士學位新生"
+        }
+      ],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [
+        7
+      ],
+      "heroImage": {
+        "image": "p7_img02",
+        "alt": "倪國旭弟兄"
+      },
+      "metadataBlocks": [
+        "p7_b01",
+        "p7_b02"
+      ],
+      "flow": [
+        {
+          "block": "p7_b03",
+          "role": "dropcap",
+          "lines": [
+            0
+          ]
+        },
+        {
+          "block": "p7_b03",
+          "role": "body",
+          "lines": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "block": "p7_b05",
+          "role": "body"
+        },
+        {
+          "block": "p7_b07",
+          "role": "body"
+        },
+        {
+          "block": "p7_b08",
+          "role": "body"
+        },
+        {
+          "block": "p7_b04",
+          "role": "body"
+        },
+        {
+          "block": "p7_b06",
+          "role": "body"
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "slug": "thanksgiving-in-season-and-out",
+      "type": "article",
+      "category": "恩典軌跡",
+      "title": "得時與不得時的感恩",
+      "authors": [
+        {
+          "name": "Jessica Deng",
+          "displayName": "Jessica Deng 行政部副主任"
+        }
+      ],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [
+        8
+      ],
+      "heroImage": {
+        "image": "p8_img07",
+        "alt": "新宿舍廚房與餐廳"
+      },
+      "metadataBlocks": [
+        "p8_b01",
+        "p8_b09",
+        "p8_b10"
+      ],
+      "flow": [
+        {
+          "block": "p8_b02",
+          "role": "dropcap"
+        },
+        {
+          "block": "p8_b03",
+          "role": "lead"
+        },
+        {
+          "block": "p8_b04",
+          "role": "lead"
+        },
+        {
+          "block": "p8_b05",
+          "role": "lead"
+        },
+        {
+          "block": "p8_b06",
+          "role": "lead"
+        },
+        {
+          "block": "p8_b07",
+          "role": "lead"
+        },
+        {
+          "block": "p8_b08",
+          "role": "lead"
+        },
+        {
+          "block": "p8_b11",
+          "role": "body"
+        },
+        {
+          "block": "p8_b15",
+          "role": "body"
+        },
+        {
+          "block": "p8_b12",
+          "role": "body"
+        },
+        {
+          "block": "p8_b16",
+          "role": "body"
+        },
+        {
+          "block": "p8_b13",
+          "role": "body"
+        },
+        {
+          "block": "p8_b14",
+          "role": "body"
+        },
+        {
+          "image": "p8_img08",
+          "alt": "宿舍同工與學生團契聚餐"
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "slug": "2025-events",
+      "type": "article",
+      "category": "2025大事記",
+      "title": "2025大事記",
+      "authors": [],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [
+        8
+      ],
+      "heroImage": {
+        "image": "p8_img06",
+        "alt": "基督工人神學院"
+      },
+      "metadataBlocks": [
+        "p8_b17"
+      ],
+      "flow": [
+        {
+          "block": "p8_b18",
+          "role": "unordered_list_item",
+          "lines": [
+            0
+          ]
+        },
+        {
+          "block": "p8_b18",
+          "role": "unordered_list_item",
+          "lines": [
+            1
+          ]
+        },
+        {
+          "block": "p8_b18",
+          "role": "unordered_list_item",
+          "lines": [
+            2
+          ]
+        },
+        {
+          "block": "p8_b18",
+          "role": "unordered_list_item",
+          "lines": [
+            3
+          ]
+        },
+        {
+          "block": "p8_b18",
+          "role": "unordered_list_item",
+          "lines": [
+            4
+          ]
+        },
+        {
+          "block": "p8_b18",
+          "role": "unordered_list_item",
+          "lines": [
+            5
+          ]
+        },
+        {
+          "block": "p8_b18",
+          "role": "unordered_list_item",
+          "lines": [
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "slug": "2024-thanksgiving-banquet-gallery",
+      "type": "gallery",
+      "category": "活動花絮",
+      "title": "2024感恩餐會",
+      "authors": [],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [
+        9
+      ],
+      "metadataBlocks": [
+        "p9_b02"
+      ],
+      "flow": [
+        {
+          "image": "p9_img08",
+          "caption_block": "p9_b01",
+          "alt": "主題講員陳道明牧師"
+        },
+        {
+          "image": "p9_img06",
+          "caption_block": "p9_b03",
+          "alt": "陳道明牧師夫婦與院長以及校友"
+        },
+        {
+          "image": "p9_img01",
+          "caption_block": "p9_b04",
+          "alt": "會後大合影"
+        },
+        {
+          "image": "p9_img02",
+          "caption_block": "p9_b05",
+          "lines": [
+            2
+          ],
+          "alt": "本院劉浩宇博士做事工報告"
+        },
+        {
+          "image": "p9_img07",
+          "caption_block": "p9_b05",
+          "lines": [
+            1
+          ],
+          "alt": "陳道明牧師與來賓"
+        },
+        {
+          "image": "p9_img05",
+          "caption_block": "p9_b05",
+          "lines": [
+            0
+          ],
+          "alt": "本院羅一強牧師做報告"
+        },
+        {
+          "image": "p9_img03",
+          "caption_block": "p9_b06",
+          "alt": "敬拜中的眾人"
+        },
+        {
+          "image": "p9_img04",
+          "caption_block": "p9_b07",
+          "alt": "敬拜小組領詩"
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "slug": "2025-babc",
+      "type": "article",
+      "category": "2025 BABC",
+      "title": "國度轉化的使命",
+      "authors": [
+        {
+          "name": "劉浩宇",
+          "displayName": "劉浩宇博士"
+        }
+      ],
+      "speakers": [],
+      "translators": [],
+      "editors": [],
+      "pages": [
+        10,
+        11
+      ],
+      "heroImage": {
+        "image": "p10_img01",
+        "alt": "2025 BABC 國度轉化的使命"
+      },
+      "metadataBlocks": [
+        "p10_b01",
+        "p10_b09"
+      ],
+      "flow": [
+        {
+          "block": "p10_b02",
+          "role": "dropcap"
+        },
+        {
+          "block": "p10_b03",
+          "role": "lead"
+        },
+        {
+          "block": "p10_b04",
+          "role": "lead"
+        },
+        {
+          "block": "p10_b05",
+          "role": "lead"
+        },
+        {
+          "block": "p10_b06",
+          "role": "lead"
+        },
+        {
+          "block": "p10_b07",
+          "role": "lead"
+        },
+        {
+          "block": "p10_b08",
+          "role": "lead"
+        },
+        {
+          "block": "p10_b10",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p10_b12",
+          "role": "body"
+        },
+        {
+          "block": "p10_b13",
+          "role": "body"
+        },
+        {
+          "block": "p10_b15",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p10_b16",
+          "role": "body"
+        },
+        {
+          "block": "p10_b18",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p10_b19",
+          "role": "body"
+        },
+        {
+          "block": "p10_b11",
+          "role": "body"
+        },
+        {
+          "block": "p10_b14",
+          "role": "body"
+        },
+        {
+          "block": "p10_b17",
+          "role": "body"
+        },
+        {
+          "block": "p10_b20",
+          "role": "body"
+        },
+        {
+          "block": "p11_b01",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p11_b03",
+          "role": "body"
+        },
+        {
+          "block": "p11_b08",
+          "role": "body"
+        },
+        {
+          "block": "p11_b09",
+          "role": "body"
+        },
+        {
+          "block": "p11_b04",
+          "role": "body"
+        },
+        {
+          "block": "p11_b07",
+          "role": "body"
+        },
+        {
+          "block": "p11_b11",
+          "role": "body"
+        },
+        {
+          "block": "p11_b12",
+          "role": "body"
+        },
+        {
+          "block": "p11_b05",
+          "role": "body"
+        },
+        {
+          "block": "p11_b06",
+          "role": "body"
+        },
+        {
+          "block": "p11_b10",
+          "role": "body"
+        },
+        {
+          "block": "p11_b13",
+          "role": "body"
+        },
+        {
+          "block": "p11_b15",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p11_b16",
+          "role": "body"
+        },
+        {
+          "block": "p11_b17",
+          "role": "body"
+        },
+        {
+          "block": "p11_b20",
+          "role": "body"
+        }
+      ]
+    }
+  ],
+  "excluded_blocks": [
+    {
+      "block": "p1_b01",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b02",
+      "reason": "date"
+    },
+    {
+      "block": "p1_b03",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b04",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b14",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b15",
+      "reason": "motto"
+    },
+    {
+      "block": "p1_b16",
+      "reason": "ats_badge"
+    },
+    {
+      "block": "p1_b17",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p1_b18",
+      "reason": "board_of_directors"
+    },
+    {
+      "block": "p2_b12",
+      "reason": "mission_statement"
+    },
+    {
+      "block": "p2_b13",
+      "reason": "mission_statement"
+    },
+    {
+      "block": "p2_b14",
+      "reason": "page_number"
+    },
+    {
+      "block": "p2_b15",
+      "reason": "page_number"
+    },
+    {
+      "block": "p3_b15",
+      "reason": "page_number"
+    },
+    {
+      "block": "p4_b15",
+      "reason": "page_number"
+    },
+    {
+      "block": "p5_b08",
+      "reason": "page_number"
+    },
+    {
+      "block": "p6_b17",
+      "reason": "page_number"
+    },
+    {
+      "block": "p7_b09",
+      "reason": "page_number"
+    },
+    {
+      "block": "p8_b19",
+      "reason": "page_number"
+    },
+    {
+      "block": "p9_b08",
+      "reason": "page_number"
+    },
+    {
+      "block": "p10_b21",
+      "reason": "page_number"
+    },
+    {
+      "block": "p11_b02",
+      "reason": "decorative_background"
+    },
+    {
+      "block": "p11_b25",
+      "reason": "page_number"
+    },
+    {
+      "block": "p12_b01",
+      "reason": "back_cover_mailer"
+    },
+    {
+      "block": "p12_b02",
+      "reason": "back_cover_mailer"
+    },
+    {
+      "block": "p12_b03",
+      "reason": "back_cover_mailer"
+    },
+    {
+      "block": "p12_b04",
+      "reason": "back_cover_mailer"
+    }
+  ]
+}

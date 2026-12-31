@@ -1,0 +1,58 @@
+{
+  "issue": "2021C",
+  "operations": [
+    { "op": "merge_paragraph", "article": "continuing-the-new-expedition", "boundary_id": "p1_b16_l02->p1_b16_l03" },
+    { "op": "merge_paragraph", "article": "continuing-the-new-expedition", "boundary_id": "p1_b16_l09->p1_b16_l10" },
+    { "op": "merge_paragraph", "article": "continuing-the-new-expedition", "boundary_id": "p2_b12_l02->p2_b12_l03" },
+    { "op": "join_hyphen", "article": "continuing-the-new-expedition", "boundary_id": "p2_b12_l03->p2_b12_l04", "keep_hyphen": true },
+    { "op": "merge_paragraph", "article": "continuing-the-new-expedition", "boundary_id": "p2_b14_l03->p2_b14_l04" },
+
+    { "op": "set_heading", "article": "rebuilding-and-revival-after-the-pandemic", "line_id": "p3_b11_l00", "level": 3 },
+    { "op": "merge_paragraph", "article": "rebuilding-and-revival-after-the-pandemic", "boundary_id": "p3_b15_l02->p3_b15_l03" },
+    { "op": "merge_paragraph", "article": "rebuilding-and-revival-after-the-pandemic", "boundary_id": "p4_b10_l01->p4_b10_l02" },
+    { "op": "strip_marker", "article": "rebuilding-and-revival-after-the-pandemic", "line_id": "p4_b02_l00", "marker": "•" },
+    { "op": "strip_marker", "article": "rebuilding-and-revival-after-the-pandemic", "line_id": "p4_b04_l00", "marker": "•" },
+    { "op": "strip_marker", "article": "rebuilding-and-revival-after-the-pandemic", "line_id": "p4_b06_l00", "marker": "•" },
+    { "op": "strip_marker", "article": "rebuilding-and-revival-after-the-pandemic", "line_id": "p4_b08_l00", "marker": "•" },
+    { "op": "strip_marker", "article": "rebuilding-and-revival-after-the-pandemic", "line_id": "p4_b10_l00", "marker": "•" },
+    { "op": "strip_marker", "article": "rebuilding-and-revival-after-the-pandemic", "line_id": "p4_b12_l00", "marker": "•" },
+    { "op": "strip_marker", "article": "rebuilding-and-revival-after-the-pandemic", "line_id": "p4_b13_l00", "marker": "•" },
+    { "op": "strip_marker", "article": "rebuilding-and-revival-after-the-pandemic", "line_id": "p4_b14_l00", "marker": "•" },
+
+    { "op": "merge_paragraph", "article": "from-new-normal-to-online-merge-offline", "boundary_id": "p5_b13_l01->p5_b13_l02" },
+    { "op": "merge_paragraph", "article": "from-new-normal-to-online-merge-offline", "boundary_id": "p6_b08_l02->p6_b08_l03" },
+    { "op": "split_paragraph", "article": "from-new-normal-to-online-merge-offline", "boundary_id": "p6_b01_l00->p6_b01_l01" },
+    { "op": "split_paragraph", "article": "from-new-normal-to-online-merge-offline", "boundary_id": "p6_b01_l01->p6_b01_l02" },
+    { "op": "split_paragraph", "article": "from-new-normal-to-online-merge-offline", "boundary_id": "p6_b01_l02->p6_b01_l03" },
+    { "op": "split_paragraph", "article": "from-new-normal-to-online-merge-offline", "boundary_id": "p6_b01_l03->p6_b01_l04" },
+
+    { "op": "merge_paragraph", "article": "2021-graduation-testimonials", "boundary_id": "p9_b02_l04->p9_b02_l05" },
+    { "op": "merge_paragraph", "article": "2021-graduation-testimonials", "boundary_id": "p9_b08_l03->p9_b08_l04" },
+
+    { "op": "merge_paragraph", "article": "seminary-news", "boundary_id": "p10_b06_l01->p10_b06_l02" },
+    { "op": "merge_paragraph", "article": "seminary-news", "boundary_id": "p10_b06_l18->p10_b07_l00" },
+    { "op": "merge_paragraph", "article": "seminary-news", "boundary_id": "p10_b07_l07->p10_b07_l08" },
+    { "op": "strip_marker", "article": "seminary-news", "line_id": "p10_b06_l00", "marker": "■" },
+    { "op": "split_paragraph", "article": "seminary-news", "boundary_id": "p10_b06_l07->p10_b06_l08" },
+    { "op": "strip_marker", "article": "seminary-news", "line_id": "p10_b06_l08", "marker": "■" },
+    { "op": "split_paragraph", "article": "seminary-news", "boundary_id": "p10_b06_l11->p10_b06_l12" },
+    { "op": "strip_marker", "article": "seminary-news", "line_id": "p10_b06_l12", "marker": "■" },
+    { "op": "split_paragraph", "article": "seminary-news", "boundary_id": "p10_b06_l15->p10_b06_l16" },
+    { "op": "strip_marker", "article": "seminary-news", "line_id": "p10_b06_l16", "marker": "■" },
+    { "op": "split_paragraph", "article": "seminary-news", "boundary_id": "p10_b07_l01->p10_b07_l02" },
+    { "op": "strip_marker", "article": "seminary-news", "line_id": "p10_b07_l02", "marker": "■" },
+    { "op": "split_paragraph", "article": "seminary-news", "boundary_id": "p10_b07_l04->p10_b07_l05" },
+    { "op": "strip_marker", "article": "seminary-news", "line_id": "p10_b07_l05", "marker": "■" },
+    { "op": "split_paragraph", "article": "seminary-news", "boundary_id": "p10_b07_l06->p10_b07_l07" },
+    { "op": "strip_marker", "article": "seminary-news", "line_id": "p10_b07_l07", "marker": "■" },
+    { "op": "split_paragraph", "article": "seminary-news", "boundary_id": "p10_b07_l08->p10_b07_l09" },
+    { "op": "strip_marker", "article": "seminary-news", "line_id": "p10_b07_l09", "marker": "■" },
+    { "op": "split_paragraph", "article": "seminary-news", "boundary_id": "p10_b07_l15->p10_b07_l16" },
+    { "op": "strip_marker", "article": "seminary-news", "line_id": "p10_b07_l16", "marker": "■" },
+
+    { "op": "split_paragraph", "article": "fall-2021-course-schedule", "boundary_id": "p11_b35_l00->p11_b35_l01" },
+    { "op": "split_paragraph", "article": "fall-2021-course-schedule", "boundary_id": "p11_b36_l00->p11_b36_l01" },
+    { "op": "split_paragraph", "article": "fall-2021-course-schedule", "boundary_id": "p11_b36_l03->p11_b36_l04" },
+    { "op": "split_paragraph", "article": "fall-2021-course-schedule", "boundary_id": "p11_b36_l06->p11_b36_l07" }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "issue": "2022D",
+  "operations": [
+    {
+      "op": "merge_paragraph",
+      "article": "united-in-heart-equipping-workers-serving-churches",
+      "boundary_id": "p1_b13_l01->p1_b13_l02"
+    },
+    {
+      "op": "join_hyphen",
+      "article": "learning-to-pray-from-lament",
+      "boundary_id": "p6_b10_l11->p6_b10_l12",
+      "keep_hyphen": false
+    },
+    {
+      "op": "join_hyphen",
+      "article": "learning-to-pray-from-lament",
+      "boundary_id": "p6_b15_l04->p6_b15_l05",
+      "keep_hyphen": false
+    },
+    {
+      "op": "strip_marker",
+      "article": "seminary-news-and-giving",
+      "line_id": "p7_b03_l00",
+      "marker": "■"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "seminary-news-and-giving",
+      "boundary_id": "p7_b03_l05->p7_b03_l06"
+    },
+    {
+      "op": "strip_marker",
+      "article": "seminary-news-and-giving",
+      "line_id": "p7_b03_l06",
+      "marker": "■"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "seminary-news-and-giving",
+      "boundary_id": "p7_b03_l08->p7_b03_l09"
+    },
+    {
+      "op": "strip_marker",
+      "article": "seminary-news-and-giving",
+      "line_id": "p7_b03_l09",
+      "marker": "■"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "seminary-news-and-giving",
+      "boundary_id": "p7_b04_l00->p7_b04_l01"
+    },
+    {
+      "op": "strip_marker",
+      "article": "seminary-news-and-giving",
+      "line_id": "p7_b04_l01",
+      "marker": "■"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "seminary-news-and-giving",
+      "boundary_id": "p7_b04_l02->p7_b04_l03"
+    },
+    {
+      "op": "strip_marker",
+      "article": "seminary-news-and-giving",
+      "line_id": "p7_b04_l03",
+      "marker": "■"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "seminary-news-and-giving",
+      "boundary_id": "p7_b08_l00->p7_b08_l01"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "seminary-news-and-giving",
+      "boundary_id": "p7_b08_l01->p7_b08_l02"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "seminary-news-and-giving",
+      "boundary_id": "p7_b08_l02->p7_b08_l03"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "seminary-news-and-giving",
+      "boundary_id": "p7_b10_l00->p7_b11_l00"
+    }
+  ]
+}

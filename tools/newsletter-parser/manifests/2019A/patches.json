@@ -1,0 +1,133 @@
+{
+  "issue": "2019A",
+  "operations": [
+    {
+      "op": "split_paragraph",
+      "article": "god-is-stirring-the-eagles-nest",
+      "boundary_id": "p1_b14_l00->p1_b16_l00"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "god-is-stirring-the-eagles-nest",
+      "boundary_id": "p1_b17_l00->p1_b22_l00"
+    },
+    {
+      "op": "join_hyphen",
+      "article": "god-is-stirring-the-eagles-nest",
+      "boundary_id": "p2_b06_l06->p2_b06_l07",
+      "keep_hyphen": false
+    },
+    {
+      "op": "strip_marker",
+      "article": "god-is-stirring-the-eagles-nest",
+      "line_id": "p2_b10_l00",
+      "marker": "•"
+    },
+    {
+      "op": "set_list_item",
+      "article": "god-is-stirring-the-eagles-nest",
+      "line_id": "p2_b10_l00",
+      "list_type": "unordered"
+    },
+    {
+      "op": "merge_paragraph",
+      "article": "god-is-stirring-the-eagles-nest",
+      "boundary_id": "p2_b10_l00->p2_b10_l01"
+    },
+    {
+      "op": "strip_marker",
+      "article": "god-is-stirring-the-eagles-nest",
+      "line_id": "p2_b13_l00",
+      "marker": "•"
+    },
+    {
+      "op": "set_list_item",
+      "article": "god-is-stirring-the-eagles-nest",
+      "line_id": "p2_b13_l00",
+      "list_type": "unordered"
+    },
+    {
+      "op": "merge_paragraph",
+      "article": "god-is-stirring-the-eagles-nest",
+      "boundary_id": "p2_b13_l00->p2_b13_l01"
+    },
+    {
+      "op": "strip_marker",
+      "article": "god-is-stirring-the-eagles-nest",
+      "line_id": "p2_b15_l00",
+      "marker": "•"
+    },
+    {
+      "op": "set_list_item",
+      "article": "god-is-stirring-the-eagles-nest",
+      "line_id": "p2_b15_l00",
+      "list_type": "unordered"
+    },
+    {
+      "op": "merge_paragraph",
+      "article": "god-is-stirring-the-eagles-nest",
+      "boundary_id": "p2_b15_l00->p2_b15_l01"
+    },
+    {
+      "op": "strip_marker",
+      "article": "god-is-stirring-the-eagles-nest",
+      "line_id": "p2_b06_l00",
+      "marker": "•"
+    },
+    {
+      "op": "set_list_item",
+      "article": "god-is-stirring-the-eagles-nest",
+      "line_id": "p2_b06_l00",
+      "list_type": "unordered"
+    },
+    {
+      "op": "merge_paragraph",
+      "article": "god-is-stirring-the-eagles-nest",
+      "boundary_id": "p2_b06_l00->p2_b06_l01"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "knowing-gods-beauty-resisting-secularism",
+      "boundary_id": "p3_b20_l04->p3_b20_l05"
+    },
+    {
+      "op": "join_hyphen",
+      "article": "2018-ets-conference-overview",
+      "boundary_id": "p6_b04_l01->p6_b04_l02",
+      "keep_hyphen": false
+    },
+    {
+      "op": "join_hyphen",
+      "article": "2018-ets-conference-overview",
+      "boundary_id": "p6_b05_l00->p6_b05_l01",
+      "keep_hyphen": false
+    },
+    {
+      "op": "join_hyphen",
+      "article": "2018-ets-conference-overview",
+      "boundary_id": "p6_b09_l07->p6_b09_l08",
+      "keep_hyphen": false
+    },
+    {
+      "op": "join_hyphen",
+      "article": "2018-ets-conference-overview",
+      "boundary_id": "p6_b09_l08->p6_b09_l09",
+      "keep_hyphen": false
+    },
+    {
+      "op": "split_paragraph",
+      "article": "giving-support",
+      "boundary_id": "p7_b11_l00->p7_b11_l01"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "giving-support",
+      "boundary_id": "p7_b11_l03->p7_b11_l04"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "giving-support",
+      "boundary_id": "p7_b11_l06->p7_b11_l07"
+    }
+  ]
+}

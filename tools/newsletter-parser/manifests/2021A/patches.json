@@ -1,0 +1,79 @@
+{
+  "issue": "2021A",
+  "operations": [
+    {
+      "op": "join_hyphen",
+      "article": "is-just-loving-jesus-enough",
+      "boundary_id": "p3_b13_l00->p3_b14_l00",
+      "keep_hyphen": true
+    },
+    {
+      "op": "join_hyphen",
+      "article": "is-just-loving-jesus-enough",
+      "boundary_id": "p3_b16_l01->p3_b16_l02",
+      "keep_hyphen": false
+    },
+    {
+      "op": "join_hyphen",
+      "article": "is-just-loving-jesus-enough",
+      "boundary_id": "p4_b01_l01->p4_b01_l02",
+      "keep_hyphen": false
+    },
+    {
+      "op": "join_hyphen",
+      "article": "is-just-loving-jesus-enough",
+      "boundary_id": "p4_b04_l12->p4_b04_l13",
+      "keep_hyphen": false
+    },
+    {
+      "op": "join_hyphen",
+      "article": "is-just-loving-jesus-enough",
+      "boundary_id": "p4_b05_l28->p4_b05_l29",
+      "keep_hyphen": false
+    },
+    {
+      "op": "join_hyphen",
+      "article": "is-just-loving-jesus-enough",
+      "boundary_id": "p4_b05_l30->p4_b05_l31",
+      "keep_hyphen": true
+    },
+    {
+      "op": "join_hyphen",
+      "article": "seminary-news",
+      "boundary_id": "p6_b02_l15->p6_b02_l16",
+      "keep_hyphen": false
+    },
+    {
+      "op": "join_hyphen",
+      "article": "seminary-news",
+      "boundary_id": "p6_b02_l27->p6_b02_l28",
+      "keep_hyphen": false
+    },
+    {
+      "op": "join_hyphen",
+      "article": "seminary-news",
+      "boundary_id": "p6_b02_l32->p6_b02_l33",
+      "keep_hyphen": false
+    },
+    {
+      "op": "split_paragraph",
+      "article": "seminary-news",
+      "boundary_id": "p6_b08_l00->p6_b08_l01"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "seminary-news",
+      "boundary_id": "p6_b09_l00->p6_b09_l01"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "seminary-news",
+      "boundary_id": "p6_b09_l03->p6_b09_l04"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "seminary-news",
+      "boundary_id": "p6_b09_l06->p6_b09_l07"
+    }
+  ]
+}

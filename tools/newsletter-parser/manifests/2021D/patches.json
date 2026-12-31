@@ -1,0 +1,25 @@
+{
+  "issue": "2021D",
+  "operations": [
+    {
+      "op": "split_paragraph",
+      "article": "picking-flowers-like-a-child",
+      "boundary_id": "p7_b06_l17->p7_b06_l18"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "seminary-news",
+      "boundary_id": "p9_b05_l19->p9_b05_l20"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "seminary-news",
+      "boundary_id": "p9_b05_l24->p9_b05_l25"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "seminary-news",
+      "boundary_id": "p9_b05_l33->p9_b05_l34"
+    }
+  ]
+}

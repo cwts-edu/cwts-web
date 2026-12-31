@@ -1,0 +1,82 @@
+{
+  "issue": "2024C",
+  "operations": [
+    {
+      "op": "set_heading",
+      "article": "developing-servant-leaders",
+      "line_id": "p2_b05_l00",
+      "level": 2
+    },
+    {
+      "op": "split_paragraph",
+      "article": "developing-servant-leaders",
+      "boundary_id": "p2_b10_l04->p2_b10_l05"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "2025-events",
+      "boundary_id": "p8_b18_l00->p8_b18_l01"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "2025-events",
+      "boundary_id": "p8_b18_l01->p8_b18_l02"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "2025-events",
+      "boundary_id": "p8_b18_l02->p8_b18_l03"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "2025-events",
+      "boundary_id": "p8_b18_l03->p8_b18_l04"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "2025-events",
+      "boundary_id": "p8_b18_l04->p8_b18_l05"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "2025-events",
+      "boundary_id": "p8_b18_l05->p8_b18_l06"
+    },
+    {
+      "op": "join_hyphen",
+      "article": "2025-babc",
+      "boundary_id": "p10_b14_l00->p10_b14_l01",
+      "keep_hyphen": false
+    },
+    {
+      "op": "join_hyphen",
+      "article": "2025-babc",
+      "boundary_id": "p11_b09_l05->p11_b09_l06",
+      "keep_hyphen": false
+    },
+    {
+      "op": "join_hyphen",
+      "article": "2025-babc",
+      "boundary_id": "p11_b04_l05->p11_b04_l06",
+      "keep_hyphen": false
+    },
+    {
+      "op": "join_hyphen",
+      "article": "2025-babc",
+      "boundary_id": "p11_b07_l06->p11_b07_l07",
+      "keep_hyphen": false
+    },
+    {
+      "op": "join_hyphen",
+      "article": "2025-babc",
+      "boundary_id": "p11_b07_l07->p11_b07_l08",
+      "keep_hyphen": false
+    },
+    {
+      "op": "join_hyphen",
+      "article": "2025-babc",
+      "boundary_id": "p11_b17_l00->p11_b17_l01",
+      "keep_hyphen": false
+    }
+  ]
+}

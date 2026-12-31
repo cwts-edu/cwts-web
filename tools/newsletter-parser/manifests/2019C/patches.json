@@ -1,0 +1,68 @@
+{
+  "issue": "2019C",
+  "operations": [
+    { "op": "strip_marker", "article": "seminary-news-2019c", "line_id": "p7_b09_l00", "marker": "■" },
+    { "op": "set_list_item", "article": "seminary-news-2019c", "line_id": "p7_b09_l00", "list_type": "unordered" },
+    { "op": "merge_paragraph", "article": "seminary-news-2019c", "boundary_id": "p7_b09_l00->p7_b09_l01" },
+    { "op": "merge_paragraph", "article": "seminary-news-2019c", "boundary_id": "p7_b09_l01->p7_b09_l02" },
+    { "op": "merge_paragraph", "article": "seminary-news-2019c", "boundary_id": "p7_b09_l02->p7_b09_l03" },
+
+    { "op": "strip_marker", "article": "seminary-news-2019c", "line_id": "p7_b09_l04", "marker": "■" },
+    { "op": "set_list_item", "article": "seminary-news-2019c", "line_id": "p7_b09_l04", "list_type": "unordered" },
+    { "op": "merge_paragraph", "article": "seminary-news-2019c", "boundary_id": "p7_b09_l04->p7_b09_l05" },
+
+    { "op": "strip_marker", "article": "seminary-news-2019c", "line_id": "p7_b09_l06", "marker": "■" },
+    { "op": "set_list_item", "article": "seminary-news-2019c", "line_id": "p7_b09_l06", "list_type": "unordered" },
+    { "op": "split_paragraph", "article": "seminary-news-2019c", "boundary_id": "p7_b09_l06->p7_b09_l07" },
+
+    { "op": "strip_marker", "article": "seminary-news-2019c", "line_id": "p7_b09_l07", "marker": "■" },
+    { "op": "set_list_item", "article": "seminary-news-2019c", "line_id": "p7_b09_l07", "list_type": "unordered" },
+    { "op": "merge_paragraph", "article": "seminary-news-2019c", "boundary_id": "p7_b09_l07->p7_b09_l08" },
+    { "op": "merge_paragraph", "article": "seminary-news-2019c", "boundary_id": "p7_b09_l08->p7_b09_l09" },
+    { "op": "merge_paragraph", "article": "seminary-news-2019c", "boundary_id": "p7_b09_l09->p7_b09_l10" },
+
+    { "op": "strip_marker", "article": "seminary-news-2019c", "line_id": "p7_b09_l11", "marker": "■" },
+    { "op": "set_list_item", "article": "seminary-news-2019c", "line_id": "p7_b09_l11", "list_type": "unordered" },
+    { "op": "merge_paragraph", "article": "seminary-news-2019c", "boundary_id": "p7_b09_l11->p7_b09_l12" },
+    { "op": "merge_paragraph", "article": "seminary-news-2019c", "boundary_id": "p7_b09_l12->p7_b09_l13" },
+
+    { "op": "strip_marker", "article": "seminary-news-2019c", "line_id": "p7_b09_l14", "marker": "■" },
+    { "op": "set_list_item", "article": "seminary-news-2019c", "line_id": "p7_b09_l14", "list_type": "unordered" },
+    { "op": "merge_paragraph", "article": "seminary-news-2019c", "boundary_id": "p7_b09_l14->p7_b09_l15" },
+    { "op": "merge_paragraph", "article": "seminary-news-2019c", "boundary_id": "p7_b09_l15->p7_b09_l16" },
+    { "op": "merge_paragraph", "article": "seminary-news-2019c", "boundary_id": "p7_b09_l16->p7_b09_l17" },
+
+    { "op": "strip_marker", "article": "seminary-news-2019c", "line_id": "p7_b09_l18", "marker": "■" },
+    { "op": "set_list_item", "article": "seminary-news-2019c", "line_id": "p7_b09_l18", "list_type": "unordered" },
+    { "op": "merge_paragraph", "article": "seminary-news-2019c", "boundary_id": "p7_b09_l18->p7_b09_l19" },
+    { "op": "merge_paragraph", "article": "seminary-news-2019c", "boundary_id": "p7_b09_l19->p7_b09_l20" },
+    { "op": "merge_paragraph", "article": "seminary-news-2019c", "boundary_id": "p7_b09_l20->p7_b09_l21" },
+    { "op": "merge_paragraph", "article": "seminary-news-2019c", "boundary_id": "p7_b09_l21->p7_b09_l22" },
+    { "op": "merge_paragraph", "article": "seminary-news-2019c", "boundary_id": "p7_b09_l22->p7_b09_l23" },
+    { "op": "merge_paragraph", "article": "seminary-news-2019c", "boundary_id": "p7_b09_l23->p7_b09_l24" },
+    { "op": "merge_paragraph", "article": "seminary-news-2019c", "boundary_id": "p7_b09_l24->p7_b13_l00" },
+
+    { "op": "strip_marker", "article": "seminary-news-2019c", "line_id": "p7_b13_l01", "marker": "■" },
+    { "op": "set_list_item", "article": "seminary-news-2019c", "line_id": "p7_b13_l01", "list_type": "unordered" },
+    { "op": "merge_paragraph", "article": "seminary-news-2019c", "boundary_id": "p7_b13_l01->p7_b11_l00" },
+    { "op": "merge_paragraph", "article": "seminary-news-2019c", "boundary_id": "p7_b11_l00->p7_b11_l01" },
+    { "op": "merge_paragraph", "article": "seminary-news-2019c", "boundary_id": "p7_b11_l01->p7_b11_l02" },
+    { "op": "merge_paragraph", "article": "seminary-news-2019c", "boundary_id": "p7_b11_l02->p7_b11_l03" },
+
+    { "op": "strip_marker", "article": "seminary-news-2019c", "line_id": "p7_b11_l04", "marker": "■" },
+    { "op": "set_list_item", "article": "seminary-news-2019c", "line_id": "p7_b11_l04", "list_type": "unordered" },
+    { "op": "merge_paragraph", "article": "seminary-news-2019c", "boundary_id": "p7_b11_l04->p7_b11_l05" },
+    { "op": "merge_paragraph", "article": "seminary-news-2019c", "boundary_id": "p7_b11_l05->p7_b11_l06" },
+    { "op": "merge_paragraph", "article": "seminary-news-2019c", "boundary_id": "p7_b11_l06->p7_b11_l07" },
+
+    { "op": "strip_marker", "article": "seminary-news-2019c", "line_id": "p7_b11_l08", "marker": "■" },
+    { "op": "set_list_item", "article": "seminary-news-2019c", "line_id": "p7_b11_l08", "list_type": "unordered" },
+    { "op": "merge_paragraph", "article": "seminary-news-2019c", "boundary_id": "p7_b11_l08->p7_b11_l09" },
+    { "op": "merge_paragraph", "article": "seminary-news-2019c", "boundary_id": "p7_b11_l09->p7_b11_l10" },
+    { "op": "merge_paragraph", "article": "seminary-news-2019c", "boundary_id": "p7_b11_l10->p7_b11_l11" },
+
+    { "op": "split_paragraph", "article": "support-offering", "boundary_id": "p7_b16_l00->p7_b16_l01" },
+    { "op": "split_paragraph", "article": "support-offering", "boundary_id": "p7_b16_l02->p7_b16_l03" },
+    { "op": "split_paragraph", "article": "support-offering", "boundary_id": "p7_b16_l04->p7_b16_l05" }
+  ]
+}

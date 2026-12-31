@@ -1,0 +1,710 @@
+{
+  "issueId": "2022C",
+  "year": 2022,
+  "issueNumber": 3,
+  "publishDate": "2022-07",
+  "chineseDate": "二○二二年七月",
+  "title": "新常態下的新機遇",
+  "pdf": "/docs/newsletter/newsletter-2022C.pdf",
+  "coverImage": "/docs/newsletter/newsletter-2022C.pdf.cover.png",
+  "financialReport": {
+    "title": "2022年財務報告",
+    "annualBudgetLabel": "2022年年度總預算",
+    "annualBudget": "$1,977,729",
+    "period": "2022年1至6月財務報告",
+    "items": [
+      {
+        "label": "收入",
+        "amount": "$587,012"
+      },
+      {
+        "label": "支出",
+        "amount": "$801,043"
+      },
+      {
+        "label": "結餘",
+        "amount": "-$214,031"
+      }
+    ],
+    "sourceBlocks": [
+      "p7_b09",
+      "p7_b11"
+    ]
+  },
+  "boardOfDirectors": {
+    "year": 2022,
+    "officers": [
+      {
+        "role": "主席",
+        "name": "孫雅各牧師"
+      },
+      {
+        "role": "榮譽主席",
+        "name": "陳道明牧師"
+      },
+      {
+        "role": "文書",
+        "name": "黃呈松博士"
+      },
+      {
+        "role": "財政",
+        "name": "趙連春博士"
+      }
+    ],
+    "members": [
+      "呂紹昌牧師",
+      "陳鎮和弟兄",
+      "李光陵牧師",
+      "宋曹琍璇姐妹",
+      "陳海峰博士",
+      "蔡明謀牧師"
+    ]
+  },
+  "articles": [
+    {
+      "order": 1,
+      "slug": "new-opportunities-in-new-normal",
+      "type": "article",
+      "category": "院長的話",
+      "title": "新常態下的新機遇",
+      "authors": [
+        {
+          "name": "蔡明謀",
+          "displayName": "蔡明謀院長/牧師"
+        }
+      ],
+      "pages": [
+        1,
+        2
+      ],
+      "heroImage": {
+        "image": "p1_img01",
+        "alt": "新常態下的新機遇"
+      },
+      "metadataBlocks": [
+        "p1_b05",
+        "p1_b12",
+        "p2_b01"
+      ],
+      "flow": [
+        {
+          "block": "p1_b06",
+          "role": "dropcap"
+        },
+        {
+          "block": "p1_b07",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b09",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b10",
+          "role": "lead"
+        },
+        {
+          "block": "p1_b13",
+          "role": "body"
+        },
+        {
+          "block": "p1_b14",
+          "role": "body"
+        },
+        {
+          "block": "p1_b08",
+          "role": "body"
+        },
+        {
+          "block": "p1_b11",
+          "role": "body"
+        },
+        {
+          "block": "p2_b02",
+          "role": "body"
+        },
+        {
+          "block": "p2_b04",
+          "role": "body"
+        },
+        {
+          "block": "p2_b06",
+          "role": "body"
+        },
+        {
+          "block": "p2_b08",
+          "role": "body"
+        },
+        {
+          "block": "p2_b11",
+          "role": "body"
+        },
+        {
+          "block": "p2_b03",
+          "role": "body"
+        },
+        {
+          "block": "p2_b07",
+          "role": "body"
+        },
+        {
+          "block": "p2_b09",
+          "role": "body"
+        },
+        {
+          "page_crop": {
+            "page": 2,
+            "rect": [
+              465,
+              56,
+              616,
+              207
+            ],
+            "dpi": 200
+          },
+          "filename": "01-president-portrait.jpg",
+          "alt": "蔡明謀院長"
+        },
+        {
+          "block": "p2_b05",
+          "role": "body"
+        },
+        {
+          "block": "p2_b10",
+          "role": "body"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "slug": "mcm-online",
+      "type": "article",
+      "category": "神學園地",
+      "title": "MCM Online 線上修讀聖工碩士",
+      "pages": [
+        3
+      ],
+      "heroImage": {
+        "image": "p3_img02",
+        "alt": "MCM Online 線上修讀聖工碩士"
+      },
+      "metadataBlocks": [
+        "p3_b01",
+        "p3_b02"
+      ],
+      "flow": [
+        {
+          "block": "p3_b03",
+          "role": "dropcap"
+        },
+        {
+          "block": "p3_b04",
+          "role": "lead"
+        },
+        {
+          "block": "p3_b05",
+          "role": "lead"
+        },
+        {
+          "block": "p3_b06",
+          "role": "lead"
+        },
+        {
+          "block": "p3_b07",
+          "role": "lead"
+        },
+        {
+          "block": "p3_b08",
+          "role": "body"
+        },
+        {
+          "block": "p3_b12",
+          "role": "body"
+        },
+        {
+          "block": "p3_b14",
+          "role": "body"
+        },
+        {
+          "block": "p3_b16",
+          "role": "body"
+        },
+        {
+          "block": "p3_b19",
+          "role": "body"
+        },
+        {
+          "block": "p3_b22",
+          "role": "body"
+        },
+        {
+          "block": "p3_b09",
+          "role": "body"
+        },
+        {
+          "block": "p3_b13",
+          "role": "body"
+        },
+        {
+          "block": "p3_b10",
+          "role": "body"
+        },
+        {
+          "block": "p3_b11",
+          "role": "body"
+        },
+        {
+          "block": "p3_b15",
+          "role": "body"
+        },
+        {
+          "block": "p3_b17",
+          "role": "callout"
+        },
+        {
+          "block": "p3_b18",
+          "role": "callout"
+        },
+        {
+          "block": "p3_b20",
+          "role": "callout"
+        },
+        {
+          "block": "p3_b21",
+          "role": "callout"
+        },
+        {
+          "image": "p8_img02",
+          "alt": "100% Online MCM Degree 全網絡基督教聖工碩士學位"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "slug": "2022-graduation-testimonials",
+      "type": "article",
+      "category": "畢業感言",
+      "title": "2022年畢業感言",
+      "pages": [
+        4,
+        5,
+        6
+      ],
+      "heroImage": {
+        "image": "p4_img02",
+        "alt": "2022年畢業典禮合影"
+      },
+      "metadataBlocks": [
+        "p4_b01"
+      ],
+      "flow": [
+        {
+          "block": "p4_b03",
+          "role": "dropcap"
+        },
+        {
+          "block": "p4_b04",
+          "role": "lead"
+        },
+        {
+          "block": "p4_b05",
+          "role": "lead"
+        },
+        {
+          "block": "p4_b06",
+          "role": "lead"
+        },
+        {
+          "block": "p4_b08",
+          "role": "lead"
+        },
+        {
+          "image": "p4_img03",
+          "alt": "羅一強"
+        },
+        {
+          "block": "p4_b09",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p4_b11",
+          "role": "body"
+        },
+        {
+          "block": "p4_b12",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p4_b13",
+          "role": "body"
+        },
+        {
+          "block": "p4_b16",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p4_b17",
+          "role": "body"
+        },
+        {
+          "image": "p4_img04",
+          "alt": "陳晶"
+        },
+        {
+          "block": "p4_b07",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p4_b10",
+          "role": "body"
+        },
+        {
+          "image": "p4_img05",
+          "alt": "陳業飛"
+        },
+        {
+          "block": "p4_b14",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p4_b15",
+          "role": "body"
+        },
+        {
+          "image": "p5_img03",
+          "alt": "王庭飛"
+        },
+        {
+          "block": "p5_b03",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p5_b04",
+          "role": "body"
+        },
+        {
+          "image": "p5_img04",
+          "alt": "王慕亮"
+        },
+        {
+          "block": "p5_b07",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p5_b08",
+          "role": "body"
+        },
+        {
+          "image": "p5_img05",
+          "alt": "潘地偉"
+        },
+        {
+          "block": "p5_b11",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p5_b13",
+          "role": "body"
+        },
+        {
+          "image": "p5_img06",
+          "alt": "張馨毓"
+        },
+        {
+          "block": "p5_b17",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p5_b18",
+          "role": "body"
+        },
+        {
+          "image": "p5_img07",
+          "alt": "汪科"
+        },
+        {
+          "block": "p5_b01",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p5_b02",
+          "role": "body"
+        },
+        {
+          "image": "p5_img08",
+          "alt": "王馨平"
+        },
+        {
+          "block": "p5_b05",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p5_b06",
+          "role": "body"
+        },
+        {
+          "image": "p5_img10",
+          "alt": "歐娜"
+        },
+        {
+          "block": "p5_b09",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p5_b10",
+          "role": "body"
+        },
+        {
+          "image": "p5_img09",
+          "alt": "姜子金"
+        },
+        {
+          "block": "p5_b12",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p5_b14",
+          "role": "body"
+        },
+        {
+          "block": "p5_b15",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p5_b16",
+          "role": "body"
+        },
+        {
+          "image": "p6_img06",
+          "alt": "冉茂圻"
+        },
+        {
+          "block": "p6_b01",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p6_b02",
+          "role": "body"
+        },
+        {
+          "image": "p6_img08",
+          "alt": "鄧淑慧"
+        },
+        {
+          "block": "p6_b03",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p6_b04",
+          "role": "body"
+        },
+        {
+          "image": "p6_img07",
+          "alt": "李志成"
+        },
+        {
+          "block": "p6_b06",
+          "role": "heading",
+          "level": 3
+        },
+        {
+          "block": "p6_b07",
+          "role": "body"
+        },
+        {
+          "image": "p6_img01",
+          "caption_block": "p6_b05",
+          "alt": "年度學業獎"
+        },
+        {
+          "image": "p6_img02",
+          "caption_block": "p6_b08",
+          "alt": "最佳友愛獎"
+        },
+        {
+          "image": "p6_img03",
+          "caption_block": "p6_b09",
+          "alt": "畢業講道獎"
+        },
+        {
+          "image": "p6_img05",
+          "caption_block": "p6_b10",
+          "alt": "畢業生主禮團入場"
+        },
+        {
+          "image": "p6_img04",
+          "caption_block": "p6_b11",
+          "alt": "按手禮"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "slug": "seminary-news",
+      "type": "announcement",
+      "category": "學院動態",
+      "title": "學院動態",
+      "pages": [
+        7
+      ],
+      "heroImage": {
+        "image": "p7_img03",
+        "alt": "簡老師敬拜講習"
+      },
+      "metadataBlocks": [
+        "p7_b01"
+      ],
+      "flow": [
+        {
+          "block": "p7_b04",
+          "role": "body"
+        },
+        {
+          "block": "p7_b05",
+          "role": "body"
+        },
+        {
+          "block": "p7_b02",
+          "role": "body"
+        },
+        {
+          "image": "p7_img02",
+          "caption_block": "p7_b06",
+          "alt": "簡老師敬拜講習"
+        },
+        {
+          "image": "p7_img01",
+          "caption_block": "p7_b07",
+          "alt": "葉牧師6月外出事奉"
+        },
+        {
+          "block": "p7_b08",
+          "role": "heading",
+          "level": 2
+        },
+        {
+          "block": "p7_b10",
+          "role": "body"
+        },
+        {
+          "block": "p7_b12",
+          "role": "callout"
+        },
+        {
+          "block": "p7_b13",
+          "role": "callout"
+        }
+      ]
+    }
+  ],
+  "excluded_blocks": [
+    {
+      "block": "p1_b01",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b02",
+      "reason": "masthead_date"
+    },
+    {
+      "block": "p1_b03",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b04",
+      "reason": "masthead"
+    },
+    {
+      "block": "p1_b15",
+      "reason": "board_list"
+    },
+    {
+      "block": "p1_b16",
+      "reason": "board_list"
+    },
+    {
+      "block": "p1_b17",
+      "reason": "motto"
+    },
+    {
+      "block": "p1_b18",
+      "reason": "ats_badge"
+    },
+    {
+      "block": "p1_b19",
+      "reason": "board_list"
+    },
+    {
+      "block": "p2_b12",
+      "reason": "mission_statement"
+    },
+    {
+      "block": "p2_b13",
+      "reason": "mission_statement"
+    },
+    {
+      "block": "p2_b14",
+      "reason": "page_number"
+    },
+    {
+      "block": "p3_b23",
+      "reason": "page_number"
+    },
+    {
+      "block": "p4_b02",
+      "reason": "hero_image_caption"
+    },
+    {
+      "block": "p4_b18",
+      "reason": "page_number"
+    },
+    {
+      "block": "p5_b19",
+      "reason": "page_number"
+    },
+    {
+      "block": "p6_b12",
+      "reason": "page_number"
+    },
+    {
+      "block": "p7_b03",
+      "reason": "duplicate_caption"
+    },
+    {
+      "block": "p7_b14",
+      "reason": "page_number"
+    },
+    {
+      "block": "p8_b01",
+      "reason": "back_cover_mailer"
+    },
+    {
+      "block": "p8_b02",
+      "reason": "back_cover_mailer"
+    },
+    {
+      "block": "p8_b03",
+      "reason": "back_cover_mailer"
+    },
+    {
+      "block": "p8_b04",
+      "reason": "back_cover_mailer"
+    }
+  ]
+}

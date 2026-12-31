@@ -9,9 +9,10 @@ export interface Props {
   title: string;
   language: Language;
   image?: string;
+  hideChatbot?: boolean;
 }
 
-const { title, language, image } = Astro.props;
+const { title, language, image, hideChatbot = false } = Astro.props;
 
 import "@assets/base.css";
 ---
@@ -28,6 +29,8 @@ import "@assets/base.css";
     <Header language={language} />
     <slot />
     <Footer language={language} />
-    <ChatbotWidget label={T("chatbot_assistant", language)} client:idle />
+    {!hideChatbot && (
+      <ChatbotWidget label={T("chatbot_assistant", language)} client:idle />
+    )}
   </body>
 </html>

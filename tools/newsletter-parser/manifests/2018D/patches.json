@@ -1,0 +1,35 @@
+{
+  "issue": "2018D",
+  "operations": [
+    {
+      "op": "merge_paragraph",
+      "article": "expanding-the-tent-begins-at-our-feet",
+      "boundary_id": "p3_b10_l01->p3_b02_l00"
+    },
+    {
+      "op": "merge_paragraph",
+      "article": "expanding-the-tent-begins-at-our-feet",
+      "boundary_id": "p3_b09_l02->p3_b03_l00"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "how-beautiful-are-the-feet",
+      "boundary_id": "p5_b03_l20->p5_b06_l00"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "new-faculty-interviews",
+      "boundary_id": "p6_b15_l00->p6_b17_l00"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "new-faculty-interviews",
+      "boundary_id": "p6_b26_l00->p6_b27_l00"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "new-faculty-interviews",
+      "boundary_id": "p6_b16_l12->p6_b29_l00"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "issue": "2017A",
+  "operations": [
+    {
+      "op": "set_heading",
+      "article": "vision-and-thanksgiving-speech",
+      "line_id": "p1_b10_l04",
+      "level": 3
+    },
+    {
+      "op": "set_heading",
+      "article": "vision-and-thanksgiving-speech",
+      "line_id": "p1_b20_l00",
+      "level": 3
+    },
+    {
+      "op": "set_heading",
+      "article": "vision-and-thanksgiving-speech",
+      "line_id": "p1_b45_l00",
+      "level": 3
+    },
+    {
+      "op": "set_heading",
+      "article": "ets-annual-meeting-reflections",
+      "line_id": "p3_b13_l00",
+      "level": 2
+    },
+    {
+      "op": "join_hyphen",
+      "article": "faculty-updates",
+      "boundary_id": "p5_b13_l02->p5_b13_l03",
+      "keep_hyphen": false
+    }
+  ]
+}

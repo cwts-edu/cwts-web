@@ -1,0 +1,41 @@
+{
+  "issue": "2023B",
+  "operations": [
+    {
+      "op": "join_hyphen",
+      "article": "growing-through-evaluation",
+      "boundary_id": "p1_b10_l01->p1_b10_l02",
+      "keep_hyphen": false
+    },
+    {
+      "op": "set_heading",
+      "article": "being-a-christian-worker-used-by-god",
+      "line_id": "p3_b11_l00",
+      "level": 2
+    },
+    {
+      "op": "set_heading",
+      "article": "being-a-christian-worker-used-by-god",
+      "line_id": "p3_b14_l00",
+      "level": 2
+    },
+    {
+      "op": "set_heading",
+      "article": "being-a-christian-worker-used-by-god",
+      "line_id": "p3_b12_l00",
+      "level": 2
+    },
+    {
+      "op": "set_heading",
+      "article": "being-a-christian-worker-used-by-god",
+      "line_id": "p3_b13_l00",
+      "level": 2
+    },
+    {
+      "op": "join_hyphen",
+      "article": "theological-education-principles-aspects-directions",
+      "boundary_id": "p6_b08_l10->p6_b08_l11",
+      "keep_hyphen": false
+    }
+  ]
+}

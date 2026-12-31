@@ -82,7 +82,13 @@ function isInternal(url: string): boolean {
 }
 
 function normalizePath(sourceFile: string, target: string): string {
-  const cleanTarget = target.split("#")[0].split("?")[0];
+  const rawTarget = target.split("#")[0].split("?")[0];
+  let cleanTarget = rawTarget;
+  try {
+    cleanTarget = decodeURIComponent(rawTarget);
+  } catch {
+    // Keep raw target if percent-encoding is malformed
+  }
   if (cleanTarget.startsWith("/")) {
     return path.join(DIST_DIR, cleanTarget);
   }

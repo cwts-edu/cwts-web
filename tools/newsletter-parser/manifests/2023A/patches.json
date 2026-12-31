@@ -1,0 +1,28 @@
+{
+  "issue": "2023A",
+  "operations": [
+    {
+      "op": "split_paragraph",
+      "article": "moving-forward-in-gods-faithfulness",
+      "boundary_id": "p2_b18_l00->p2_b19_l00"
+    },
+    {
+      "op": "join_hyphen",
+      "article": "moving-forward-in-gods-faithfulness",
+      "boundary_id": "p3_b18_l07->p3_b18_l08",
+      "keep_hyphen": false
+    },
+    {
+      "op": "join_hyphen",
+      "article": "fifty-years-of-grace",
+      "boundary_id": "p4_b22_l03->p4_b22_l04",
+      "keep_hyphen": false
+    },
+    {
+      "op": "join_hyphen",
+      "article": "cwts-milestone",
+      "boundary_id": "p6_b04_l01->p6_b07_l00",
+      "keep_hyphen": false
+    }
+  ]
+}

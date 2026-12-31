@@ -1,0 +1,60 @@
+{
+  "issue": "2020B",
+  "operations": [
+    {
+      "op": "join_hyphen",
+      "article": "crossing-jordan-boldly",
+      "boundary_id": "p2_b06_l04->p2_b06_l05",
+      "keep_hyphen": false
+    },
+    {
+      "op": "split_paragraph",
+      "article": "crossing-jordan-boldly",
+      "boundary_id": "p2_b10_l01->p2_b10_l02"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "crossing-jordan-boldly",
+      "boundary_id": "p2_b10_l03->p2_b10_l04"
+    },
+    {
+      "op": "strip_marker",
+      "article": "seminary-and-alumni-news",
+      "line_id": "p2_b12_l00",
+      "marker": "■"
+    },
+    {
+      "op": "strip_marker",
+      "article": "seminary-and-alumni-news",
+      "line_id": "p2_b13_l02",
+      "marker": "■"
+    },
+    {
+      "op": "strip_marker",
+      "article": "seminary-and-alumni-news",
+      "line_id": "p2_b13_l07",
+      "marker": "■"
+    },
+    {
+      "op": "strip_marker",
+      "article": "seminary-and-alumni-news",
+      "line_id": "p2_b14_l02",
+      "marker": "■"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "offering-support",
+      "boundary_id": "p6_b15_l00->p6_b15_l01"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "offering-support",
+      "boundary_id": "p6_b15_l02->p6_b15_l03"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "offering-support",
+      "boundary_id": "p6_b15_l04->p6_b15_l05"
+    }
+  ]
+}

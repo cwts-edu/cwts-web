@@ -1,0 +1,40 @@
+issueId: 2025C
+year: 2025
+issueNumber: 3
+publishDate: 2025-12
+chineseDate: 二○二五年十二月
+title: 屬靈的遠見卓識
+pdf: /docs/newsletter/newsletter-2025C.pdf
+coverImage: /docs/newsletter/newsletter-2025C.pdf.cover.png
+financialReport:
+  title: 2025年財務報告
+  annualBudgetLabel: 2025年年度總預算
+  annualBudget: $2,346,398
+  period: 2025年1至10月報告
+  items:
+  - label: 收入
+    amount: $1,610,676.53
+  - label: 支出
+    amount: $1,465,947.34
+  - label: 結餘
+    amount: $144,729.19
+boardOfDirectors:
+  year: 2025
+  officers:
+  - role: 榮譽主席
+    name: 陳道明牧師/博士
+  - role: 主席
+    name: 呂紹昌牧師/博士
+  - role: 副主席
+    name: 孫雅各牧師/博士
+  - role: 文書
+    name: 李光陵牧師/博士
+  - role: 財務
+    name: 陳海峰博士
+  members:
+  - 宋曹琍璇姐妹
+  - 歐陽貫宗牧師/博士
+  - 單儉長老
+  - 黃呈松長老/博士
+  - 林恆志牧師/博士
+  - 蔡明謀牧師/博士

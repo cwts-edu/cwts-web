@@ -1,0 +1,20 @@
+issueId: 2018D
+year: 2018
+issueNumber: 4
+publishDate: 2018-10
+chineseDate: 二〇一八年十月
+title: 四十五週年特刊
+pdf: /docs/newsletter/newsletter-2018D.pdf
+coverImage: /docs/newsletter/newsletter-2018D.pdf.cover.png
+financialReport:
+  title: 財務報告
+  annualBudgetLabel: 2018年年度總預算
+  annualBudget: $1,487,836
+  period: 2018年1至8月財務報告
+  items:
+  - label: 收入
+    amount: $736,611
+  - label: 支出
+    amount: $887,584
+  - label: 結餘
+    amount: -$150,973

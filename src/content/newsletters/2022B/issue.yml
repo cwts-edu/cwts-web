@@ -1,0 +1,38 @@
+issueId: 2022B
+year: 2022
+issueNumber: 2
+publishDate: 2022-04
+chineseDate: 二○二二年四月
+title: 同行十架路
+pdf: /docs/newsletter/newsletter-2022B.pdf
+coverImage: /docs/newsletter/newsletter-2022B.pdf.cover.png
+financialReport:
+  title: 財務報告
+  annualBudgetLabel: 2022年年度總預算
+  annualBudget: $1,977,729
+  period: 2022年1至3月財務報告
+  items:
+  - label: 收入
+    amount: $269,011
+  - label: 支出
+    amount: $389,524
+  - label: 結餘
+    amount: -$120,513
+boardOfDirectors:
+  year: 2022
+  officers:
+  - role: 主席
+    name: 孫雅各牧師
+  - role: 榮譽主席
+    name: 陳道明牧師
+  - role: 文書
+    name: 黃呈松博士
+  - role: 財政
+    name: 趙連春博士
+  members:
+  - 呂紹昌牧師
+  - 陳鎮和弟兄
+  - 李光陵牧師
+  - 宋曹琍璇姐妹
+  - 陳海峰博士
+  - 蔡明謀牧師

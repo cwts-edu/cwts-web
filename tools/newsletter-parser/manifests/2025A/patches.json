@@ -1,0 +1,83 @@
+{
+  "issue": "2025A",
+  "operations": [
+    {
+      "op": "set_heading",
+      "article": "service-pleasing-to-god",
+      "line_id": "p2_b07_l00",
+      "level": 2
+    },
+    {
+      "op": "set_heading",
+      "article": "babc2025-kingdom-transformation",
+      "line_id": "p3_b10_l00",
+      "level": 2
+    },
+    {
+      "op": "set_heading",
+      "article": "babc2025-kingdom-transformation",
+      "line_id": "p3_b16_l00",
+      "level": 2
+    },
+    {
+      "op": "set_heading",
+      "article": "babc2025-kingdom-transformation",
+      "line_id": "p3_b12_l00",
+      "level": 2
+    },
+    {
+      "op": "set_heading",
+      "article": "babc2025-unexpected-impact",
+      "line_id": "p4_b03_l00",
+      "level": 2
+    },
+    {
+      "op": "set_heading",
+      "article": "babc2025-unexpected-impact",
+      "line_id": "p4_b07_l00",
+      "level": 2
+    },
+    {
+      "op": "set_heading",
+      "article": "babc2025-unexpected-impact",
+      "line_id": "p4_b11_l00",
+      "level": 2
+    },
+    {
+      "op": "merge_paragraph",
+      "article": "from-repentant-sinner-to-worker",
+      "boundary_id": "p10_b05_l01->p10_b05_l02"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "servant-leadership-seminar-2025",
+      "boundary_id": "p11_b14_l01->p11_b14_l02"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "servant-leadership-seminar-2025",
+      "boundary_id": "p11_b14_l02->p11_b14_l03"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "servant-leadership-seminar-2025",
+      "boundary_id": "p11_b15_l00->p11_b15_l01"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "class-of-2025-commencement",
+      "boundary_id": "p12_b08_l00->p12_b08_l01"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "class-of-2025-commencement",
+      "boundary_id": "p12_b08_l01->p12_b08_l02"
+    },
+    {
+      "op": "join_hyphen",
+      "article": "class-of-2025-commencement",
+      "boundary_id": "p12_b09_l06->p12_b09_l07",
+      "keep_hyphen": false
+    }
+  ]
+}

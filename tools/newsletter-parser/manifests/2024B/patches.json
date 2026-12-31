@@ -1,0 +1,17 @@
+{
+  "issue": "2024B",
+  "operations": [
+    {
+      "op": "join_hyphen",
+      "article": "2025-babc-preview",
+      "boundary_id": "p7_b16_l03->p7_b16_l04",
+      "keep_hyphen": false
+    },
+    {
+      "op": "join_hyphen",
+      "article": "2025-babc-preview",
+      "boundary_id": "p7_b19_l03->p7_b19_l04",
+      "keep_hyphen": false
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+issueId: 2017A
+year: 2017
+issueNumber: 1
+publishDate: 2017-01
+chineseDate: 二零一七年一月
+title: 在基神異象分享與感恩餐會上的講話
+pdf: /docs/newsletter/newsletter-2017A.pdf
+coverImage: /docs/newsletter/newsletter-2017A.pdf.cover.png
+financialReport:
+  title: 財務報告
+  annualBudgetLabel: 2016年年度總預算
+  annualBudget: $1,312,922
+  period: 2016年1至12月財務報告
+  items:
+  - label: 收入
+    amount: $1,405,411
+  - label: 支出
+    amount: $1,241,260
+  - label: 結餘
+    amount: $164,151
+  - label: 宿舍購置 2017年度尚需
+    amount: $5,000,000
+  - label: 基神基金 2017年度目標
+    amount: $500,000
+boardOfDirectors:
+  year: 2017
+  officers:
+  - role: 主席
+    name: 陳道明牧師
+  - role: 副主席
+    name: 孫雅各牧師
+  - role: 文書
+    name: 宋仲虎先生
+  - role: 財政
+    name: 周吳翩翩女士
+  members:
+  - 陳鎮和弟兄
+  - 壽明榮博士
+  - 鄭欽炎博士
+  - 方潤生先生
+  - 呂紹昌牧師

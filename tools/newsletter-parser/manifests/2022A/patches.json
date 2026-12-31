@@ -1,0 +1,51 @@
+{
+  "issue": "2022A",
+  "operations": [
+    {
+      "op": "join_hyphen",
+      "article": "spirit-saints-and-seminary",
+      "boundary_id": "p5_b05_l00->p5_b05_l01",
+      "keep_hyphen": true
+    },
+    {
+      "op": "set_heading",
+      "article": "is-it-necessary-to-hold-fast-to-truth",
+      "line_ids": ["p6_b15_l00", "p6_b15_l01"],
+      "level": 2
+    },
+    {
+      "op": "set_heading",
+      "article": "is-it-necessary-to-hold-fast-to-truth",
+      "line_id": "p6_b15_l02",
+      "level": 3
+    },
+    {
+      "op": "set_heading",
+      "article": "is-it-necessary-to-hold-fast-to-truth",
+      "line_id": "p6_b08_l08",
+      "level": 3
+    },
+    {
+      "op": "set_heading",
+      "article": "is-it-necessary-to-hold-fast-to-truth",
+      "line_id": "p6_b07_l05",
+      "level": 3
+    },
+    {
+      "op": "set_heading",
+      "article": "is-it-necessary-to-hold-fast-to-truth",
+      "line_id": "p6_b16_l00",
+      "level": 2
+    },
+    {
+      "op": "split_paragraph",
+      "article": "seminary-news",
+      "boundary_id": "p7_b03_l11->p7_b03_l12"
+    },
+    {
+      "op": "split_paragraph",
+      "article": "seminary-news",
+      "boundary_id": "p7_b05_l11->p7_b05_l12"
+    }
+  ]
+}
