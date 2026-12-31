@@ -128,6 +128,15 @@ const speeds = [0.75, 0.85, 1, 1.25, 1.5];
 </div>
 
 <script>
+  type GtagFn = (...args: unknown[]) => void;
+
+  function trackAudioEvent(eventName: string, params: Record<string, string | number>) {
+    const gtag = (window as unknown as { gtag?: GtagFn }).gtag;
+    if (typeof gtag === "function") {
+      gtag("event", eventName, params);
+    }
+  }
+
   function formatTime(seconds: number): string {
     if (!Number.isFinite(seconds) || seconds < 0) return "--:--";
     const m = Math.floor(seconds / 60);
@@ -149,7 +158,15 @@ const speeds = [0.75, 0.85, 1, 1.25, 1.5];
       return;
     }
 
+    const baseParams = {
+      article_title: audio.getAttribute("aria-label") || document.title,
+      audio_src: audio.getAttribute("src") || "",
+    };
+
     let isSeeking = false;
+    let hasTrackedPlay = false;
+    let hasTrackedComplete = false;
+    const trackedMilestones = new Set<number>();
 
     const updateProgressFill = (value: number) => {
       const max = Number(seek.max) || 100;
@@ -180,11 +197,24 @@ const speeds = [0.75, 0.85, 1, 1.25, 1.5];
       }
     });
 
-    audio.addEventListener("play", syncPlayState);
+    audio.addEventListener("play", () => {
+      syncPlayState();
+      if (!hasTrackedPlay) {
+        hasTrackedPlay = true;
+        trackAudioEvent("audio_play", {
+          ...baseParams,
+          playback_rate: audio.playbackRate,
+        });
+      }
+    });
     audio.addEventListener("pause", syncPlayState);
     audio.addEventListener("ended", () => {
       syncPlayState();
       updateProgressFill(0);
+      if (!hasTrackedComplete) {
+        hasTrackedComplete = true;
+        trackAudioEvent("audio_complete", baseParams);
+      }
     });
     audio.addEventListener("loadedmetadata", syncDuration);
     audio.addEventListener("durationchange", syncDuration);
@@ -194,6 +224,19 @@ const speeds = [0.75, 0.85, 1, 1.25, 1.5];
       seek.value = String(audio.currentTime);
       currentEl.textContent = formatTime(audio.currentTime);
       updateProgressFill(audio.currentTime);
+
+      if (Number.isFinite(audio.duration) && audio.duration > 0) {
+        const pct = (audio.currentTime / audio.duration) * 100;
+        for (const milestone of [25, 50, 75]) {
+          if (pct >= milestone && !trackedMilestones.has(milestone)) {
+            trackedMilestones.add(milestone);
+            trackAudioEvent("audio_progress", {
+              ...baseParams,
+              percent: milestone,
+            });
+          }
+        }
+      }
     });
 
     seek.addEventListener("input", () => {
@@ -213,7 +256,13 @@ const speeds = [0.75, 0.85, 1, 1.25, 1.5];
     speedButtons.forEach((btn) => {
       btn.addEventListener("click", () => {
         const rate = Number(btn.dataset.speed || "1");
-        audio.playbackRate = rate;
+        if (audio.playbackRate !== rate) {
+          audio.playbackRate = rate;
+          trackAudioEvent("audio_speed_change", {
+            ...baseParams,
+            playback_rate: rate,
+          });
+        }
         speedButtons.forEach((other) => {
           const active = Number(other.dataset.speed || "1") === rate;
           other.setAttribute("aria-pressed", active ? "true" : "false");
