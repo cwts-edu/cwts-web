@@ -371,13 +371,16 @@ def clean_markdown_for_tts(data: dict[str, Any], body: str, issue_label: str) ->
     body = re.sub(r"（[A-Za-z][A-Za-z0-9\s\-',.&/]+）", "", body)
     # Currency normalization: $75萬 -> 75萬美元
     body = re.sub(r"\$(\d+(?:\.\d+)?)\s*(萬|億)", r"\1\2美元", body)
-    # Em-dash and slash cleanup
+    # Em-dash, title abbreviation, and slash cleanup
     body = body.replace("——", "，").replace("牧師/博士", "牧師、博士").replace("基金: ", "基金：")
+    # Expand honorific "Dr. Name" -> "Doctor Name" (avoid street addresses like Concourse Dr.)
+    body = re.sub(r"(?<!Concourse )(?<![A-Za-z])Dr\.\s*(?=[A-Z])", "Doctor ", body)
     # Expand Bible references
     body = normalize_bible_refs(body)
     # Collapse excess whitespace
     body = re.sub(r"\n{3,}", "\n\n", body).strip()
 
+    intro = re.sub(r"(?<!Concourse )(?<![A-Za-z])Dr\.\s*(?=[A-Z])", "Doctor ", intro)
     return intro + body + "\n"
 
 
