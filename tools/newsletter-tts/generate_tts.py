@@ -128,12 +128,71 @@ BIBLE_BOOKS: list[tuple[str, str]] = [
     ("啟", "啟示錄"),
 ]
 
-BOOK_PATTERN = "|".join(re.escape(k) for k, _ in BIBLE_BOOKS)
-BOOK_MAP = dict(BIBLE_BOOKS)
-VERSE_REF_RE = re.compile(
-    rf"([（(])\s*({BOOK_PATTERN})\s*(\d+)\s*[:：]\s*([0-9\-–—〜~、，,；;:\s]+?)\s*([）)])"
+# Build combined lookup of full names + abbreviations (longest-first so e.g. 羅馬書 matches before 羅)
+FULL_BOOK_NAMES: list[str] = [
+    "所羅門智慧書",
+    *[full for _, full in BIBLE_BOOKS],
+]
+ALL_BOOKS_MAP: dict[str, str] = {full: full for full in FULL_BOOK_NAMES}
+for abbr, full in BIBLE_BOOKS:
+    ALL_BOOKS_MAP[abbr] = full
+
+ALL_BOOKS_PATTERN = "|".join(
+    re.escape(k) for k in sorted(ALL_BOOKS_MAP.keys(), key=len, reverse=True)
 )
-CHAPTER_ONLY_RE = re.compile(rf"([（(])\s*({BOOK_PATTERN})\s*(\d+)\s*([）)])")
+# Match a book name (full or abbr) followed by chapter:verse and any chained chapters/verses
+# (e.g. "羅馬書12:1-2", "羅1:16-17; 8:29-30; 11:1-32", "太13:31-33, 44-46", "林後3:18")
+BIBLE_INLINE_RE = re.compile(
+    rf"({ALL_BOOKS_PATTERN})\s*(\d+)\s*[:：]\s*(\d+[a-z]?)"
+    rf"((?:\s*[\-–—〜~]\s*\d+[a-z]?"
+    rf"|\s*[,，、]\s*\d+(?:\s*[:：]\s*\d+[a-z]?)?(?:\s*[\-–—〜~]\s*\d+[a-z]?)?"
+    rf"|\s*[；;]\s*\d+(?:\s*[:：]\s*\d+[a-z]?)?(?:\s*[\-–—〜~]\s*\d+[a-z]?)?)*)"
+)
+# Match standalone chapter-only inside parentheses: e.g. （王上21）
+CHAPTER_ONLY_RE = re.compile(rf"([（(])\s*({ALL_BOOKS_PATTERN})\s*(\d+)\s*([）)])")
+
+
+def _format_ref_tail(chapter: str, first_verse: str, tail: str) -> str:
+    combined = f"{chapter}:{first_verse}{tail}"
+    # Normalize dashes inside ranges (including spaces like "26- 29")
+    combined = re.sub(r"\s*[\-–—〜~]\s*", "至", combined)
+    # Split on semicolons (typically new chapter of same book)
+    semi_parts = re.split(r"\s*[；;]\s*", combined)
+    rendered_parts: list[str] = []
+    for sp in semi_parts:
+        sp = sp.strip()
+        if not sp:
+            continue
+        if ":" in sp or "：" in sp:
+            ch_vs = re.split(r"\s*[:：]\s*", sp, maxsplit=1)
+            ch, vs = ch_vs[0].strip(), ch_vs[1].strip()
+            # Handle comma-separated next chapter: e.g. "14至16，27:3至5" -> "14至16節、27章3至5"
+            vs = re.sub(r"\s*[,，、]\s*(\d+)\s*[:：]\s*", r"節、\1章", vs)
+            vs = re.sub(r"\s*[,，、]\s*", "、", vs)
+            vs = re.sub(r"\s+", "", vs)
+            rendered_parts.append(f"{ch}章{vs}節")
+        else:
+            sp = re.sub(r"\s*[,，、]\s*", "、", sp)
+            sp = re.sub(r"\s+", "", sp)
+            rendered_parts.append(f"{sp}節")
+    return "，".join(rendered_parts)
+
+
+def normalize_bible_refs(text: str) -> str:
+    def _repl_inline(m: re.Match[str]) -> str:
+        book_full = ALL_BOOKS_MAP[m.group(1)]
+        chapter = m.group(2)
+        first_verse = m.group(3)
+        tail = m.group(4) or ""
+        return f"{book_full}{_format_ref_tail(chapter, first_verse, tail)}"
+
+    def _repl_chapter(m: re.Match[str]) -> str:
+        book_full = ALL_BOOKS_MAP[m.group(2)]
+        return f"（{book_full}{m.group(3)}章）"
+
+    text = BIBLE_INLINE_RE.sub(_repl_inline, text)
+    text = CHAPTER_ONLY_RE.sub(_repl_chapter, text)
+    return text
 
 
 def load_voice_config() -> dict[str, Any]:
@@ -185,6 +244,8 @@ def synthesize_chunk_azure_sync(
 
     locale = "-".join(voice.split("-")[:2]) if "-" in voice else "zh-TW"
     escaped_text = html.escape(text)
+    # Add a clear natural pause after full-width Chinese colons (e.g., 作者： / 信息一：)
+    escaped_text = escaped_text.replace("：", '：<break time="350ms"/>')
     if rate and rate not in ("+0%", "0%", "0"):
         inner = f'<prosody rate="{html.escape(rate)}">{escaped_text}</prosody>'
     else:
@@ -285,41 +346,6 @@ def update_article_frontmatter(
         updated_fm = set_frontmatter_field(updated_fm, "audio", audio_url)
     if updated_fm != raw_fm:
         md_path.write_text(f"---\n{updated_fm}\n---\n{body}", encoding="utf-8")
-
-
-def expand_verse_numbers(rest: str) -> str:
-    s = rest.strip()
-    s = re.sub(r"(\d+)\s*[:：]\s*(\d+)", r"\1章\2節", s)
-    s = re.sub(r"(\d+)\s*[\-–—〜~]\s*(\d+)", r"\1至\2節", s)
-    s = s.replace("；", "，").replace(";", "，")
-    s = re.sub(r"\s+", "", s)
-    if not s.endswith("節"):
-        s += "節"
-    return s
-
-
-def normalize_bible_refs(text: str) -> str:
-    def _repl_verse(m: re.Match[str]) -> str:
-        book_full = BOOK_MAP[m.group(2)]
-        chapter = m.group(3)
-        rest = m.group(4)
-        # Check if semicolon starts a second chapter: e.g., 10:19–22
-        rest = re.sub(r"[；;]\s*(\d+)\s*[:：]\s*", r"，\1章", rest)
-        rest = re.sub(r"[,，、]\s*(\d+)\s*[:：]\s*", r"、\1章", rest)
-        rest = re.sub(r"(\d+)\s*[\-–—〜~]\s*(\d+)", r"\1至\2", rest)
-        rest = re.sub(r"\s+", "", rest)
-        # Ensure ending 節
-        if not rest.endswith("節"):
-            rest += "節"
-        return f"（{book_full}{chapter}章{rest}）"
-
-    def _repl_chapter(m: re.Match[str]) -> str:
-        book_full = BOOK_MAP[m.group(2)]
-        return f"（{book_full}{m.group(3)}章）"
-
-    text = VERSE_REF_RE.sub(_repl_verse, text)
-    text = CHAPTER_ONLY_RE.sub(_repl_chapter, text)
-    return text
 
 
 def clean_markdown_for_tts(data: dict[str, Any], body: str, issue_label: str) -> str:
