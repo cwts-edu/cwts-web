@@ -54,39 +54,22 @@ const speeds = [0.75, 0.85, 1, 1.25, 1.5];
       <span>收聽本文</span>
     </div>
 
-    <div class="flex items-center gap-2">
-      <div class="hidden items-center gap-1 sm:flex" role="group" aria-label="播放速度">
-        <span class="mr-1 shrink-0 whitespace-nowrap text-xs text-gray-500">語速</span>
-        {speeds.map((speed) => (
-          <button
-            type="button"
-            data-speed={speed}
-            aria-pressed={speed === 1 ? "true" : "false"}
-            class={`shrink-0 whitespace-nowrap rounded px-2 py-0.5 text-xs font-medium transition ${
-              speed === 1
-                ? "bg-darkviolet text-white"
-                : "bg-beige text-gray-600 hover:bg-maxpurple/15 hover:text-darkviolet"
-            }`}
-          >
-            {speed}×
-          </button>
-        ))}
-      </div>
-
-      <a
-        href={src}
-        download
-        title="下載音檔"
-        aria-label="下載音檔"
-        class="flex h-8 shrink-0 items-center gap-1 whitespace-nowrap rounded-full px-2 text-xs font-medium text-gray-500 transition hover:bg-beige hover:text-darkviolet"
-      >
-        <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-          <polyline points="7 10 12 15 17 10"></polyline>
-          <line x1="12" y1="15" x2="12" y2="3"></line>
-        </svg>
-        <span class="sm:hidden">下載</span>
-      </a>
+    <div class="hidden items-center gap-1 sm:flex" role="group" aria-label="播放速度">
+      <span class="mr-1 shrink-0 whitespace-nowrap text-xs text-gray-500">語速</span>
+      {speeds.map((speed) => (
+        <button
+          type="button"
+          data-speed={speed}
+          aria-pressed={speed === 1 ? "true" : "false"}
+          class={`shrink-0 whitespace-nowrap rounded px-2 py-0.5 text-xs font-medium transition ${
+            speed === 1
+              ? "bg-darkviolet text-white"
+              : "bg-beige text-gray-600 hover:bg-maxpurple/15 hover:text-darkviolet"
+          }`}
+        >
+          {speed}×
+        </button>
+      ))}
     </div>
   </div>
 
