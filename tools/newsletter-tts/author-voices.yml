@@ -1,0 +1,31 @@
+# Verified voice gender mapping for CWTS newsletter authors/speakers (2025A-2026C)
+# male -> zh-TW-YunJheNeural
+# female -> zh-TW-HsiaoChenNeural
+
+default: male
+
+voices:
+  male: zh-TW-YunJheNeural
+  female: zh-TW-HsiaoChenNeural
+
+authors:
+  # 2025A-2026C verified list
+  蔡明謀: male
+  呂紹昌: male
+  池峈鋒: male
+  劉浩宇: male
+  羅一強: male
+  Craig Ott: male
+  Lawrence Ko: male
+  Nick Wu: male
+  梁澤銘: male
+  陳聲漢: male
+  馮偉: male
+  丁磊: male
+  尤天祥: male
+  王騰: male
+  歐雨虹: female
+  Carmen Joy Imes: female
+  Joey Fung: female
+  吳羅瑜: female
+  李雪誼: female

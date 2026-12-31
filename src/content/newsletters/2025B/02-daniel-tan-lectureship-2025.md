@@ -13,8 +13,9 @@ pages:
 - 3
 heroImage: /images/newsletters/2025B/02-hero.jpg
 heroAlt: 陳道明牧師神學講堂
+voiceGender: female
+audio: /audio/newsletters/2025B/02-daniel-tan-lectureship-2025.mp3
 ---
-
 ![講員Carmen Joy Imes博士](/images/newsletters/2025B/02-fig-01.jpg)
 
 講員Carmen Joy Imes博士

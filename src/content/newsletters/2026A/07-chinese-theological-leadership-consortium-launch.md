@@ -12,8 +12,9 @@ pages:
 - 9
 heroImage: /images/newsletters/2026A/07-hero.jpg
 heroAlt: 1/21/2026啟動典禮 華人神學領袖聯盟
+voiceGender: male
+audio: /audio/newsletters/2026A/07-chinese-theological-leadership-consortium-launch.mp3
 ---
-
 「華人神學領袖聯盟」（Chinese Theological Leadership Consortium，縮寫：CTLC），已於今年1月21日正式啓動。此聯盟是匯集北美五所華人神學教育機構：由美國正道福音神學（LES）領導，成員包括美國的基督工人神學院（CWTS）、國際神學研究（ITS）、創欣神學院（GETS），以及加拿大的國際基督教教育神學院（ISCE)。因主特殊的恩典和供應，藉著LES主導，我們得到「禮來基金會」（Lilly Endowment Inc.）所頒發一千萬美元的資助款項來設立CTLC。（首筆五百萬已於2025年12月發放，待聯盟於2027年底前成功籌得一百七十萬後，再作配額1:3比例發放第二筆的五百萬。）
 
 因著聯盟的共同核心異象和使命，在未來幾年將推動多項重要事工，包括：

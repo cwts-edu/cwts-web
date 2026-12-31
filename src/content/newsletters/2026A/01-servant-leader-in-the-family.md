@@ -12,8 +12,9 @@ pages:
 - 2
 heroImage: /images/newsletters/2026A/01-hero.jpg
 heroAlt: 家庭中的僕人領袖
+voiceGender: male
+audio: /audio/newsletters/2026A/01-servant-leader-in-the-family.mp3
 ---
-
 感謝神，基神的僕人領袖中心正逐漸成形1。為教會訓練僕人領袖是基神使命的核心；提升僕人領袖的訓練，亦是前院長呂紹昌牧師卸任時交付與我的重要囑託之一。
 
 在過去五年帶領神學院期間，我對此關鍵培訓領域的價值有了更深切的體會。透過成立僕人領袖中心，我們希望能為學生提供更紮實的訓練。我們也期盼看到更多教會能有共識，並願意與我們同工，為神的國度培育出更多具有基督樣式的僕人領袖。

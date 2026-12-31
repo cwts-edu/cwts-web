@@ -7,6 +7,7 @@ import MobileTocDrawer from "@components/newsletter/MobileTocDrawer";
 import RelatedArticles from "@components/newsletter/RelatedArticles.astro";
 import SubscribeWidget from "@components/newsletter/SubscribeWidget.astro";
 import SubscribeFloatingButton from "@components/newsletter/SubscribeFloatingButton.astro";
+import NewsletterAudioPlayer from "@components/newsletter/NewsletterAudioPlayer.astro";
 import site from "@libs/site";
 import {
   type NewsletterArticleWithIssue,
@@ -249,6 +250,14 @@ const tocItems = issueArticles.map((item) => ({
               </div>
             )}
           </header>
+
+          {article.data.audio && (
+            <NewsletterAudioPlayer
+              src={article.data.audio}
+              voiceGender={article.data.voiceGender}
+              title={article.data.title}
+            />
+          )}
 
           {article.data.heroImage && article.data.type !== "gallery" && (
             <figure class="mb-6">

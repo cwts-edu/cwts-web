@@ -14,8 +14,9 @@ pages:
 - 6
 heroImage: /images/newsletters/2025A/05-hero.jpg
 heroAlt: Lawrence Ko牧師
+voiceGender: male
+audio: /audio/newsletters/2025A/05-sowing-seeds-planting-hope.mp3
 ---
-
 氣候危機普遍被認為是人類活動的結果，源於對自然資源的過度開發與濫用，排放大量碳氣體和污染物，並製造不可降解的廢棄物，導致環境退化、生態系統失衡，並促使全球氣溫上升。
 
 這場危機不僅威脅社會與經濟，更動搖了人類文明的生存根基。年輕一代透過「反抗滅絕」（Extinction Rebellion）運動發聲，呼籲人類在氣候變遷面前反思並改變自身行為。然而，這場危機不僅是環境危機，更是一場文化危機，需要人類徹底改變生活方式與資源使用方式，以減輕其影響。

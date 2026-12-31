@@ -10,8 +10,9 @@ authors:
 authorBio: 作者係基督工人神學院新約助理教授。
 pages:
 - 7
+voiceGender: female
+audio: /audio/newsletters/2026A/05-learning-leadership-from-jesus.mp3
 ---
-
 我們活在一個信任不斷崩解的時代。當教會領袖醜聞與濫權層出不窮時，人們在面對權柄不再是畢恭畢敬、唯命是從，而是充滿懷疑與批評。要如何在一個充滿懷疑與批評的時代建立信任、發揮領導力？
 
 ## 耶穌如何發揮領導力

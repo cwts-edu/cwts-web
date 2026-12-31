@@ -14,8 +14,9 @@ pages:
 - 7
 heroImage: /images/newsletters/2025A/06-hero.jpg
 heroAlt: Nick Wu弟兄
+voiceGender: male
+audio: /audio/newsletters/2025A/06-global-missions-digital-age.mp3
 ---
-
 全球宣教需要創新。當我們思考如何觸及未得之民，並動員教會積極參與全球宣教時，那些擁有商業技能與「數位原住民」背景的信徒，能夠為福音的傳播注入新的思維、策略與路徑。
 
 三月份，我有機會參加在CCIC舉辦的灣區聖經會議（Bay Area Bible Conference）。我主持了一場名為「創新無畏宣教」（Innovate Fearlessly for Missions） 的工作坊，強調全球宣教中創新的必要性，並介紹多種數位宣教策略，旨在賦能新一代信徒，幫助他們勇敢回應神的呼召。我代表一個名為 Indigitous 的全球運動，這個運動正將福音帶入數位互聯世界中的新群體、新領域與新空間。

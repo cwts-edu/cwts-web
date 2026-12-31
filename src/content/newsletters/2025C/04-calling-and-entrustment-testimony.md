@@ -11,8 +11,9 @@ pages:
 - 6
 heroImage: /images/newsletters/2025C/04-hero.jpg
 heroAlt: 馮偉
+voiceGender: male
+audio: /audio/newsletters/2025C/04-calling-and-entrustment-testimony.mp3
 ---
-
 當有弟兄姊妹告訴我他是「第三代、四代基督徒」時，我總有說不出的羨慕！同時，也十分感慨自己信主太遲！這是嚐到主恩甘甜之後的我，從心底自然湧出的由衷之言。
 
 ## 信主太遲了

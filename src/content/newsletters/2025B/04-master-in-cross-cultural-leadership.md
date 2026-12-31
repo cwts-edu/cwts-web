@@ -14,8 +14,9 @@ pages:
 - 7
 heroImage: /images/newsletters/2025B/04-hero.jpg
 heroAlt: 跨文化領袖碩士學位
+voiceGender: male
+audio: /audio/newsletters/2025B/04-master-in-cross-cultural-leadership.mp3
 ---
-
 ![全球宣教新常態](/images/newsletters/2025B/04-fig-01.jpg)
 
 宣教的世界已邁入了一個新常態。宣教不再是單邊或單向的，也不再延續歷史和傳統上由西方國家主導向其他地區推展的模式。如今，宣教是多中心、多方向的，是以「從每一個人到每一個地方」為特徵的。這樣的轉變意味著不論是本地還是海外，每個基督徒都能行動起來，承擔起在各種環境下宣教的責任。

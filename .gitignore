@@ -27,3 +27,9 @@ assets-original/
 tools/newsletter-parser/.venv/
 tools/newsletter-parser/work/
 tools/newsletter-parser/__pycache__/
+
+# Newsletter TTS local artifacts
+tools/newsletter-tts/.env
+tools/newsletter-tts/.venv/
+tools/newsletter-tts/.cache/
+tools/newsletter-tts/__pycache__/
