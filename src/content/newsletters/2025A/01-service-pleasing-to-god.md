@@ -14,8 +14,9 @@ pages:
 - 2
 heroImage: /images/newsletters/2025A/01-hero.jpg
 heroAlt: 神所喜悅的事奉
+voiceGender: male
+audio: /audio/newsletters/2025A/01-service-pleasing-to-god.mp3
 ---
-
 羅馬書12:1-2是我們熟悉的經文。它之所以重要，是因為它清楚扼要地表明當一個人信主之後，他該如何重新定位他的人生——他必須完全獻上自己來事奉神。
 
 ![蔡明謀院長](/images/newsletters/2025A/01-fig-01.jpg)

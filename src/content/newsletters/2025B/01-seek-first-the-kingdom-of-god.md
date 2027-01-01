@@ -14,8 +14,9 @@ pages:
 - 2
 heroImage: /images/newsletters/2025B/01-hero.jpg
 heroAlt: 先求神的國和神的義
+voiceGender: male
+audio: /audio/newsletters/2025B/01-seek-first-the-kingdom-of-god.mp3
 ---
-
 「你們要先求祂的國和他的義，這些東西都要加給你們了」(太6:33)是許多基督徒非常喜愛的經文，包括我在內。每次這節經文在我腦海中浮現，我就會不由自主的跟著哼唱“Seek ye first the kingdom of God and His righteousness …”。
 
 ![蔡明謀院長](/images/newsletters/2025B/01-fig-01.jpg)

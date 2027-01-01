@@ -11,8 +11,9 @@ pages:
 - 9
 heroImage: /images/newsletters/2025A/08-hero.jpg
 heroAlt: 丁磊弟兄
+voiceGender: male
+audio: /audio/newsletters/2025A/08-responding-to-gods-call-music-to-ministry.mp3
 ---
-
 ## 一、初識呼召：音樂服侍的確據
 
 2012年，我踏入國內一所神學院，攻讀神學聖樂專業。四年的學習不僅讓我深入探索信仰與音樂的關係，更讓我堅定了一個信念——神呼召我用音樂服侍他的教會。

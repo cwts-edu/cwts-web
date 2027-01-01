@@ -14,8 +14,9 @@ pages:
 - 5
 heroImage: /images/newsletters/2026A/03-hero.jpg
 heroAlt: 梁澤銘博士
+voiceGender: male
+audio: /audio/newsletters/2026A/03-characteristics-and-practice-of-servant-leadership.mp3
 ---
-
 在當代管理學中，領導的模式正經歷概念性的變革。僕人領導（Servant Leadership）並非是新概念, 但在近年卻受到關注。主要因為僕人領導並非僅是一套有效的管理概念，更是關注靈魂、屬靈影響力與服事果效的管理模式。其核心精神在於對人靈魂需求的深度關注與聆聽。這領導模式打破了傳統威權的枷鎖，轉而效法基督捨命服事的榜樣，宣告誰願為大，就必作眾人的用人。
 
 ## 一、僕人領導的十項核心特徵

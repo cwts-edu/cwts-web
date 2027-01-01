@@ -182,6 +182,8 @@ const newsletterArticles = defineCollection({
     heroImage: z.string().optional(),
     heroAlt: z.string().optional(),
     excerpt: z.string().optional(),
+    voiceGender: z.enum(['male', 'female']).optional(),
+    audio: z.string().optional(),
     gallery: z.array(z.object({
       src: z.string(),
       alt: z.string(),

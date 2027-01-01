@@ -9,8 +9,9 @@ speakers:
   displayName: Dr. Craig Ott
 pages:
 - 4
+voiceGender: male
+audio: /audio/newsletters/2025A/03-babc2025-unexpected-impact.mp3
 ---
-
 ## 1. 轉化個人成為神國的國民
 
 第一部分的信息談到了個人、教會和社區的國度轉變，即神的百姓被差遣到世界上，成為祂救贖和愛的代理人。而第二部分要討論的是國度轉變所帶來的出人意外的影響力，因為我們不僅自己被改變，更成為促成周圍世界轉變的途徑。我們將透過兩個比喻 (parable) 和隱喻 (metaphor)，即芥菜籽和酵母的比喻，以及鹽和光的隱喻，來說明這部分的主題。

@@ -13,8 +13,9 @@ pages:
 - 4
 heroImage: /images/newsletters/2026A/02-hero.jpg
 heroAlt: 僕人領袖與疫後教會
+voiceGender: male
+audio: /audio/newsletters/2026A/02-servant-leader-and-post-pandemic-church.mp3
 ---
-
 ![呂紹昌牧師/博士](/images/newsletters/2026A/02-fig-01.jpg)
 
 ## 僕人領袖成全疫後教會

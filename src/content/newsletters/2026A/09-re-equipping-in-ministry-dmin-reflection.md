@@ -13,8 +13,9 @@ pages:
 - 11
 heroImage: /images/newsletters/2026A/09-hero.jpg
 heroAlt: 李雪誼牧師
+voiceGender: female
+audio: /audio/newsletters/2026A/09-re-equipping-in-ministry-dmin-reflection.mp3
 ---
-
 2016年，我從基督工人神學院道學碩士畢業，隨即進入北美華人教會全職事奉。轉眼之間，已走過十年的牧養之路。這段時間，我主要服事一群受過高等教育的華人基督徒，多從事工程與科技工作；同時也牧養他們的家人，特別是來訪的父母。
 
 在事工內容上，涉及以下幾個方面：從主日講道、成人主日學與教師培訓，到系統性裝備課程的建造；從推動教會禱告事工、培訓禱告同工，到參與團契建立與輔導；也包括福音外展、核心同工決策，以及在信徒面對重大人生處境時的陪伴與關懷。
